@@ -1,5 +1,3 @@
-##Session 4: 3D Modelling, Computer Aided Design
-
 **Date**: Thursday October, 20, 2016, 16h00 (UK)
 
 **Session coordinator**: Valeria Vitale (King's College London)
