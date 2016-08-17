@@ -1,0 +1,23 @@
+**Date**: Thursday, November 10, 2016, 16h00 (UK time)
+
+**Session coordinator**: Arianna Ciula (Roehampton University)
+
+###Outline
+
+tba
+
+###Required reading
+
+tba
+
+###Further readings
+
+tba
+
+###Essay title
+
+tba
+
+##Practical exercise
+
+tba
