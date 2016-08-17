@@ -7,7 +7,7 @@ We will focus on collaborative, multidisciplinary and quantitative methods in da
 1. Sep 29 [Object, artefact, script](1-object-artefact-script) (Gabriel Bodard)
 2. Oct 6 [3D Imaging and photogrammetry](2-3d-imaging-photogrammetry) (Sebastian Heath)
 3. Oct 13 [Geography 1: Gazetteers](3-geography-1-gazetteers) (Valeria Vitale and Usama Gad)
-4. Oct 20 [3D Visualization/Computer Aided Design](4-3d-visualization) (Valeria Vitale)
+4. Oct 20 [3D Modelling, Computer Aided Design](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Session-4:-3D-Modelling,-Computer-Aided-Design) (Valeria Vitale)
 5. Oct 27 [Geography 2: CartoDB](5-geography-2-cartodb) (Tom Elliott)
 6. Nov 3 [Geography 3: GIS](6-geograph-3-gis) (Leif Isaksen)
 7. Nov 10 [Ontologies and data modelling](7-ontologies-data-modelling) (Arianna Ciula)
