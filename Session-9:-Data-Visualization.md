@@ -1,6 +1,6 @@
 **Date**: Thursday, November 24, 2016, 16h00 (UK time)
 
-**Session coordinator**: Jonathan Blaney, Sarah Milligan (Institute of Historical Research) and Gabriel Bodard (Institute of Classical Studies)
+**Session coordinators**: Jonathan Blaney, Sarah Milligan (Institute of Historical Research) and Gabriel Bodard (Institute of Classical Studies)
 
 ###Outline
 
@@ -18,6 +18,6 @@ tba
 
 tba
 
-##Practical exercise
+###Practical exercise
 
 tba
