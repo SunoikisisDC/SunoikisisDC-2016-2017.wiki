@@ -1,6 +1,6 @@
 **Date**: Thursday, November 10, 2016, 16h00 (UK time)
 
-**Session coordinator**: Arianna Ciula (Roehampton University)
+**Session coordinator**: Arianna Ciula (Roehampton University) and Charlotte Tupman (University of Exeter)
 
 ###Outline
 
