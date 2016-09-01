@@ -10,7 +10,7 @@ We will focus on collaborative, multidisciplinary and quantitative methods in da
 4. Oct 20. [3D Modelling, Computer Aided Design](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Session-4:-3D-Modelling,-Computer-Aided-Design) (Valeria Vitale)
 5. Oct 27. [Geography 2: CartoDB](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Session-5:-Geography-2:-CartoDB) (Tom Elliott)
 6. Nov 3. [Geography 3: GIS](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Session-6:-Geography-3:-GIS) (Leif Isaksen)
-7. Nov 10. [Ontologies and Data Modelling](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Session-7:-Ontologies-and-Data-Modelling) (Arianna Ciula)
+7. Nov 10. [Ontologies and Data Modelling](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Session-7:-Ontologies-and-Data-Modelling) (Arianna Ciula and Charlotte Tupman)
 8. Nov 17. [Data Structuring and Querying](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Session-8:-Data-Structuring-and-Querying) (Tom Elliott and Sebastian Heath)
 9. Nov 24. [Data Visualization](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Session-9:-Data-Visualization) (Jonathan Blaney, Sarah Milligan, Gabriel Bodard, Jane Winters)
 10. Dec 1. [Network Analysis](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Session-10:-Network-Analysis) (Silke Vanbeselaere and Greg Woolf)
