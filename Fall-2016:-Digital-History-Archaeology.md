@@ -1,6 +1,6 @@
 ## Programme
 
-1. Sep 29. [Object artefact script](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Session-1:-Object-Artefact-Script) (Gabriel Bodard)
+1. Sep 29. [Introduction: Object artefact script](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Session-1:-Object-Artefact-Script) (Gabriel Bodard)
 2. Oct 6. [3D Imaging, Photogrammetry](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Session-2:-3D-Imaging,-Photogrammetry) (Sebastian Heath)
 3. Oct 13. [Geography 1: Gazetteers](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Session-3:-Geography-1: Gazetteers) (Valeria Vitale and Usama Gad)
 4. Oct 20. [3D Modelling, Computer Aided Design](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Session-4:-3D-Modelling,-Computer-Aided-Design) (Valeria Vitale)
