@@ -25,4 +25,12 @@ tba
 
 ###Practical exercise
 
-tba
+1. Using **either** one of the datasets you created for the data modelling or structuring exercises in the last few weeks, **or** a geographic dataset from earlier in the semester, **or** another dataset of your own or from the sample data below, load at least two tables of data in Tableau Public, and see what default settings and datatypes are suggested by the app.
+2. Try to match some fields and produce two or three different visualizations, making notes of the informative and persuasive aspects of each.
+3. Now modify any datatypes that were not recognized by default, and see if you can improve any other settings to achieve more appropriate visualizations.
+4. Experiment with several variations, and finally choose two visualizations to export and share with the class.
+5. Prepare a short report on the pros and cons of your two visualizations, and give suggestions for improvements. Compare with the outcomes of other students' work.
+
+####Sample data
+
+* tba
