@@ -13,7 +13,8 @@
 
 ###Required reading
 
-tba
+* Drucker, Johanna (2011). "Humanities Approaches to Graphical Display." _Digital Humanities Quarterly_ 5.1. Available: <http://www.digitalhumanities.org/dhq/vol/5/1/000091/000091.html>
+* tba
 
 ###Further readings
 
