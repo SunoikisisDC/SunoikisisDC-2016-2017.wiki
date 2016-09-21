@@ -8,7 +8,7 @@ tba
 
 ###Required reading
 
- * Isaksen in DM 4
+ * Isaksen, Leif (2008). "The application of network analysis to ancient transport geography: A case study of Roman Baetica." _Digital Medievalist_ 4. Available: <http://www.digitalmedievalist.org/journal/4/isaksen/>
  * Broux?
 
 ###Further readings
