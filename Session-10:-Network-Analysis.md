@@ -8,7 +8,8 @@ tba
 
 ###Required reading
 
-tba
+ * Isaksen in DM 4
+ * Broux?
 
 ###Further readings
 
