@@ -4,7 +4,11 @@
 
 ###Outline
 
-tba
+This session will present (etc. ...)
+
+ * Introduction to networking (GW)
+ * Case studies (SV & GW)
+ * Gephi software demo and exercise (SV)
 
 ###Required reading
 
