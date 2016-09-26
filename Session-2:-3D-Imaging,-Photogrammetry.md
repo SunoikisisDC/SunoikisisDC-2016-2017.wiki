@@ -13,7 +13,10 @@ tba
 
 ###Further readings
 
-tba
+ * Schenk, T. (2005). "Introduction to Photogrammetry." Available: <http://libvolume3.xyz/civil/btech/semester7/photogrammetryandremotesensing/photogrammetry/photogrammetrynotes1.pdf> 
+ * Böhler, W. & A. Marbs (2004). “3D scanning and photogrammetry for heritage recording: a comparison.” In _Proceedings of the 12th International Conference on Geoinformatics._ Pp. 291-298. Available: <http://fromto.hig.se/~bjg/geoinformatics/files/p291.pdf>
+ * Kadobayashi et al. (2004). “Comparison and Evaluation of Laser Scanning and Photogrammetry and Their Combined Use for Digital Recording of Cultural Heritage.” _ISPRS Congress._ Pp. 401-07. Available: <http://www.cartesia.es/geodoc/isprs2004/comm5/papers/586.pdf>
+ * tba
 
 ###Essay title
 
