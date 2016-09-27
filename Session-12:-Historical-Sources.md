@@ -32,5 +32,5 @@ Discuss, with reference to one case study (e.g., by choosing one author), conten
 * Search the DFHG collection by higlighting Greek and Latin words with the mouse in the [DFHG main page](http://www.dfhg-project.org/DFHG/) and/or by searching words directly in the [search tool](http://www.dfhg-project.org/DFHG/search.php). 
 * Use the [DFHG Digger](http://www.dfhg-project.org/DFHG/digger.php) to filter the collection according to authors, works, work sections, and book numbers.
 * Export DFHG citations by selecting a portion of text holding down the ALT-key (for instructions please read the DFHG Project description).
-* Correct OCR mistakes using the “edit” function throough the search functions (for instructions please read the DFHG Project description).
+* Correct OCR mistakes using the “edit” function through the search functions (for instructions please read the DFHG Project description).
 * Query the [DFHG API](http://www.dfhg-project.org/DFHG/api.php) with author names and fragment numbers.
