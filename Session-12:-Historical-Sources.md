@@ -3,7 +3,7 @@
 **Session coordinator**: Monica Berti (University of Leipzig)
 
 ###Summary
-In this session students will work historical sources that are lost in the original form but still extant as quotations and text reuses in later texts. These sources are called textual fragments and they belong to the so called fragmentary literature. The session will focus on Greek historical fragments and students will work with the collection of the [Digital Fragmenta Historicorum Graecorum (DFHG)](http://www.dfhg-project.org/).
+In this session students will work with historical sources that are lost in the original form but still extant as quotations and text reuses in later texts. These sources are called textual fragments and they belong to the so called fragmentary literature. The session will focus on Greek historical fragments and students will work with the collection of the [Digital Fragmenta Historicorum Graecorum (DFHG)](http://www.dfhg-project.org/).
 
 ###Outline
 * the DFHG collection: characteristics and features;
@@ -33,3 +33,4 @@ tba
 * Use the [DFHG Digger](http://www.dfhg-project.org/DFHG/digger.php) to filter the collection according to authors, works, work sections, and book numbers.
 * Export DFHG citations by selecting a portion of text holding down the ALT-key (for instructions please read the DFHG website description).
 * Correct OCR mistakes using the “edit” function throough the search functions (for instructions please read the DFHG website description).
+* Query the [DFHG API](http://www.dfhg-project.org/DFHG/api.php) with author names and fragment numbers.
