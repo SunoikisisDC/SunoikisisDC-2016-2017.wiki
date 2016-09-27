@@ -25,7 +25,7 @@ In this session students will work with historical sources that are lost in the 
 
 ###Essay title
 
-tba
+Discuss, with reference to one case study (e.g., by choosing one author), contents, features and search results that can be obtained by using the DFHG collection of Greek historical fragments
 
 ###Practical exercise
 
