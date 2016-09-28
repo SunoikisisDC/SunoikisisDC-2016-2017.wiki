@@ -1,5 +1,7 @@
 ## Programme
 
+All common sessions may be followed on the [SunoikisisDC YouTube channel](https://www.youtube.com/channel/UCjwSzxMtwDaPu6JvG1GquOw).
+
 1. Sep 29. [Introduction: Object artefact script](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Session-1:-Object-Artefact-Script) (Gabriel Bodard)
 2. Oct 6. [3D Imaging, Photogrammetry](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Session-2:-3D-Imaging,-Photogrammetry) (Sebastian Heath)
 3. Oct 13. [Geography 1: Gazetteers](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Session-3:-Geography-1: Gazetteers) (Valeria Vitale, Usama Gad and Gabriel Bodard)
