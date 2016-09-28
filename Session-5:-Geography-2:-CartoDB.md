@@ -1,6 +1,6 @@
 **Date**: Thursday, October 27, 2016, 16h00 (UK time)
 
-**Session coordinator**: Tom Elliott (Insitite for the Study of the Ancient World, NYU)
+**Session coordinator**: [Tom Elliott](http://www.paregorios.org/) ([Institute for the Study of the Ancient World, NYU](http://isaw.nyu.edu))
 
 ###Outline
 
