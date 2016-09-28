@@ -26,4 +26,6 @@ tba
 
 ###Practical exercise
 
-tba
+ * [Create a free account on the _Carto_ platform](https://carto.com/signup).
+ * Bring along the CSV file of place data you created for the exercise in [session 3](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Session-3:-Geography-1:-Gazetteers).
+ * ...
