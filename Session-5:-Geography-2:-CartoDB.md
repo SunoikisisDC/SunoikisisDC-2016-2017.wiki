@@ -18,7 +18,7 @@ We will build on the foundation of [the third session (gazetteers)](https://gith
 
 ###Further readings
 
-tba
+ * Thomas Chapman, "[R.I.P. to the Cartographic Priesthood](http://mediacommons.futureofthebook.org/question/how-can-we-better-use-data-andor-research-visualization-humanities/response/rip-cartographi)", _Media Commons_, 2014.
 
 ###Essay title
 
