@@ -12,8 +12,8 @@ This session will present (etc. ...)
 
 ###Required reading
 
+ * Harris Cline, Diane (2012). "Six Degrees of Alexander: Social Network Analysis as a Tool for Ancient History." _Ancient History Bulletin_ 26, 59‐69. Available: <http://dianehcline.com/files/5214/0648/4349/0006b.HarrisCline_1_2.pdf>
  * Isaksen, Leif (2008). "The application of network analysis to ancient transport geography: A case study of Roman Baetica." _Digital Medievalist_ 4. Available: <http://www.digitalmedievalist.org/journal/4/isaksen/>
- * Broux?
 
 ###Further readings
 
