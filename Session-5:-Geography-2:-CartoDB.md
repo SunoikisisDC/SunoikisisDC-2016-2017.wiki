@@ -8,7 +8,8 @@ We will build on the foundation of [the third session (gazetteers)](https://gith
 
 ###Required reading
 
-tba
+* Kenneth E. Foote, and Donald J. Huebner, ‘[Error, Accuracy, and Precision](http://www.colorado.edu/geography/gcraft/notes/error/error_f.html)’, The Geographer’s Craft, 1995.
+
 
 ###Further readings
 
