@@ -2,6 +2,8 @@
 
 **Session coordinator**: Gabriel Bodard (Institute of Classical Studies)
 
+**YouTube link**: https://youtu.be/mDNTDBTdOQ0
+
 ###Outline
 
 This session introduces the Sunoikisis teaching model, the Sunoikisis Digital Classics programme, and the syllabus for this semester's module. We shall discuss some of the features of historical artefacts and landscapes, including objects with texts inscribed on them and the structured data recorded about human-created or -affected artefacts, and how the topics presented in this semester combine to help us study them.
