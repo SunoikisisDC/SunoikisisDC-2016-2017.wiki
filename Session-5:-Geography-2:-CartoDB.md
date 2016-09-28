@@ -9,11 +9,11 @@ We will build on the foundation of [the third session (gazetteers)](https://gith
 ###Required reading
 
 * Kenneth E. Foote, Shannon Crum, and Natalia Vorotyntseva, "Cartographic Communication", _The Geographer's Craft_, 1995 (with subsequent revisions). Read the following sections:
-  * [1. The Value of Maps](http://www.colorado.edu/geography/gcraft/notes/cartocom/cartocom_f.html)
-  * [2. Cartography as Communication](http://www.colorado.edu/geography/gcraft/notes/cartocom/cartocom_f.html)
-  * [3. What Is a Good Map?](http://www.colorado.edu/geography/gcraft/notes/cartocom/cartocom_f.html)
-  * [4. Basic Elements of Map Composition](http://www.colorado.edu/geography/gcraft/notes/cartocom/cartocom_f.html)
-  * [5. The Cartographer's Palette: The Semiotics of Cartography](http://www.colorado.edu/geography/gcraft/notes/cartocom/cartocom_f.html)
+  * 1. The Value of Maps
+  * 2. Cartography as Communication
+  * 3. What Is a Good Map?
+  * 4. Basic Elements of Map Composition
+  * 5. The Cartographer's Palette: The Semiotics of Cartography
 * Kenneth E. Foote and Donald J. Huebner, ‘[Error, Accuracy, and Precision](http://www.colorado.edu/geography/gcraft/notes/error/error_f.html)’, _The Geographer’s Craft_, 1995 (with subsequent revisions).
 
 ###Further readings
