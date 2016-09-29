@@ -15,37 +15,37 @@ In particular, the focus will be on the creation and use of explicit conceptual 
 
 ###Required reading
 
-Pasin, Michele and Arianna Ciula. “[Laying the Conceptual Foundations for Data Integration in the Humanities](http://www.box.net/shared/afp9ch85yk).” Proceedings of the Digital Humanities Conference (DH09), University of Maryland, USA June 2009 pp. 211-215.  
+Pasin, Michele and Arianna Ciula. “[Laying the Conceptual Foundations for Data Integration in the Humanities](http://www.box.net/shared/afp9ch85yk).” *Proceedings of the Digital Humanities Conference* (DH09), University of Maryland, USA June 2009 pp. 211-215.  
  
-Gill, Tony. “[Building semantic bridges between museums, libraries and archives: The CIDOC Conceptual Reference Model](http://firstmonday.org/ojs/index.php/fm/article/view/1145/1065).” First Monday 9.5 (May 2004).  
+Gill, Tony. “[Building semantic bridges between museums, libraries and archives: The CIDOC Conceptual Reference Model](http://firstmonday.org/ojs/index.php/fm/article/view/1145/1065).” *First Monday* 9.5 (May 2004).  
 
 ###Further readings (Open Access)
 
-Ciula, Arianna and Cristina Marras. “[Circling around texts and language: towards pragmatic modelling in Digital Humanities](http://www.digitalhumanities.org/dhq/vol/10/3/000258/000258.html).” Digital Humanities Quarterly 10.3 (2016)  
+Ciula, Arianna and Cristina Marras. “[Circling around texts and language: towards pragmatic modelling in Digital Humanities](http://www.digitalhumanities.org/dhq/vol/10/3/000258/000258.html).” *Digital Humanities Quarterly* 10.3 (2016)  
  
 CRMinf: the Argumentation Model, version 0.7 (February 2015). An Extension of CIDOC-CRM to support argumentation. Available: [docx](http://www.cidoc-crm.org/CRM-Extensions/CRMinf/0.7/CRMinf-0.7.docx) file, [pdf](http://www.cidoc-crm.org/CRM-Extensions/CRMinf/0.7/CRMinf-0.7.pdf) file (650 Kb), [rdfs](http://www.cidoc-crm.org/CRM-Extensions/CRMinf/0.7/CRMinf_v0.7a.rdfs) file. See also http://new.cidoc-crm.org/crminf/home-4  
   
-Eide, Øyvind. “[Ontologies, Data Modeling, and TEI](http://jtei.revues.org/1191)”, Journal of the Text Encoding Initiative [Online], Issue 8 | December 2014 - December 2015. DOI: 10.4000/jtei.1191  
+Eide, Øyvind. “[Ontologies, Data Modeling, and TEI](http://jtei.revues.org/1191)”, *Journal of the Text Encoding Initiative [Online]*, Issue 8 | December 2014 - December 2015. DOI: 10.4000/jtei.1191  
 
 Flanders, Julia and Fotis Jannidis (2015). [Knowledge Organization and Data Modeling in the Humanities](https://opus.bibliothek.uni-wuerzburg.de/frontdoor/index/index/docId/11127). [White Paper].  
  
-Jordanous, Anna, Mark Hedges, K. Faith Lawrence and Charlotte Tupman. “[Exploring Manuscripts: Sharing Ancient Wisdoms across the Semantic Web](https://kar.kent.ac.uk/42377/)” Proceedings of the 2nd International Conference on Web Intelligence, Mining and Semantics, Craiova, Romania (2012).  
+Jordanous, Anna, Mark Hedges, K. Faith Lawrence and Charlotte Tupman. “[Exploring Manuscripts: Sharing Ancient Wisdoms across the Semantic Web](https://kar.kent.ac.uk/42377/)” *Proceedings of the 2nd International Conference on Web Intelligence, Mining and Semantics*, Craiova, Romania (2012).  
  
-Kontiza, Kalliopi, Antonis Bikakis, Rob Miller. “[Cognitive-based Visualization of Semantically Structured Cultural Heritage Data](http://ceur-ws.org/Vol-1456/paper6.pdf)” CEUR Workshop Proceedings Volume 1456, pp. 61-68.  
+Kontiza, Kalliopi, Antonis Bikakis, Rob Miller. “[Cognitive-based Visualization of Semantically Structured Cultural Heritage Data](http://ceur-ws.org/Vol-1456/paper6.pdf)” *CEUR Workshop Proceedings* Volume 1456, pp. 61-68.  
  
 Oldman, Dominic and CRM Labs. [CIDOC CRM Primer - version 1.2](https://docs.google.com/viewer?a=v&pid=sites&srcid=cmVzZWFyY2hzcGFjZS5vcmd8cmVzZWFyY2hzcGFjZXxneDo3ODlmYzliOGU2MGEzYTNj). Donna Kurtz (ed), August 2014.  
 
-Oldman, Dominic, Martin Doerr, Gerald de Jong, Barry Norton, Thomas Wikman. “[Realizing Lessons of the Last 20 Years: A Manifesto for Data Provisioning & Aggregation Services for the Digital Humanities (A Position Paper)](http://www.dlib.org/dlib/july14/oldman/07oldman.html).” D-Lib Magazine July/August 2014 Volume 20, Number7/8 doi:10.1045/july2014-oldman  
+Oldman, Dominic, Martin Doerr, Gerald de Jong, Barry Norton, Thomas Wikman. “[Realizing Lessons of the Last 20 Years: A Manifesto for Data Provisioning & Aggregation Services for the Digital Humanities (A Position Paper)](http://www.dlib.org/dlib/july14/oldman/07oldman.html).” *D-Lib Magazine* July/August 2014 Volume 20, Number7/8 doi:10.1045/july2014-oldman  
  
 Stead, Stephen. CIDOC-CRM Video Tutorial (2008) http://www.cidoc-crm.org/cidoc_tutorial/ 
 
 ###Further readings (not Open Access)  
 
-Ciula, Arianna and Øyvind Eide. Reflections on cultural heritage and digital humanities: modelling in practice and theory. In Proceedings of the First International Conference on Digital Access to Textual Cultural Heritage (DATeCH '14). ACM, New York, NY, USA, 35-41.  
+Ciula, Arianna and Øyvind Eide. Reflections on cultural heritage and digital humanities: modelling in practice and theory. In *Proceedings of the First International Conference on Digital Access to Textual Cultural Heritage* (DATeCH '14). ACM, New York, NY, USA, 35-41.  
 
-Ciula, Arianna, Paul Spence, and José Miguel Vieira. “Expressing Complex Associations in Medieval Historical Documents: The Henry III Fine Rolls Project.” Literary and Linguistic Computing 23.3 (2008): 311–25.  
+Ciula, Arianna, Paul Spence, and José Miguel Vieira. “Expressing Complex Associations in Medieval Historical Documents: The Henry III Fine Rolls Project.” *Literary and Linguistic Computing* 23.3 (2008): 311–25.  
  
-Pasin, Michele, and John Bradley. “Factoid-Based Prosopography and Computer Ontologies: Towards an Integrated Approach.” Literary and Linguistic Computing, June 29, 2013.
+Pasin, Michele, and John Bradley. “Factoid-Based Prosopography and Computer Ontologies: Towards an Integrated Approach.” *Literary and Linguistic Computing*, June 29, 2013.
 
 ###Essay title
 
