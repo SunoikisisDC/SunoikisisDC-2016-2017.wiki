@@ -8,7 +8,7 @@ We will build on the foundation of [the third session (gazetteers)](https://gith
 
 ###Required reading
 
-* Kenneth E. Foote, Shannon Crum, and Natalia Vorotyntseva, "Cartographic Communication", _The Geographer's Craft_, 1995 (with subsequent revisions). Read the following sections:
+* Kenneth E. Foote, Shannon Crum, and Natalia Vorotyntseva, "[Cartographic Communication](http://www.colorado.edu/geography/gcraft/notes/cartocom/cartocom_f.html)", _The Geographer's Craft_, 1995 (with subsequent revisions). Read the following sections:
   * 1. The Value of Maps
   * 2. Cartography as Communication
   * 3. What Is a Good Map?
