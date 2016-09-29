@@ -4,15 +4,36 @@
 
 ###Outline
 
-tba
+This session will survey some of the techniques available for structuring data and finding information in data that has been structured by others. Formal data structures in computing will be introduced, and we will relate these to some of the data formats and encodings found in use today in the field of ancient studies, including:
+
+* Comma-Separated Values (CSV)
+* JavaScript Object Notation (JSON) and its specializations GeoJSON and JSON-LD
+* Extensible Markup Language (XML) and its use in the Text Encoding Initiative (TEI) and EpiDoc encodings. 
+
+We will also address query and data-manipulation languages suited to these formats, including:
+
+* Regular Expressions (regexes): for text of various kinds
+* XPATH: for XML
+* SQL: for tabular data, such as that found in CSV
+* Python dictionaries and JavaScript associative arrays
 
 ###Required reading
 
-tba
+* ‘Data Structure’, Wikipedia, the Free Encyclopedia, 2016 <https://en.wikipedia.org/w/index.php?title=Data_structure&oldid=740892231>
+* ‘Data Manipulation Language’, Wikipedia, the Free Encyclopedia, 2016 <https://en.wikipedia.org/w/index.php?title=Data_manipulation_language&oldid=723127954>
+* ‘Regular Expression Tutorial - Learn How to Use Regular Expressions’ <http://www.regular-expressions.info/tutorial.html>
 
 ###Further readings
 
-tba
+* ‘List of File Formats’, Wikipedia, the Free Encyclopedia, 2016 <https://en.wikipedia.org/w/index.php?title=List_of_file_formats&oldid=741522273>
+* Y. Shafranovich, Common Format and MIME Type for Comma-Separated Values (CSV) Files, Internet Engineering Task Force (IETF) Request for Comments (Internet Engineering Task Force (IETF), October 2005) <https://tools.ietf.org/html/rfc4180>
+* T. Bray, The JavaScript Object Notation (JSON) Data Interchange Format, Internet Engineering Task Force (IETF) Request for Comments (Internet Engineering Task Force (IETF), March 2014) <https://tools.ietf.org/html/rfc7159>
+* H. Butler, M. Daly, A. Doyle, S. Gillies, S. Hagen, and T. Schaub, The GeoJSON Format, Internet Engineering Task Force (IETF) Request for Comments (Internet Engineering Task Force (IETF), August 2016) <https://tools.ietf.org/html/rfc7946>
+* ‘JSON-LD - JSON for Linking Data’ <http://json-ld.org/>
+
+
+
+
 
 ###Essay title
 
