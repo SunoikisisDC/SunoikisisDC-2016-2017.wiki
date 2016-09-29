@@ -23,7 +23,7 @@ Drucker, Johanna. 2012. [Humanistic Theory and Digital Scholarship](http://dhdeb
 
 ###Essay title
 
-‘The theoretical underpinnings of humanistic interpretation are fundamentally at odds with the empirical approaches on which certain conventions of…spatial modeling are based' (Drucker 2012). Discuss the legitimacy of this claim with regard to GIS.
+‘The theoretical underpinnings of humanistic interpretation are fundamentally at odds with the empirical approaches on which certain conventions of…spatial modeling are based' (Drucker 2012). Discuss the validity of this statement with regard to GIS.
 
 ###Practical exercise
 
