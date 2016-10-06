@@ -14,7 +14,7 @@ Heath, S. 2015. Closing Gaps with Low-Cost 3D. In: B. Olson and W. Caraher. *Vis
 
 Poehler, E. 2015. Photogrammetry on the Pompeii Quadriporticus Project. In: B. Olson and W. Caraher. *Visions of Substance: 3D Imaging in Mediterranean Archaeology*, pp. 87-99.
 
-*Visions of Substance* is available on [DropBox](https://dl.dropboxusercontent.com/u/16994195/Vision_of_Substance_DigitalBook_PUB.pdf))
+*Visions of Substance* is available on [DropBox](https://dl.dropboxusercontent.com/u/16994195/Vision_of_Substance_DigitalBook_PUB.pdf)
 
 ###Further readings
 
