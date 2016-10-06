@@ -4,6 +4,8 @@
 
 **YouTube link**: https://youtu.be/1klrWS8hZnY
 
+[Session outline](https://docs.google.com/document/d/1338EzR5PQrmniuzWGe8qblFrHFDg2y53-KlW4KweR6A/edit?ts=57f64054#heading=h.hxgzo8o40iux) (Google doc)
+
 ###Outline
 
 In this session students will work with 3D models as well as be introduced to techniques and tools for making 3D models from photographs. 3D data is becoming pervasive in archaeology, both in the field and as a means of communicating with general audiences. During the session, students will use their computers to view models, look at and discuss some of the current efforts by museums to share (or not) 3D data, and survey software tools for working with the same. A focus will be the rapidly changing tools that are available for making models from photographs, a technique often referred to as "photogrammetry."
@@ -16,11 +18,9 @@ Poehler, E. 2015. Photogrammetry on the Pompeii Quadriporticus Project. In: B. O
 
 *Visions of Substance* is available on [DropBox](https://dl.dropboxusercontent.com/u/16994195/Vision_of_Substance_DigitalBook_PUB.pdf)
 
-###Further readings
 
 
-
-###Essay: Is 3D Data Useful
+###Essay: Is 3D Data Useful?
 
 Browse the following models on SketchFab:
 
