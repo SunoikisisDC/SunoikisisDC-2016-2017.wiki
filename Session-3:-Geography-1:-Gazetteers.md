@@ -24,6 +24,6 @@ tba
 
 ###Practical exercise
 
-1. Create an account on the [Recogito platform](http://recogito.pelagios.org/) and send your username to Gabby so that we can share some map images with you.
-2. Choose one or more of the maps in the shared set (either in Arabic, if you are able to read that, or Latin) and annotate at least 20–30 places (more if you like!) within it. For each place, offer a transcription, and if possible a georesolution to Pleiades or another gazetteer.
+1. Create an account on the [Recogito platform](http://recogito.pelagios.org/) and send your username to Valeria so that we can share some map images with you.
+2. Choose one or more of the maps in the shared set (either in Arabic, if you are able to read that, or Latin/Greek) and annotate at least 20–30 places (more if you like!) within it. For each place, offer a transcription, and if possible a georesolution to Pleiades or another gazetteer.
 3. Download the data as "CSV" (comma separated values) format, and open it in a spreadsheet tool (e.g. Excel, GoogleSheets, Libre Office, Numbers). Study the data and see if you can understand what all the columns represent. Keep the CSV file, as you will use it in a later class.
