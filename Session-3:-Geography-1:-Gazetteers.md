@@ -8,6 +8,8 @@
 
 [Modelling geographical information in Pleiades] (https://github.com/valeriavitale/Sunoikisis3D/blob/master/ICS03_pleiades.pdf)
 
+[Linked Open Data and Ancient Places] (https://docs.google.com/presentation/d/1zkCKJUnsSYpKG22wZPRgRBrzTYc8ynMa9nqm4Batdho/edit?usp=sharing)
+
 [Introduction to CALCS project] (https://docs.google.com/presentation/d/1MdU3q75Mskf4uxM_dJcoP2lOuFVm1fn7PalDuC2Od9E/edit?usp=sharing)
 
 ###Outline
