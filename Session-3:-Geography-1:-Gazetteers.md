@@ -4,6 +4,12 @@
 
 **YouTube link**: https://youtu.be/QlB0w0_2dso
 
+**Slides**:
+
+[Modelling geographical information in Pleiades] (https://github.com/valeriavitale/Sunoikisis3D/blob/master/ICS03_pleiades.pdf)
+
+[Introduction to CALCS project] (https://docs.google.com/presentation/d/1MdU3q75Mskf4uxM_dJcoP2lOuFVm1fn7PalDuC2Od9E/edit?usp=sharing)
+
 ###Outline
 
 In this session we shall present the Pleiades gazetteer of ancient world places, and the geographic information model behind it. We will then discuss the Linked Ancient World Data ecosystem, and in particular the role within it of the Pelagios project and Recogito annotation tool. Finally we will introduce CALCS, a pilot project adding Arabic and Ottoman names to formerly classical sites in Pleiades and making maps and documents available for annotation in Pelagios.
