@@ -24,6 +24,7 @@ In this session we shall present the Pleiades gazetteer of ancient world places,
 ###Further readings
 
 * Bodard, Gabriel and Valeria Vitale (2016). "Cross-cultural After-Life of Classical Sites: including Arabic names in the Greco-Roman atlas." _Pelagios Commons._ Available: <http://commons.pelagios.org/2016/08/cross-cultural-after-life-of-classical-sites/>
+* Vitale, Valeria (2016). "CALCS: notes on a journey into and through Arabic place-names" _Pelagios Commons._ Available: <http://commons.pelagios.org/2016/10/calcs-notes-on-a-journey-into-and-through-arabic-place-names/>
 * tba
 
 ###Essay title
