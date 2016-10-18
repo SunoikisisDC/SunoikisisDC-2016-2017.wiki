@@ -36,3 +36,4 @@ Build a model of the Ekklesiasterion of the Temple of Isis in Pompeii using Sket
 ####Instructions:
 * [Handout with step-by-step instructions](https://github.com/SunoikisisDC/SunoikisisDC-2016/blob/master/SunoikisisDC2016_SummerSemester_Slides/08_handout1_exercise.pdf)
 * [PDF with photographic and other documentation for the Ekklesiasterion](https://github.com/SunoikisisDC/SunoikisisDC-2016/blob/master/SunoikisisDC2016_SummerSemester_Slides/08_handout2_documentation.pdf)
+* [Textures for the 3D modelling exercise (zip format)](https://github.com/valeriavitale/Sunoikisis3D/blob/master/EkklesiasterionTextures%20COMPLETE.zip)
