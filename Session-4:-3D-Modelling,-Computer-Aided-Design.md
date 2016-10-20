@@ -2,6 +2,8 @@
 
 **Session coordinator**: Valeria Vitale (King's College London)
 
+**YouTube link**: https://youtu.be/yk0svk9mCn8
+
 ###Summary
 
 This session will introduce the principles of 3D modelling and computer aided design (CAD) for archaeological heritage, especially the importance of transparency and documentation as requirements for academic seriousness in 3D research. We shall give an overview of one simple software application (Sketchup Make) and give students an exercise to build and document an ancient building for further discussion.
