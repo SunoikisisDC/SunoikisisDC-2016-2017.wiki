@@ -32,4 +32,6 @@ tba
 
  * [Create a free account on the _Carto_ platform](https://carto.com/signup).
  * Bring along the CSV file of place data you created for the exercise in [session 3](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Session-3:-Geography-1:-Gazetteers).
- * ...
+ * Using your "dashboard" (look under your user profile icon), select the "New Map" option. You'll be prompted to "add datasets".
+ * On the "Add datasets" page, select "connect dataset" and then use the controls to upload your CSV file. Note that you may be prompted for additional information about the CSV file, or you may even encounter errors. If the file fails to import, inspect it in a text editor to see if it conforms to the guidelines for CSV files given on the [Carto "Supported Geospatial Data Formats" page](https://carto.com/docs/carto-engine/import-api/importing-geospatial-data/#supported-geospatial-data-formats).
+ * Once you've successfully imported the CSV file, Carto will present you with a basic map view. Experiment with the controls Carto gives you to format and refine your map to your satisfaction. Don't hesitate to consult [the Carto Documentation section early and often](https://carto.com/docs)!
