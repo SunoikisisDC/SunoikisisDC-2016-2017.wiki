@@ -1,6 +1,6 @@
-**Date**: Thursday, November 3, 2016, 16h00 (UK time)
+**Date**: Thursday, November 3, 2016, 15h30–16h45 (UK time)
 
-**Session coordinator**: Leif Isaksen (Lancaster University)
+**Session coordinator**: Leif Isaksen (Lancaster University) and Alegria Perez (School of Advanced Study)
 
 ###Outline
 
