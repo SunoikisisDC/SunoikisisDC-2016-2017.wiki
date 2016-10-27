@@ -26,7 +26,7 @@ We will build on the foundation of [the third session (gazetteers)](https://gith
 
 ###Essay title
 
-tba
+"Considerations for spatial data collection and map design to accompany my most recent research paper or essay."
 
 ###Practical exercise
 
