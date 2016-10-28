@@ -2,6 +2,8 @@
 
 **Session coordinator**: Leif Isaksen (Lancaster University) and Alegria Perez (School of Advanced Study)
 
+**YouTube link**: https://youtu.be/3jiKy1sj39w
+
 ###Outline
 
 In this session we will look at the most commonly-used spatial technology: Geographic Information Systems (GIS). We will cover the basic principles underlying it, offer a brief overview of the interface of [QGIS](http://www.qgis.org/en/site/), a Free and Open Source GIS package, survey some of the applications of GIS most frequently used by humanists, and finish with a discussion of its limitations as well as the opportunities it provides.
