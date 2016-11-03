@@ -33,11 +33,11 @@ Documentation to assist with some of the steps in this exercise can be found in 
 
 You can use the [CSV file of hillfort data](https://dl.dropboxusercontent.com/u/18447022/Sunoikisis/data/LargeForts.csv) from [CANMORE](https://canmore.org.uk/) and [HydroSHEDS](http://www.hydrosheds.org/) [rivers Shapefile](https://dl.dropboxusercontent.com/u/18447022/Sunoikisis/data/eu_bas_15s_beta/rivers.zip), but you are encouraged to experimen with your own data as well.
 
-1.   Download the latest version of [QGIS](http://www.qgis.org/en/site/forusers/download.html) and install the OpenLayers plug in
+1.   Download the latest version of [QGIS](http://www.qgis.org/en/site/forusers/download.html) and using the 'Plugins | Manage and install plugins...' menu item, install the OpenLayers plug in
 
-2.   Add a map background from any of the OpenLayers data (OpenStreet, Google, Bing) and check coordinate reference system
+2.   Using the 'Web | Openlayers plugin...' menu item, add a map background from any of the OpenLayers data (OpenStreet, Google, Bing) and check coordinate reference system
 
-3.   Add a vector layer using [CSV](https://en.wikipedia.org/wiki/Comma-separated_values) file (point data), explore data with the attribute table, change symbology. 
+3.   Add a vector layer using [CSV](https://en.wikipedia.org/wiki/Comma-separated_values) file (point data). If you are using the hillforts file, make sure that the coordinate reference system is set to OSGB36 (EPSG:7405). Explore data with the attribute table, and change its symbology.
 
 4.   Add a vector layer using [Shapefile](https://en.wikipedia.org/wiki/Shapefile) (line data)and change symbology
 
