@@ -29,4 +29,18 @@ Drucker, Johanna. 2012. [Humanistic Theory and Digital Scholarship](http://dhdeb
 
 ###Practical exercise
 
-tba
+Documentation to assist with some of the steps in this exercise can be found in the [QGIS User Guide](http://docs.qgis.org/2.14/en/docs/user_manual/). The exercise can also be adapted to ESRI's [ArcGIS](https://www.arcgis.com/features/index.html).
+
+1.   Download the latest version of [QGIS](http://www.qgis.org/en/site/forusers/download.html) and install the OpenLayers plug in
+
+2.   Add a map background from any of the OpenLayers data (OpenStreet, Google, Bing) and check coordinate reference system
+
+3.   Add a vector layer using [CSV](https://en.wikipedia.org/wiki/Comma-separated_values) file (point data), explore data with the attribute table, change symbology. 
+
+4.   Add a vector layer using [Shapefile](https://en.wikipedia.org/wiki/Shapefile) (line data)and change symbology
+
+5.   Using the 'Vector | Geoprocessing Tools ... | Buffer(s)' menu item, Create a buffer of 10m around line features and save it as new layer
+
+6.   Using Project | New Print Composer' menu item, create a new map, and add any relevant map features (scale bar, legend, north arrow)
+
+7.   Export the map as a pdf (A4 printing) and kml (for Google Earth)
