@@ -31,6 +31,8 @@ Drucker, Johanna. 2012. [Humanistic Theory and Digital Scholarship](http://dhdeb
 
 Documentation to assist with some of the steps in this exercise can be found in the [QGIS User Guide](http://docs.qgis.org/2.14/en/docs/user_manual/). The exercise can also be adapted to ESRI's [ArcGIS](https://www.arcgis.com/features/index.html).
 
+You can use the [CSV file of hillfort data](https://dl.dropboxusercontent.com/u/18447022/Sunoikisis/data/LargeForts.csv) from [CANMORE](https://canmore.org.uk/) and [HydroSHEDS](http://www.hydrosheds.org/) [rivers Shapefile](https://dl.dropboxusercontent.com/u/18447022/Sunoikisis/data/eu_bas_15s_beta/rivers.zip), but you are encouraged to experimen with your own data as well.
+
 1.   Download the latest version of [QGIS](http://www.qgis.org/en/site/forusers/download.html) and install the OpenLayers plug in
 
 2.   Add a map background from any of the OpenLayers data (OpenStreet, Google, Bing) and check coordinate reference system
