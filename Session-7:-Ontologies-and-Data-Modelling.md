@@ -54,14 +54,15 @@ Using a concrete example of an historical or archeological source, reflect on th
 ###Practical exercise
 
 (option 1)  
-1. Open [this page](http://gapvis.hellespont.dainst.org/#book/1/read/89/pers1398714) of the [Hellespont Project](http://hellespont.dainst.org/) (for the CIDOC mapping in this project see http://hellespont.dainst.org/startpage/docu.html#Hellespont-CIDOC-Mapping-and-ThucDb)
 
+1. Open [this page](http://gapvis.hellespont.dainst.org/#book/1/read/89/pers1398714) of the [Hellespont Project](http://hellespont.dainst.org/) (for the CIDOC mapping in this project see http://hellespont.dainst.org/startpage/docu.html#Hellespont-CIDOC-Mapping-and-ThucDb)
 2. Can you identify the types of historical entities modelled in this resource?  
 3. What is their relationship to the text (e.g. do references in the texts and names in the map vary?)  
 4. What can you say about the relevant conceptual model used to represent them (i.e. what aspects of the entities have been modelled?)  
 5. Can you identify some examples of co-reference with other resources? What other resources are linked up via the Hellespont Project conceptual models of historical entities? What challenges does integration of different resources around supposedly the same historical entities pose?  
 
 (option 2)  
+
 1. Based on the example shown in class concerning place names, a TEI xml file encoding information about a person according to the Text Encoding Initiative guidelines will be provided.  
 2. Read the [scope note for E21 person entity](www.cidoc-crm.org/sites/default/files/cidoc_crm_version_6.2.pdf) (p.13) of the CIDOC_CRM model - a graph showing an example will also be made available.  
 3. What you can say about the different way of conceptualising a person entity in these two models (TEI and CIDOC-CRM ontology)?  
