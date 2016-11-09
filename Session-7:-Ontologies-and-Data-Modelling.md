@@ -2,14 +2,16 @@
 
 **Session coordinators**: [Arianna Ciula](http://www.roehampton.ac.uk/staff/Arianna-Ciula/) (Roehampton University) and [Charlotte Tupman](https://humanities.exeter.ac.uk/staff/tupman/) (University of Exeter)
 
+*YouTube link*: https://youtu.be/pRAT10sdsd8
+
 ###Outline
 
 This session will introduce:
 
-The concept of an ontology as a special kind of data model;
-The components of an ontological analysis to create and document such data models;
-Some formalisms to express such ontologies;
-The application of ontologies in digital classics and history.
+* The concept of an ontology as a special kind of data model;
+* The components of an ontological analysis to create and document such data models;
+* Some formalisms to express such ontologies;
+* The application of ontologies in digital classics and history.
 
 In particular, the focus will be on the creation and use of explicit conceptual models for cultural heritage documentation (with particular reference to the core ontology [CIDOC Conceptual Reference Model](http://www.cidoc-crm.org/)) as well as historical research. Emphasis will be put on the challenges of connecting document-level evidence with the conceptualisation of historical entities and with historical assertions and interpretations. Examples from specific projects will be discussed.
 
