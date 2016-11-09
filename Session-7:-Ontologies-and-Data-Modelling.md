@@ -55,6 +55,7 @@ Using a concrete example of an historical or archeological source, reflect on th
 
 (option 1)  
 1. Open [this page](http://gapvis.hellespont.dainst.org/#book/1/read/89/pers1398714) of the [Hellespont Project](http://hellespont.dainst.org/) (for the CIDOC mapping in this project see http://hellespont.dainst.org/startpage/docu.html#Hellespont-CIDOC-Mapping-and-ThucDb)
+
 2. Can you identify the types of historical entities modelled in this resource?  
 3. What is their relationship to the text (e.g. do references in the texts and names in the map vary?)  
 4. What can you say about the relevant conceptual model used to represent them (i.e. what aspects of the entities have been modelled?)  
