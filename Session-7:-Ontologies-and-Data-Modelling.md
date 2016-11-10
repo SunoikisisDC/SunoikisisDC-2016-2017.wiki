@@ -4,6 +4,8 @@
 
 *YouTube link*: https://youtu.be/pRAT10sdsd8
 
+*Slides* will be uploaded shortly
+
 ###Outline
 
 This session will introduce:
