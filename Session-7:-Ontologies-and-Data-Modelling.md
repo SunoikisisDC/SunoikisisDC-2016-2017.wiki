@@ -67,7 +67,7 @@ Using a concrete example of an historical or archeological source, reflect on th
 
 (option 2)  
 
-1. Based on the example shown in class concerning place names, a TEI xml file encoding information about a person according to the Text Encoding Initiative guidelines is provided [here](goo.gl/hp79eR).   
+1. Based on the example shown in class concerning place names, a TEI xml file encoding information about a person according to the Text Encoding Initiative guidelines is provided [here](goo.gl/eniqfo).   
 2. Read the [scope note for E21 person entity](www.cidoc-crm.org/sites/default/files/cidoc_crm_version_6.2.pdf) (p.13) of the CIDOC_CRM model - to inform the comparisons, you can look also at these two CIDOC-CRM visualisations for [appellation](http://www.cidoc-crm.org/FunctionalUnits/appellation-information) and [nationality](http://www.cidoc-crm.org/FunctionalUnits/person-nationality-information).
 3. What you can say about the different way of conceptualising a person entity in these two models (TEI and CIDOC-CRM ontology)?  
 4. What aspects of the TEI model can/can’t you express in the CIDOC-CRM one? What is gained and what is lost in the process? 
