@@ -2,9 +2,9 @@
 
 **Session coordinators**: [Arianna Ciula](http://www.roehampton.ac.uk/staff/Arianna-Ciula/) (Roehampton University) and [Charlotte Tupman](https://humanities.exeter.ac.uk/staff/tupman/) (University of Exeter)
 
-*YouTube link*: https://youtu.be/pRAT10sdsd8
+**YouTube link**: https://youtu.be/pRAT10sdsd8
 
-*Slides* will be uploaded shortly
+**Slides**: goo.gl/5xTcWm
 
 ###Outline
 
