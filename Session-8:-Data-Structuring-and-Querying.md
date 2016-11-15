@@ -41,4 +41,8 @@ tba
 
 ###Practical exercise
 
-tba
+Create a geojson file in http://geojson.io
+
+or
+
+Edit the SPARQL queries on the Nomisma.org website to query numismatic data. http://nomisma.org/documentation/sparql .
