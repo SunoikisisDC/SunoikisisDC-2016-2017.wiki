@@ -1,4 +1,4 @@
-**Date**: Thursday, December 1, 2016, 16h00 (UK time)
+**Date**: Thursday, December 1, 2016, 15:00–16:15 (UK time)
 
 **Session coordinator**: Silke Vanbeselaere (KU Leuven) and Greg Woolf (Institute of Classical Studies)
 
