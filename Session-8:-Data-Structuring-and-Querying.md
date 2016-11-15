@@ -34,11 +34,6 @@ We will also address query and data-manipulation languages suited to these forma
 
 
 
-
-###Essay title
-
-tba
-
 ###Practical exercise
 
 Create a geojson file in http://geojson.io
