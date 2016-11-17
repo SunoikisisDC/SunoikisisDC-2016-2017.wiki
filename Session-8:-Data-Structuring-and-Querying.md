@@ -42,7 +42,8 @@ We will also address query and data-manipulation languages suited to these forma
 
 ###Practical exercise
 
-
+#####1. Querying
 Edit the SPARQL queries on the Nomisma.org website to query numismatic data. http://nomisma.org/documentation/sparql .
 
+#####2. Regular expressions
 Select and download a copy of an ancient text in English translation (e.g., via Perseus or another online textual source). Use a regular-expression-capable text editor or command-line tool to identify and extract all of the words in the text that begin with a capital letter. Arrange these words into a list, and then manually determine (with reference back to the text) which are proper nouns. Save these proper nouns in CSV format for use in additional processing.
