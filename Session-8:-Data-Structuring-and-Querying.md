@@ -4,6 +4,8 @@
 
 **YouTube link**: https://youtu.be/39Ao9_mfCxE
 
+** Sebastian's Google Doc**: (link)[https://docs.google.com/document/d/1jYVwDnf-AvUNuOHLNkvvnQJtaYoXqACCSl_QRhdwqls]
+
 ###Outline
 
 This session will survey some of the techniques available for structuring data and finding information in data that has been structured by others. Formal data structures in computing will be introduced, and we will relate these to some of the data formats and encodings found in use today in the field of ancient studies, including:
