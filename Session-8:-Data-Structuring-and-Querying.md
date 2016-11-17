@@ -4,7 +4,7 @@
 
 **YouTube link**: https://youtu.be/39Ao9_mfCxE
 
-** Sebastian's Google Doc**: (link)[https://docs.google.com/document/d/1jYVwDnf-AvUNuOHLNkvvnQJtaYoXqACCSl_QRhdwqls]
+** Sebastian's Google Doc**: https://docs.google.com/document/d/1jYVwDnf-AvUNuOHLNkvvnQJtaYoXqACCSl_QRhdwqls
 
 ###Outline
 
