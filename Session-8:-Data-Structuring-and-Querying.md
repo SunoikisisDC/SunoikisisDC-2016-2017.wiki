@@ -40,7 +40,7 @@ We will also address query and data-manipulation languages suited to these forma
 
 
 
-###Practical exercise
+###Practical exercises
 
 #####1. Querying
 Edit the SPARQL queries on the Nomisma.org website to query numismatic data. http://nomisma.org/documentation/sparql .
