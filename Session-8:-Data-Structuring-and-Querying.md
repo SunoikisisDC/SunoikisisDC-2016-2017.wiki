@@ -4,7 +4,7 @@
 
 **YouTube link**: https://youtu.be/39Ao9_mfCxE
 
-**Tom's Slides**: [a huge googly link](https://docs.google.com/presentation/d/1Kfhq6aG3HbYmEde1VcpVVS4Qz03_Aa1XQb3lrDFu-zU/edit?usp=sharing)
+**Tom's Slides**: [a huge googly link](https://docs.google.com/presentation/d/1Kfhq6aG3HbYmEde1VcpVVS4Qz03_Aa1XQb3lrDFu-zU/)
 
 **Sebastian's Google Doc**: https://docs.google.com/document/d/1jYVwDnf-AvUNuOHLNkvvnQJtaYoXqACCSl_QRhdwqls
 
