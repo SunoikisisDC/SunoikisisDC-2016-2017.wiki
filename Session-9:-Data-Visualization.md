@@ -34,4 +34,5 @@ tba
 
 ####Sample data
 
-* tba
+* [yearspub.dat](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/blob/master/datasets/S3-yearspub.dat)
+* [catalogue-3-cols.csv](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/blob/master/datasets/S9-catalogue-3-cols.csv)
