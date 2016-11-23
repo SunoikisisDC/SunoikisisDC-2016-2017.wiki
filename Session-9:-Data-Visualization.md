@@ -2,6 +2,8 @@
 
 **Session coordinators**: Jonathan Blaney, Sarah Milligan (Institute of Historical Research) and Jane Winters (School of Advanced Study)
 
+**YouTube link**: https://youtu.be/vxrrjmT8mig
+
 ###Outline
 
 * Introduction (5 mins, Jane)
