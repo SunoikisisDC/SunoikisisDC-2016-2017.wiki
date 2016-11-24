@@ -9,8 +9,8 @@
 * Introduction (5 mins, Jane)
 * Critiquing visusalistion (20 mins, Jane, Jonathan, Sarah)
 * Visualizing data with Tableau Public (10 mins, Sarah)
-* Outline of other tools (10 mins, Jonathan)
-* Visualisation issues (15 mins, Jane)
+* Outline of other tools (20 mins, Jonathan)
+* Visualisation issues (5 mins, Jane)
 * The exercise (5 mins, Gabby)
 
 ###Required reading
