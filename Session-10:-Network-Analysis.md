@@ -7,7 +7,8 @@
 This session will present (etc. ...)
 
  * Introduction to networking (GW)
- * Case studies (SV & GW)
+ * A case study on the use of network analysis in prosopography and Egyptian legal history (SV)
+ * A case study (GW)
  * Gephi software demo and exercise (SV)
 
 ###Required reading
