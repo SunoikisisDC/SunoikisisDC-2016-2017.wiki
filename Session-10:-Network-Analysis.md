@@ -29,4 +29,20 @@ tba
 
 ###Practical exercise
 
-tba
+1.	Using either one of the sample datasets below, or another relational dataset of your own, load the data in [Gephi](https://gephi.org/), and examine your data in the data laboratory. Consider the data (nodes and edges) that is present and think about what data would be useful to add to a (similar) relational dataset.
+2.	Try to find the best layout for your data and produce two or three different visualizations, while making sure that you have a good overview of the data. This will be a lot harder for those who have chosen a larger dataset.
+3.	Now run the statistics degree and modularity and revisit the data laboratory to find the individual measures. Find the actor/node with the highest degree in your table.
+4.	Modify the appearance of your network in the tab ‘Overview’ by changing the size of the nodes according to the attribute ‘degree’. Try out different node sizes to achieve a clearer network and easily find the node with the highest degree. 
+5.	Now modify the appearance of your network by changing the colour of your nodes according to the attribute ‘modularity class’. 
+6.	Experiment with several statistics and appearance attributes, add labels where informative and finally choose two networks to export and share with the class.
+7.	Prepare a short report on the pros and cons of your two network visualisations and what network analysis measures can tell (or not tell) you about your dataset. Compare with the outcomes of other students' work.  
+
+
+**Sample data**
+
+* [Comic and Hero Network](https://github.com/gephi/gephi/wiki/Datasets)  
+
+* [Word adjacencies](https://github.com/gephi/gephi/wiki/Datasets)  
+
+* [CLASS OF 1880/81](https://github.com/gephi/gephi/wiki/Datasets) (quickly read the article that comes with it to understand the different labels)
+
