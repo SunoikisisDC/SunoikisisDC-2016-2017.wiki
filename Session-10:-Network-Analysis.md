@@ -4,7 +4,7 @@
 
 ###Outline
 
-This session will present (etc. ...)
+This session outlines some of the uses of network theory of various kinds in ancient history and archaeology. We will introduce Social Network Theory and discuss a few examples of how it has been and is being used to look at Roman society. There will also be an introduction to social network analysis and visualization software, and an exercise to put this sill into practice.
 
  * Introduction to networking (GW)
  * A case study on the use of network analysis in prosopography and Egyptian legal history (SV)
