@@ -49,4 +49,4 @@ tba
 **Some more Gephi datasets**:
 
 * [Mattieu Totet's network data](https://github.com/totetmatt/gexf)
-* Hestia network data (tba)
+* [Herodotus Book 5 (from Hestia, (c) Elton Barker/Stefan Bouzarowski)](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/blob/master/datasets/Herodotus_book5_total.xlsx)
