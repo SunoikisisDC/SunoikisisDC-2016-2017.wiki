@@ -40,8 +40,13 @@ tba
 6. Experiment with several statistics and appearance attributes, add labels where informative and finally choose two networks to export and share with the class.
 7. Prepare a short report on the pros and cons of your two network visualisations and what network analysis measures can tell (or not tell) you about your dataset. Compare with the outcomes of other students' work.  
 
-**Sample data**
+**Sample data**:
 
 * [Comic and Hero Network](https://github.com/gephi/gephi/wiki/Datasets)  
 * [Word adjacencies](https://github.com/gephi/gephi/wiki/Datasets)  
 * [CLASS OF 1880/81](https://github.com/gephi/gephi/wiki/Datasets) (quickly read the article that comes with it to understand the different labels)
+
+**Some more Gephi datasets**:
+
+* [Mattieu Totet's network data](https://github.com/totetmatt/gexf)
+* Hestia network data (tba)
