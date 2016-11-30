@@ -46,7 +46,8 @@ tba
 * [Word adjacencies](https://github.com/gephi/gephi/wiki/Datasets)  
 * [CLASS OF 1880/81](https://github.com/gephi/gephi/wiki/Datasets) (quickly read the article that comes with it to understand the different labels)
 
-**Some more Gephi datasets**:
+**Some more network(able) datasets**:
 
 * [Mattieu Totet's network data](https://github.com/totetmatt/gexf)
 * [Herodotus Book 5 (from Hestia, (c) Elton Barker/Stefan Bouzarowski)](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/blob/master/datasets/Herodotus_book5_total.xlsx)
+* [Flavour network](http://www.nature.com/articles/srep00196#supplementary-information) (from Ahn, Ahnert, Bagrow & Barabási in *Nature*)
