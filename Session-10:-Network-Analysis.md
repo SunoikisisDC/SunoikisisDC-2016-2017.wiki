@@ -49,5 +49,5 @@ tba
 **Some more network(able) datasets**:
 
 * [Mattieu Totet's network data](https://github.com/totetmatt/gexf)
-* [Herodotus Book 5 (from Hestia, (c) Elton Barker/Stefan Bouzarowski)](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/blob/master/datasets/Herodotus_book5_total.xlsx)
+* [Herodotus Book 5 (from Hestia, by Elton Barker/Stefan Bouzarowski)](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/blob/master/datasets/Herodotus_book5_total.xlsx)
 * [Flavour network](http://www.nature.com/articles/srep00196#supplementary-information) (from Ahn, Ahnert, Bagrow & Barabási in *Nature*)
