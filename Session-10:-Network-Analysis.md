@@ -46,6 +46,9 @@ tba
  * [Gephi](https://gephi.org/)
  * [Table 2 Net](http://tools.medialab.sciences-po.fr/table2net/)
 
+**Tutorials**:
+ * http://historicaldataninjas.com/gephi-tutorial-basics/
+
 **Sample data**:
 
 * [Comic and Hero Network](https://github.com/gephi/gephi/wiki/Datasets)  
