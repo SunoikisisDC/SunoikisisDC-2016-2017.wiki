@@ -22,6 +22,7 @@ This session outlines some of the uses of network theory of various kinds in anc
 
  * Broekaert, W., 2013. "Financial experts in a spider web. A social network analysis of the archives of Caecilius Iucundus and the Sulpicii." _Klio_ 95, 471–510.
  * Brughmans, T., 2012. "Facebooking the Past: a Critical Social Network Analysis Approach for Archaeology." In Chrysanthi, A., Murrieta Flores, P., Papadopoulos, C., _Thinking beyond the Tool.Archaeological Computing and the Interpretative Process._ Archeopress, Oxford, pp. 191–203.
+ * Collar, A., 2013. _Religious Networks in the Roman Empire: the spread of new ideas._ Cambridge University Press.
  * Lemercier, C., 2008. "Formal network methods in history: why and how?" _Neurocomputing_ 71, 1257–1273.
  * Ruffini, G., 2008. _Social networks in Byzantine Egypt._ Cambridge University Press, Cambridge, UK.
  * Waerzeggers, C., 2014. "Social Network Analysis of Cuneiform Archives: A New Approach." In _Documentary Sources in Ancient Near Eastern and Greco-Roman Economic History: Methodology and Practice._ Oxford, pp. 207–233.
