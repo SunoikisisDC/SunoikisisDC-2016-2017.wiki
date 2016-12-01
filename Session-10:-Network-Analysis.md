@@ -39,7 +39,12 @@ tba
 4. Modify the appearance of your network in the tab ‘Overview’ by changing the size of the nodes according to the attribute ‘degree’. Try out different node sizes to achieve a clearer network and easily find the node with the highest degree. 
 5. Now modify the appearance of your network by changing the colour of your nodes according to the attribute ‘modularity class’. 
 6. Experiment with several statistics and appearance attributes, add labels where informative and finally choose two networks to export and share with the class.
-7. Prepare a short report on the pros and cons of your two network visualisations and what network analysis measures can tell (or not tell) you about your dataset. Compare with the outcomes of other students' work.  
+7. Prepare a short report on the pros and cons of your two network visualisations and what network analysis measures can tell (or not tell) you about your dataset. Compare with the outcomes of other students' work.
+
+**Tools**:
+
+ * [Gephi](https://gephi.org/)
+ * [Table 2 Net](http://tools.medialab.sciences-po.fr/table2net/)
 
 **Sample data**:
 
