@@ -7,3 +7,7 @@
 ## SunoikisisDC 2017 Syllabus (class outlines)
 **Common sessions: Thursday 17:00-18:15 CET (in Winter) and CEST (in Summer)**
 
+1.
+2.
+3. ...
+
