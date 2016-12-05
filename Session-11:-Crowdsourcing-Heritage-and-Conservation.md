@@ -2,6 +2,8 @@
 
 **Session coordinator**: John Pearce (King's College London)
 
+**YouTube link**: https://youtu.be/cnviAr2UhXU
+
 ###Outline
 
 In this class we shall discuss the Portable Antiquities Scheme (PAS) as a case study in the engagement of the public with archaeological heritage. The PAS is a department of the British Museum, set up under the terms of the 1996 Treasure Act (England and Wales). In a publically accessible online database it documents archaeological discoveries made by ‘public finders’, i.e. individuals who find ancient objects outside the context of archaeological fieldwork. In particular these comprise hobbyist collectors (metal-detectorists). These finders are also encouraged in various ways to become knowledge producers, both in the improved documentation of the context of the objects they discover and in being enabled themselves to document their own finds. The PAS It also applies the provisions of the Treasure Act in relation to the categories of finds (especially objects in precious metals) which must be reported by law by their finders. In the class we will consider the history and operation of the PAS, the research value of a large database of archaeological objects from British history, the character of its public engagement and its legal and ethical repercussions.
