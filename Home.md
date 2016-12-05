@@ -1,4 +1,9 @@
-Welcome to the SunoikisisDC-2016-2017 wiki!
+## Welcome to the SunoikisisDC-2016-2017 wiki!
 
+* [SunoikisisDC Google+ Community](https://plus.google.com/communities/111554347732292682282)
+* [SunoikisisDC Google Group](https://groups.google.com/forum/#!forum/sunoikisisdc)
+* [SunoikisisDC YouTube Channel](https://www.youtube.com/channel/UCjwSzxMtwDaPu6JvG1GquOw)
+
+***
 * [Fall 2016: Digital Ancient History and Archaeology](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Fall-2016:-Digital-History-Archaeology)
 * Summer Semester 2017: Sunoikisis Digital Classics (in preparation)
