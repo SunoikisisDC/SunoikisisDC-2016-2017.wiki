@@ -31,4 +31,8 @@ Do the Treasure Act and the Portable Antiquities Scheme protect or erode the UK�
 
 ###Practical exercise
 
-tba
+1. [Register an account](https://finds.org.uk/users/account/register) on the PAS website, which will allow you to export search results as CSV or similar. If you wish to explore PAS data further, including the redacted fields such as coordinates, you may also want to register as a research user.
+1. To develop your familiarity with this material, please browse the [PAS website](http://www.finds.org,uk) in advance of the class, explore  the data, its potential and its constraints. I suggest you undertake a trial ‘advanced search’, e.g. using records of brooches of Roman date from Greater London.
+1. Follow the link to the ‘Database’ from the homepage (https://finds.org.uk/database/search). From the database page, select ‘Advanced search’. Using the dropdown menus, enter ‘brooch’ under Object type, ‘Roman’ for Broad Period and ‘Greater London’ for Spatial Data / County.
+1. What kinds of insights might be possible from data of this type? What constraints operate on the data available to you, and why? Why are limited geographical data available to unregistered users?
+1. Using the techniques and tools you have learned in the rest of this module, please experiment with visualizing, geolocating, linking and otherwise transforming the data from your exported searches. Bring at least two examples of this data to the seminar to discuss with your colleagues.
