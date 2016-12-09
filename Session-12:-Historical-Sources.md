@@ -2,6 +2,8 @@
 
 **Session coordinator**: Monica Berti (University of Leipzig)
 
+**YouTube link**: https://youtu.be/sVpwBoXtFHM
+
 ###Summary
 In this session students will work with historical sources that are lost in the original form but still extant as quotations and text reuses in later texts. These sources are called textual fragments and they belong to the so called fragmentary literature. The session will focus on Greek historical fragments and students will work with the collection of the [Digital Fragmenta Historicorum Graecorum (DFHG)](http://www.dfhg-project.org/).
 
