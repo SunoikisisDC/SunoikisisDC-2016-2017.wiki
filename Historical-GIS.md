@@ -12,7 +12,7 @@
 
 ####Outline
 
-####Required reading
+####Required readings
 
 ####Further readings
 
