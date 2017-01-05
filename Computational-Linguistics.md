@@ -1,0 +1,21 @@
+**Date**: Thursday, March 16, 2017, 17h00 (CET time)
+
+**Session coordinator**: Dag Haug (University of Oslo) and Barbara McGillivray (University of Oxford)
+
+**YouTube link**:
+
+**Slides**:
+
+***
+
+####Summary
+
+####Outline
+
+####Required reading
+
+####Further readings
+
+####Essay title
+
+####Practical exercise
