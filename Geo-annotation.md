@@ -6,14 +6,16 @@
 
 **Slides**:
 
-###Summary
+***
 
-###Outline
+####Summary
 
-###Required reading
+####Outline
 
-###Further readings
+####Required reading
 
-###Essay title
+####Further readings
 
-###Practical exercise
+####Essay title
+
+####Practical exercise
