@@ -1,0 +1,21 @@
+**Date**: Thursday, May 25, 2017, 17h00 (CET time)
+
+**Session coordinator**: Maryam Foradi (University of Leipzig)
+
+**YouTube link**:
+
+**Slides**:
+
+***
+
+####Summary
+
+####Outline
+
+####Required reading
+
+####Further readings
+
+####Essay title
+
+####Practical exercise
