@@ -10,7 +10,7 @@
 1. January 26. [Geo-annotation](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Geo-annotation) (Chiara Palladino and Valeria Vitale)
 2. February 2. [Encoding of ancient texts](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Encoding-of-ancient-texts) (Gabriel Bodard)
 3. February 9. [Annotating treebanks](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Annotating-treebanks) (Polina Yordanova and Marja Vierros)
-4. February 16.
+4. February 16. [Querying treebanks INESS Regex](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Querying-treebanks-INESS-Regex) (Dag Haug)
 5. February 23.
 6. March 2.
 7. March 9.
