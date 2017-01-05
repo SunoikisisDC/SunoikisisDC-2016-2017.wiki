@@ -1,6 +1,6 @@
 **Date**: Thursday, February 2, 2017, 17h00 (CET time)
 
-**Session coordinators**: Gabriel Bodard (Institute of Classical Studies, London)
+**Session coordinator**: Gabriel Bodard (Institute of Classical Studies, London)
 
 **YouTube link**:
 
