@@ -1,0 +1,21 @@
+**Date**: Thursday, February 16, 2017, 17h00 (CET time)
+
+**Session coordinator**: Giuseppe G.A. Celano (University of Leipzig)
+
+**YouTube link**:
+
+**Slides**:
+
+***
+
+####Summary
+
+####Outline
+
+####Required reading
+
+####Further readings
+
+####Essay title
+
+####Practical exercise
