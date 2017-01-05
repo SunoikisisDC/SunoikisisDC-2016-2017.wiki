@@ -1,4 +1,4 @@
-**Date**: Thursday, April 30, 2017, 17h00 (CET time)
+**Date**: Thursday, April 13, 2017, 17h00 (CET time)
 
 **Session coordinator**: Arash Keramati (Teheran, Iran) and Maryam Foradi (University of Leipzig)
 
