@@ -7,7 +7,7 @@
 ## SunoikisisDC 2017 Syllabus (class outlines)
 **Common sessions: Thursday 17:00-18:15 CET (in Winter) and CEST (in Summer)**
 
-1. January 26. 
+1. January 26. [Geo-annotation](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Geo-annotation) (Chiara Palladino)
 2. February 2.
 3. February 9.
 4. February 16.
