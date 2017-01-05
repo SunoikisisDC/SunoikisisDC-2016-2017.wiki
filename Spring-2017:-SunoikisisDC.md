@@ -13,7 +13,7 @@
 4. February 16. [Querying treebanks / INESS / Regex](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Querying-treebanks-INESS-Regex) (Dag Haug)
 5. February 23. [Querying treebanks / XML / XPath](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Querying-treebanks-XML-XPath) (Giuseppe G.A. Celano)
 6. March 2. [Translation alignment: Herodotus in Greek, English and Arabic](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Translation-alignment:-Herodotus-in-Greek,-English-and-Arabic) (Usama A. Gad)
-7. March 9.
+7. March 9. [Prosopography](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Prosopography) (Rada Varga and Gabriel Bodard)
 8. March 16.
 9. March 23.
 10. March 30.
