@@ -1,0 +1,21 @@
+**Date**: Thursday, July 6, 2017, 17h00 (CET time)
+
+**Session coordinator**: Thomas Köntges (University of Leipzig)
+
+**YouTube link**:
+
+**Slides**:
+
+***
+
+####Summary
+
+####Outline
+
+####Required reading
+
+####Further readings
+
+####Essay title
+
+####Practical exercise
