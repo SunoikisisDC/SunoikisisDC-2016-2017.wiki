@@ -1,0 +1,21 @@
+**Date**: Thursday, June 29, 2017, 17h00 (CET time)
+
+**Session coordinator**: Chiara Palladino (University of Leipzig and University of Bari), Valeria Vitale (King's College London), and Marcel Mernitz (University of Leipzig)
+
+**YouTube link**:
+
+**Slides**:
+
+***
+
+####Summary
+
+####Outline
+
+####Required reading
+
+####Further readings
+
+####Essay title
+
+####Practical exercise
