@@ -2,7 +2,7 @@
 
 **Session coordinator**: Thomas Köntges (University of Leipzig)
 
-**YouTube link**:
+**YouTube link**: [https://www.youtube.com/watch?v=8iorAc18Wyg](https://www.youtube.com/watch?v=8iorAc18Wyg)
 
 **Slides**:
 
