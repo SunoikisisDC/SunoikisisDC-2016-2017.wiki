@@ -1,4 +1,4 @@
-**Date**: Thursday, June 1, 2017, 17h00 (CET time)
+**Date**: Thursday, June 1, 2017, 17h00-18h15 (CEST time)
 
 **Session coordinator**: Franziska Naether (University of Leipzig)
 
