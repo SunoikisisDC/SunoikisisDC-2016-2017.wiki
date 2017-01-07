@@ -2,7 +2,7 @@
 
 **Session coordinator**: Maryam Foradi (University of Leipzig)
 
-**YouTube link**:
+**YouTube link**: [https://www.youtube.com/watch?v=gBcvbj8ciz8](https://www.youtube.com/watch?v=gBcvbj8ciz8)
 
 **Slides**:
 
