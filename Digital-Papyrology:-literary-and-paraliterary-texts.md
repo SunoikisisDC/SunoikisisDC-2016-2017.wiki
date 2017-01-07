@@ -1,6 +1,6 @@
-**Date**: Thursday, May 18, 2017, 17h00 (CET time)
+**Date**: Thursday, May 18, 2017, 17h00-18h15 (CEST time)
 
-**Session coordinators**: Nicola Reggiani (University of Parma and University of Trier) and Marja Vierros (University of Helsinki)
+**Session coordinators**: Nicola Reggiani (University of Parma/University of Trier) and Marja Vierros (University of Helsinki)
 
 **YouTube link**:
 
