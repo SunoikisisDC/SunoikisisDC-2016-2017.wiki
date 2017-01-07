@@ -1,4 +1,4 @@
-**Date**: Thursday, March 30, 2017, 17h00 (CET time)
+**Date**: Thursday, March 30, 2017, 17h00-18h15 (CET time)
 
 **Session coordinator**: Eleni Bozia (University of Florida)
 
