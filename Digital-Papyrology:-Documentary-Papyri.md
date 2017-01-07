@@ -2,7 +2,7 @@
 
 **Session coordinators**: Nadine Quenouille (University of Leipzig) and Gabriel Bodard (Institute of Classical Studies, London)
 
-**YouTube link**:
+**YouTube link**: [https://www.youtube.com/watch?v=bxcbHxhGWD0](https://www.youtube.com/watch?v=bxcbHxhGWD0)
 
 **Slides**:
 
