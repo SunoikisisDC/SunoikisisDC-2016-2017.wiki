@@ -2,7 +2,7 @@
 
 **Session coordinator**: Dimitar Illiev (University of Sofia)
 
-**YouTube link**:
+**YouTube link**: [https://www.youtube.com/watch?v=GCK6kIDfvMo](https://www.youtube.com/watch?v=GCK6kIDfvMo)
 
 **Slides**:
 
