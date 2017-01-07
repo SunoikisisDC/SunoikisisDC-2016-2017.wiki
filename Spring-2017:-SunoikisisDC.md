@@ -18,7 +18,7 @@
 9. March 23. [Named Entity Extraction I](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Named-Entity-Extraction-I) (Matteo Romanello and Francesco Mambrini)
 10. March 30. [Developing linguistic metrics for the analysis of Ancient Greek](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Developing-linguistic-metrics-for-the-analysis-of-Ancient-Greek) (Eleni Bozia)
 11. April 6. [Reading Herodotus in Tbilisi](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Reading-Herodotus-in-Tbilisi) (Levan Gordeziani)
-12. April 13. [Reading Herodotus in Tehran](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Reading-Herodotus-in-Tehran) (Arash Keramati and Maryam Foradi)
+12. April 13. [Reading Herodotus in Teheran](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Reading-Herodotus-in-Teheran) (Arash Keramati and Maryam Foradi)
 13. April 20. [Named Entity Extraction II](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Named-Entity-Extraction-II) (Matteo Romanello and Francesco Mambrini)
 14. April 27. [Digital tools for Mycenaean](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Digital-tools-for-Mycenaean) (Federico Aurora)
 15. May 4. [Digital Epigraphy](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Digital-Epigraphy) (Michèle Brunet and her Students)
