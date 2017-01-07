@@ -1,4 +1,4 @@
-**Date**: Thursday, February 9, 2017, 17h00 (CET time)
+**Date**: Thursday, February 9, 2017, 17h00-18h15 (CET time)
 
 **Session coordinators**: Polina Yordanova (University of Sofia) and Marja Vierros (University of Helsinki)
 
