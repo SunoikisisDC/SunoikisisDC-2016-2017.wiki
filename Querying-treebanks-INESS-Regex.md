@@ -2,7 +2,7 @@
 
 **Session coordinator**: Dag Haug (University of Oslo)
 
-**YouTube link**:
+**YouTube link**: [https://www.youtube.com/watch?v=kzltV8DtTIE](https://www.youtube.com/watch?v=kzltV8DtTIE)
 
 **Slides**:
 
