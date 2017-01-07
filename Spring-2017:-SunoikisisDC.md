@@ -27,7 +27,7 @@
 18. May 25. [Greek-Farsi](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Greek-Farsi) (Maryam Foradi)
 19. June 1. [Digital egyptology](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Digital-Egyptology) (Franziska Naether)
 20. June 8. [] (Neven & Petra)
-21. June 15. [Annotating and representing ancient lexicographical texts and similes](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Annotating-and-representing-ancient-lexicographical-texts-and-similes) (Stelios Chronopoulos and Karen Blaschka)
+21. June 15. [Annotating and representing ancient lexicographical texts and similes](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Annotating-and-representing-ancient-lexicographical-texts-and-similes) (Stylianos Chronopoulos and Karen Blaschka)
 22. June 22. [Historical GIS](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Historical-GIS) (Dimitar Iliev)
 23. June 29. [Reading and visualizing geo-annotated data](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Reading-and-visualizing-geo-annotated-data) (Chiara Palladino, Valeria Vitale, and Marcel Mernitz)
 24. July 6. [Topic modelling of morphologically complex languages](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Topic-modelling-of-morphologically-complex-languages) (Thomas Köntges)
