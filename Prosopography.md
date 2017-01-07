@@ -1,6 +1,6 @@
-**Date**: Thursday, March 9, 2017, 17h00 (CET time)
+**Date**: Thursday, March 9, 2017, 17h00-18h15 (CET time)
 
-**Session coordinator**: Rada Varga (Babeș-Bolyai University, Romania) and Gabriel Bodard (Institute of Classical Studies, London)
+**Session coordinators**: Rada Varga (Babeș-Bolyai University, Romania) and Gabriel Bodard (Institute of Classical Studies, London)
 
 **YouTube link**:
 
