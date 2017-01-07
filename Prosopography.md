@@ -2,7 +2,7 @@
 
 **Session coordinators**: Rada Varga (Babeș-Bolyai University, Romania) and Gabriel Bodard (Institute of Classical Studies, London)
 
-**YouTube link**:
+**YouTube link**: [https://www.youtube.com/watch?v=u3wfoPz_45w](https://www.youtube.com/watch?v=u3wfoPz_45w)
 
 **Slides**:
 
