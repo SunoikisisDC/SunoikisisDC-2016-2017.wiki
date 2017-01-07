@@ -2,7 +2,7 @@
 
 **Session coordinator**: Gabriel Bodard (Institute of Classical Studies, London)
 
-**YouTube link**:
+**YouTube link**: [https://www.youtube.com/watch?v=jtXXtzPVAt4](https://www.youtube.com/watch?v=jtXXtzPVAt4)
 
 **Slides**:
 
