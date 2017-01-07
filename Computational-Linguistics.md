@@ -2,7 +2,7 @@
 
 **Session coordinators**: Dag Haug (University of Oslo) and Barbara McGillivray (University of Oxford)
 
-**YouTube link**:
+**YouTube link**: [https://www.youtube.com/watch?v=W-mrxsaS1KU](https://www.youtube.com/watch?v=W-mrxsaS1KU)
 
 **Slides**:
 
