@@ -21,7 +21,7 @@
 12. April 13. [Reading Herodotus in Teheran](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Reading-Herodotus-in-Teheran) (Arash Keramati and Maryam Foradi)
 13. April 20. [Named entity extraction II](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Named-Entity-Extraction-II) (Matteo Romanello and Francesco Mambrini)
 14. April 27. [Digital tools for Mycenaean](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Digital-tools-for-Mycenaean) (Federico Aurora)
-15. May 4. [Digital epigraphy](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Digital-Epigraphy) (Michèle Brunet and her Students)
+15. May 4. [Digital epigraphy](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Digital-Epigraphy) (Michèle Brunet)
 16. May 11. [Digital papyrology: documentary papyri](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Digital-Papyrology:-Documentary-Papyri) (Nadine Quenouille and Gabriel Bodard)
 17. May 18. [Digital papyrology: literary and paraliterary texts](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Digital-Papyrology:-literary-and-paraliterary-texts) (Marja Vierros and Nicola Reggiani)
 18. May 25. [Greek-Farsi](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Greek-Farsi) (Maryam Foradi)
