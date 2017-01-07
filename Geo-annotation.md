@@ -2,7 +2,7 @@
 
 **Session coordinators**: Chiara Palladino (University of Leipzig / University of Bari) and Valeria Vitale (King's College London)
 
-**YouTube link**:
+**YouTube link**: [https://www.youtube.com/watch?v=AQiLc4LIUHw](https://www.youtube.com/watch?v=AQiLc4LIUHw)
 
 **Slides**:
 
