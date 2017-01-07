@@ -1,6 +1,6 @@
-**Date**: Thursday, March 23, 2017, 17h00 (CET time)
+**Date**: Thursday, March 23, 2017, 17h00-18h15 (CET time)
 
-**Session coordinator**: Matteo Romanello and Francesco Mambrini (DAI, Berlin)
+**Session coordinators**: Matteo Romanello and Francesco Mambrini (Deutsches Archäologisches Institut, Berlin)
 
 **YouTube link**:
 
