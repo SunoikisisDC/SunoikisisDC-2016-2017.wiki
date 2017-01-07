@@ -2,7 +2,7 @@
 
 **Session coordinator**: Federico Aurora (University of Oslo)
 
-**YouTube link**:
+**YouTube link**: [https://www.youtube.com/watch?v=Mx_RxnY_jiI](https://www.youtube.com/watch?v=Mx_RxnY_jiI)
 
 **Slides**:
 
