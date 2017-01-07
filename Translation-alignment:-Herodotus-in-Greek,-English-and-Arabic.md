@@ -2,7 +2,7 @@
 
 **Session coordinator**: Usama A. Gad (Ain-Shams University, Cairo)
 
-**YouTube link**:
+**YouTube link**: [https://www.youtube.com/watch?v=6FnBwD3EagQ](https://www.youtube.com/watch?v=6FnBwD3EagQ)
 
 **Slides**:
 
