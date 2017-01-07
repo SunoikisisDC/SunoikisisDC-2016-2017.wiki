@@ -2,7 +2,7 @@
 
 **Session coordinator**: Michèle Brunet and her students (University of Lyon)
 
-**YouTube link**:
+**YouTube link**: [https://www.youtube.com/watch?v=8g1YOtkhlIw](https://www.youtube.com/watch?v=8g1YOtkhlIw)
 
 **Slides**:
 
