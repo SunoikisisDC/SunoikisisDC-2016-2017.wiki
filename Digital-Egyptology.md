@@ -2,7 +2,7 @@
 
 **Session coordinator**: Franziska Naether (University of Leipzig)
 
-**YouTube link**:
+**YouTube link**: [https://www.youtube.com/watch?v=rnT6So6jfr0](https://www.youtube.com/watch?v=rnT6So6jfr0)
 
 **Slides**:
 
