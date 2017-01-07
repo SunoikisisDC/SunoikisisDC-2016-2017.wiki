@@ -1,4 +1,4 @@
-**Date**: Thursday, February 16, 2017, 17h00 (CET time)
+**Date**: Thursday, February 16, 2017, 17h00-18h15 (CET time)
 
 **Session coordinator**: Dag Haug (University of Oslo)
 
