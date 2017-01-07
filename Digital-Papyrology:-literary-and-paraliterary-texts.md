@@ -2,7 +2,7 @@
 
 **Session coordinators**: Nicola Reggiani (University of Parma/University of Trier) and Marja Vierros (University of Helsinki)
 
-**YouTube link**:
+**YouTube link**: [https://www.youtube.com/watch?v=sCBcYGb_nAA](https://www.youtube.com/watch?v=sCBcYGb_nAA)
 
 **Slides**:
 
