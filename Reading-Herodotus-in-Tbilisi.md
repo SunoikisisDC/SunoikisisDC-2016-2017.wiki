@@ -2,7 +2,7 @@
 
 **Session coordinator**: Levan Gordeziani (Tbilisi State University)
 
-**YouTube link**:
+**YouTube link**: [https://www.youtube.com/watch?v=VEdnDisgbvs](https://www.youtube.com/watch?v=VEdnDisgbvs)
 
 **Slides**:
 
