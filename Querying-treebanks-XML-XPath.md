@@ -2,7 +2,7 @@
 
 **Session coordinator**: Giuseppe G.A. Celano (University of Leipzig)
 
-**YouTube link**:
+**YouTube link**: [https://www.youtube.com/watch?v=XG3JvBI0CAs](https://www.youtube.com/watch?v=XG3JvBI0CAs)
 
 **Slides**:
 
