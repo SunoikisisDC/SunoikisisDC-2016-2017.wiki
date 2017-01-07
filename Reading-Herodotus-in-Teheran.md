@@ -2,7 +2,7 @@
 
 **Session coordinators**: Arash Keramati (Teheran, Iran) and Maryam Foradi (University of Leipzig)
 
-**YouTube link**:
+**YouTube link**: [https://www.youtube.com/watch?v=avpxGTrKtl0](https://www.youtube.com/watch?v=avpxGTrKtl0)
 
 **Slides**:
 
