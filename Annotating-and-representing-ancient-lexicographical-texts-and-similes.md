@@ -2,7 +2,7 @@
 
 **Session coordinators**: Stylianos Chronopoulos (University of Freiburg) and Karen Blaschka (University of Potsdam)
 
-**YouTube link**:
+**YouTube link**: [https://www.youtube.com/watch?v=ABcwCDXMz3c](https://www.youtube.com/watch?v=ABcwCDXMz3c)
 
 **Slides**:
 
