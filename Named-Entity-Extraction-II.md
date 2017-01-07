@@ -2,7 +2,7 @@
 
 **Session coordinators**: Matteo Romanello and Francesco Mambrini (Deutsches Archäologisches Institut, Berlin)
 
-**YouTube link**:
+**YouTube link**: [https://www.youtube.com/watch?v=mD5icsPJIG4](https://www.youtube.com/watch?v=mD5icsPJIG4)
 
 **Slides**:
 
