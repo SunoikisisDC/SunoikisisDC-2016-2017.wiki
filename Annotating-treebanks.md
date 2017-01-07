@@ -2,7 +2,7 @@
 
 **Session coordinators**: Polina Yordanova (University of Sofia) and Marja Vierros (University of Helsinki)
 
-**YouTube link**:
+**YouTube link**: [https://www.youtube.com/watch?v=P9NRnC1RxnM](https://www.youtube.com/watch?v=P9NRnC1RxnM)
 
 **Slides**:
 
