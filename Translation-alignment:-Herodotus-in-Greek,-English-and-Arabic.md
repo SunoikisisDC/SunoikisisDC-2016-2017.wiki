@@ -1,4 +1,4 @@
-**Date**: Thursday, March 2, 2017, 17h00 (CET time)
+**Date**: Thursday, March 2, 2017, 17h00-18h15 (CET time)
 
 **Session coordinator**: Usama A. Gad (Ain-Shams University, Cairo)
 
