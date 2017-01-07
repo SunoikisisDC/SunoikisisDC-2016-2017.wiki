@@ -2,7 +2,7 @@
 
 **Session coordinator**: Eleni Bozia (University of Florida)
 
-**YouTube link**:
+**YouTube link**: [https://www.youtube.com/watch?v=RbereoguSd4](https://www.youtube.com/watch?v=RbereoguSd4)
 
 **Slides**:
 
