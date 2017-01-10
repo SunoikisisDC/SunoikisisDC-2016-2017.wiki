@@ -21,8 +21,8 @@ This class will introduce students to some methods, standards and best practices
 
 ###Further Reading:
 
-* Bodard, G and Stoyanova, S. (2016), “Epigraphers and Encoders: Strategies for Teaching and Learning Digital Epigraphy.” In: Bodard, G & Romanello, M (eds.) _Digital Classics Outside the Echo-Chamber: Teaching, Knowledge Exchange & Public Engagement_, Pp. 51–68. London: Ubiquity Press. Available: http://dx.doi.org/10.5334/bat
 * Alison Babeu (2011), 'Epigraphy', “Rome Wasn’t Digitized in a Day”: Building a Cyberinfrastructure for Digital Classicists Draft Version 1.3—11/18/10, pp. 73–89. CLIR: Washington. Available: http://www.clir.org/pubs/reports/pub150
+* Bodard, G and Stoyanova, S. (2016), “Epigraphers and Encoders: Strategies for Teaching and Learning Digital Epigraphy.” In: Bodard, G & Romanello, M (eds.) _Digital Classics Outside the Echo-Chamber: Teaching, Knowledge Exchange & Public Engagement_, Pp. 51–68. London: Ubiquity Press. Available: http://dx.doi.org/10.5334/bat
 * Julia Flanders and Charlotte Roueché (2003), 'Introduction for Epigraphers', online at http://www.stoa.org/epidoc/gl/latest/intro-eps.html
 * Joshua D. Sosin, 'Digital Papyrology', Congress of the International Association of Papyrologists, 19 August 2010, Geneva. Available: http://www.stoa.org/archives/1263
 
@@ -32,8 +32,8 @@ Discuss the importance of the use of open, community standards (such as TEI XML 
 
 ###Practical exercise:
 
-Three options:
+Two options:
 
-1. **EITHER**: mark up three texts of your choice (some sample [inscriptions](http://inslib.kcl.ac.uk/irt2009/toc/bynum.html) or [papyri](http://147.142.225.252/Xcoded/OPetrMus/) or [Mycenaean tablets](https://www2.hf.uio.no/damos/) or [English inscriptions](https://www.flickr.com/groups/odd_epig/pool/) ) in EpiDoc using Oxygen. Encode (i) the transcribed text according to Leiden/EpiDoc correspondence; (ii) any personal or place names in the text, disambiguating to SNAP/Pelagios where possible.
+1. **EITHER**: mark up three texts of your choice (some sample [inscriptions](http://inslib.kcl.ac.uk/irt2009/toc/bynum.html) or [papyri](http://147.142.225.252/Xcoded/OPetrMus/) or [English inscriptions](https://www.flickr.com/groups/odd_epig/pool/) ) in EpiDoc using Oxygen. Encode (i) the transcribed text according to Leiden/EpiDoc correspondence; (ii) any personal or place names in the text, disambiguating to SNAP/Pelagios where possible.
 1. **OR**: with your tutor’s guidance, use the [Papyri.info](http://papyri.info) tags-free editor to markup the transcribed text of your three examples according to EpiDoc principles, then download the XML to your computer, and tag place and personal names in Oxygen;
-1. **OR**: with your tutor’s guidance, select three papyrological texts that are [not yet transcribed](https://docs.google.com/spreadsheets/d/1DFnkrgqtcn4erxuP3_TkW-6LFQr2PW4WS0F-ys0oBNo/edit) in the Duke Databank of Documentary Papyri, and use the SoSOL editor to mark up the texts according to DDbDP principles.
+<!--1. **OR**: with your tutor’s guidance, select three papyrological texts that are [not yet transcribed](https://docs.google.com/spreadsheets/d/1DFnkrgqtcn4erxuP3_TkW-6LFQr2PW4WS0F-ys0oBNo/edit) in the Duke Databank of Documentary Papyri, and use the SoSOL editor to mark up the texts according to DDbDP principles.-->
