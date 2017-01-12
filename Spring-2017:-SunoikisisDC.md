@@ -1,3 +1,9 @@
+* [SunoikisisDC Google+ Community](https://plus.google.com/communities/111554347732292682282)
+* [SunoikisisDC Google Group](https://groups.google.com/forum/#!forum/sunoikisisdc)
+* [SunoikisisDC YouTube Channel](https://www.youtube.com/channel/UCjwSzxMtwDaPu6JvG1GquOw)
+
+***
+
 * SunoikisisDC 2017 Common Session Slides
 * SunoikisisDC 2017 Common Sessions Live Broadcast
 
