@@ -1,4 +1,3 @@
-* [SunoikisisDC 2017 Course Syllabus (Google doc)](https://docs.google.com/document/d/1wG_GsxG830d5CX7FuF5uAO9WNGNOWEgjC4-54VGjsP4/edit)
 * SunoikisisDC 2017 Common Session Slides
 * SunoikisisDC 2017 Common Sessions Live Broadcast
 
