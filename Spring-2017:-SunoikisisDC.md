@@ -9,7 +9,7 @@
 
 ***
 
-## SunoikisisDC 2017 Syllabus (class outlines)
+## SunoikisisDC 2017 Syllabus and Class Outlines
 **Common sessions: Thursday 17:00-18:15 CET (in Winter) and CEST (in Summer)**
 
 1. January 26. [Geo-annotation](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Geo-annotation) (Chiara Palladino and Valeria Vitale)
@@ -36,3 +36,31 @@
 22. June 22. [Historical GIS](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Historical-GIS) (Dimitar Iliev)
 23. June 29. [Reading and visualizing geo-annotated data](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Reading-and-visualizing-geo-annotated-data) (Chiara Palladino, Valeria Vitale, and Marcel Mernitz)
 24. July 6. [Topic modelling of morphologically complex languages](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Topic-modelling-of-morphologically-complex-languages) (Thomas Köntges)
+
+***
+
+## Description
+
+### Technical approaches concerning Digital Classics
+
+Students will be introduced to a range of technical approaches concerning Digital Classics (TEI XML, EpiDoc, treebanking, linguistic annotation, translation alignment, text reuse representation, etc.). Students are invited to consider how each technical approach offers new ways of “reading” texts or material evidence from the ancient world, and provides cross-disciplinary approaches to the relationship between historical and literary culture. The course will be offered through common sessions online via Google Hangouts, studying particular topics at the boundaries of history and culture for 75 minutes each week. Students will work on a practical project implementing some of the skills learned in the course, by agreement with the course tutor, which will be assessed along with a short report on the work.
+
+## Participating Institutions
+* Ain-Shams University, Cairo (Department of Ancient European Civilization)
+* Babeș-Bolyai University, Romania (Ancient History and Archaeology)
+* Deutsches Archäologisches Institut, Berlin
+* Institute of Classical Studies, London
+* Tbilisi State University (History Department)
+* University of Florida (Department of Classics)
+* University of Freiburg (Seminar für Griechische und Lateinische Philologie)
+* University of Helsinki (Department of World Cultures)
+* University of Leipzig (Ägyptologisches Institut, Historisches Seminar, Institut für Informatik, Universitätsbibliothek)
+* University of Lyon (Laboratoire HISOMA)
+* University of Oslo (Department of Philosophy, Classics, History of Arts and Ideas, University Library)
+* University of Oxford (The Oxford Research Centre in the Humanities)
+* University of Parma (Dipartimento di Lettere, Arti, Storia e Società)
+* University of Potsdam (Lehrstuhl für Klassische Philologie)
+* University of Sofia (Department of Classics)
+* University of Teheran
+* University of Trier (Papyrologie)
+* University of Zagreb (Department of Classics)
