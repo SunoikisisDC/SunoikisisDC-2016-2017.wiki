@@ -46,3 +46,7 @@ Have a look at the map and at the data it displays. What is the relation between
 Access to the shared Recogito 2 account (details will be provided soon). By yourself or with your project team, annotate and georesolve one of the sources in the repository, or upload your own sources. Annotate at least 100 place names on the texts if you are working with the original language, or at least 200 place-names (including the names resulting from automatic Named Entity Recognition) if you are working on an English translation.   
 	Text proposals: Pausanias, Description of Greece (English or Greek); Herodotus, Histories (English or Greek) 
 	Maps: Al Idrisi, Map of the world...
+
+
+####Instructions on how to login on Recogito 
+(to be provided soon) 
