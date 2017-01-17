@@ -8,9 +8,8 @@
 
 ***
 
-####Summary
-
-####Outline: We will start with an introduction to regular expressions. Then we look at use cases for treebanks and learn how to query them in the INESS tool (http://iness.uib.no) using regular expressions.
+####Outline 
+We will start with an introduction to regular expressions. Then we look at use cases for treebanks and learn how to query them in the INESS tool (http://iness.uib.no) using regular expressions.
 
 ####Required readings
 
