@@ -35,6 +35,9 @@ General overview on the export data formats of Recogito 2.0 and their applicatio
 * Elton Barker, Leif Isaksen et al. (2013), “On using a digital resources for the study of an ancient greek text: the case of Herodotus’ Histories”, in Stuart Dunn and Simon Mahony (eds.), _The Digital Classicist 2013_. Bulletin of the Institute of Classical Studies Supplement (122), Institute of Classical Studies, University of London, pp. 45-62, Available: http://oro.open.ac.uk/34498/8/Barker_etal2013_Hestia_BICS.pdf 
 * Ryan Horne, “Beyond Maps as Images at the Ancient World Mapping Center”, _ISAW Papers_ 7.9 (2014). Available: http://dlib.nyu.edu/awdl/isaw/isaw-papers/7/horne/ 
 
+**Other references** 
+* The Ancient World Online: roundup of resources on ancient geography: http://ancientworldonline.blogspot.com/2012/09/roundup-of-resources-on-ancient.html 
+
 
 ####Essay title
 
