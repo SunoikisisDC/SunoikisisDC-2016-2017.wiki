@@ -18,12 +18,13 @@ In the practical session, we will present an online tool for geo-annotation, Rec
 
 ####Outline
 
-Introduction: Working on geographies of the past: presenting sources from Classical Antiquity and the Middle Ages 
-The concept of annotation 
-The concept of geo-annotation 
-Georeferencing to gazetteers 
-A tool for geo-annotation: Recogito 2.0 guided tour 
-General overview on the export data formats of Recogito 2.0 and their applications 
+* Introduction: Working on geographies of the past: presenting sources from Classical Antiquity and the Middle Ages 
+* The concept of annotation 
+* The concept of geo-annotation 
+* Georeferencing to gazetteers 
+* A tool for geo-annotation: Recogito 2.0 guided tour 
+* General overview on the export data formats of Recogito 2.0 and their applications 
+* Exercise proposal 
 
 **Required reading**
 
