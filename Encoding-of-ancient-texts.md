@@ -32,7 +32,7 @@ Discuss the importance of the use of open, community standards (such as TEI XML 
 
 ###Practical exercise:
 
-Before the class, you will need to register for a 30-day demo license for the [Oxygen XML editor](), download and install the software on your computer. Please also download a copy of the [EpiDoc template](https://sourceforge.net/p/epidoc/code/HEAD/tree/trunk/guidelines/xml/ex-epidoctemplate.xml?format=raw) and the [EpiDoc Schema](http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng) into a new folder on your computer.
+Before the class, you will need to register for a 30-day demo license for the [Oxygen XML editor](http://oxygenxml.com/xml_editor/download_oxygenxml_editor.html), download and install the software on your computer. Please also download a copy of the [EpiDoc template](https://sourceforge.net/p/epidoc/code/HEAD/tree/trunk/guidelines/xml/ex-epidoctemplate.xml?format=raw) and the [EpiDoc Schema](http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng) into a new folder on your computer.
 
 Two options:
 
