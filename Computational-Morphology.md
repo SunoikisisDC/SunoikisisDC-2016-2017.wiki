@@ -9,13 +9,21 @@
 ***
 
 ####Summary
-This lecture gives an introduction to Computational Morphology for Ancient Greek and Latin. We introduce part-of-speech tagging and morphological tagging using existing machine-learning tools. Further, we present how to perform part-of-speech tagging and morphological tagging on Ancient Greek and Latin texts.
+This lecture gives an introduction to Computational Morphology for Ancient Greek and Latin. We introduce part-of-speech tagging and tagging of other morphological features using existing machine-learning tools. Further, we present how to perform morphological tagging on Ancient Greek and Latin texts.
 
 ####Outline
+* Definition of computational morphology and its relevance to digital classicists
+* Part-of-speech tagging and morphological tagging
+* TreeTagger 
+* Running TreeTagger on Ancient Greek and Latin texts
 
 ####Required readings
+Barbara McGillivray (2013). _Methods in Latin Computational Linguistics_. Leiden: Brill (Chapters 1 and 2) 
+Helmut Schmid (1994). Probabilistic Part-of-Speech Tagging Using Decision Trees. _Proceedings of International Conference on New Methods in Language Processing, Manchester, UK_. Available: [http://www.cis.uni-muenchen.de/~schmid/tools/TreeTagger/data/tree-tagger1.pdf](http://www.cis.uni-muenchen.de/~schmid/tools/TreeTagger/data/tree-tagger1.pdf)
 
 ####Further readings
+Daniel Jurafsky and James H. Martin (2009), Speech and Language Processing. _An Introduction to Natural Language Processing, Computational Linguistics, and Speech Recognition_. 2nd Edition. Pearson Prentice Hall
+Available: [http://www.cs.colorado.edu/%7Emartin/SLP/Updates/1.pdf](http://www.cs.colorado.edu/%7Emartin/SLP/Updates/1.pdf)
 
 ####Essay title
 
