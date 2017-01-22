@@ -9,6 +9,7 @@
 ***
 
 ####Summary
+This lecture gives an introduction to Computational Morphology for Ancient Greek and Latin. We introduce part-of-speech tagging and morphological tagging using existing machine-learning tools. Further, we present how to perform part-of-speech tagging and morphological tagging on Ancient Greek and Latin texts.
 
 ####Outline
 
