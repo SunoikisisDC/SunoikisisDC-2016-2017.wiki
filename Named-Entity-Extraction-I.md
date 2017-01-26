@@ -36,10 +36,8 @@ In the following session we will cover some more advanced concepts including NER
 ####Further readings
 
 - C. Neudecker, [*Named entity recognition for digitised historical newspapers*](http://blog.kbresearch.nl/2014/03/03/ner-newspapers/).
-
-M. Romanello (2016), “Exploring Citation Networks to Study Intertextuality in Classics” in Digital Humanities Quarterly, 2(1). Available at <http://www.digitalhumanities.org/dhq/vol/10/2/000255/000255.html>
-
-Giovanni Moretti, Sara Tonelli, Stefano Menini and Rachele Sprugnoli (2014). "ALCIDE: An online platform for the Analysis of Language and Content In a Digital Environment" . In *Proceedings of the First Italian Conference on Computational Linguistics (CLIC-2014)*, Pisa, Italy. Available at <http://www.fileli.unipi.it/projects/clic/proceedings/vol1/CLICIT2014152.pdf>
+- M. Romanello (2016), “Exploring Citation Networks to Study Intertextuality in Classics” in Digital Humanities Quarterly, 2(1). Available at <http://www.digitalhumanities.org/dhq/vol/10/2/000255/000255.html>
+- Giovanni Moretti, Sara Tonelli, Stefano Menini and Rachele Sprugnoli (2014). "ALCIDE: An online platform for the Analysis of Language and Content In a Digital Environment" . In *Proceedings of the First Italian Conference on Computational Linguistics (CLIC-2014)*, Pisa, Italy. Available at <http://www.fileli.unipi.it/projects/clic/proceedings/vol1/CLICIT2014152.pdf>
 
 ####Essay title
 
