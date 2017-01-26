@@ -10,7 +10,21 @@
 
 ####Summary
 
+This session aims to 1) give participants a good understanding of basic programming concepts and constructs in Python and 2) show how to use them in order to extract named entities (e.g. names of people, names of places), a task also known as [Named Entity Recognition (NER)](https://en.wikipedia.org/wiki/Named-entity_recognition).
+
+Our approach will be as task-oriented and hands-on as possible. In order to step directly into writing and executing some Python code, participants we will provided with an account to access an iPython notebook server (see instructuctions below). An iPython notebook is essentially a collection of code snippets and other resources (e.g. text, images, etc.) that are useful to understand what the code does ([here](http://nbviewer.jupyter.org/github/fbkarsdorp/python-course/blob/master/Chapter%202%20-%20First%20steps.ipynb) an example). A notebook server is a web-based, interactive programming environment where such notebooks can be created and executed live. 
+
+In the following session we will cover some more advanced concepts including NER by means of regular expressions, the evaluation of NER systems and how to do some basic statistics of extracted named entitities. 
+
 ####Outline
+
+- Introduction: Information Extraction and Named Entity Recognition (NER)
+- NER: definitions and tasks (extraction, classification, disambiguation)
+- basic programming concepts in Python (loops, if statements, exception catching, variables, functions, basic data structures, input/output)
+- Doing NER with existing libraries:
+    - NER from Latin texts with [CLTK](https://github.com/cltk/cltk)
+    - NER from journal articles with [NLTK](https://github.com/nltk/nltk)
+
 
 ####Required readings
 
