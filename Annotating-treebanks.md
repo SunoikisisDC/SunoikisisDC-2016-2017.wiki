@@ -25,10 +25,25 @@ This lecture gives an introduction to morphosyntactic annotation of Ancient Gree
 
 ####Further readings
 
+ * ...
+
+####Essential Guidelines
+
  * Celano, Giuseppe G. A. 2014. "Guidelines for the annotation of the Ancient Greek Dependency Treebank 2.0." 
 <https://github.com/PerseusDL/treebank_data/tree/master/AGDT2/guidelines>
 Read chapters 1–3 at Greek_guidelines.md.
  * Bamman David & al. 2008. "Guidelines for the Syntactic Annotation of Latin Treebanks (v. 1.3)." <http://nlp.perseus.tufts.edu/syntax/treebank/1.3/docs/guidelines.pdf>
+
+####Sentences to treebank
+
+#####Greek
+1. ...
+2. ...
+
+#####Latin
+1. ...
+2. ...
+
 
 ####Essay title
 
