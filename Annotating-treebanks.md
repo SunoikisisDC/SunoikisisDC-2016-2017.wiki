@@ -14,9 +14,9 @@ This lecture gives an introduction to morphosyntactic annotation of Ancient Gree
 
 ####Outline
 
- * Treebanking intro (15 min, MV)
- * Tagsets and Arethusa demo (30 min, PY)
- * Tagging Latin tablets/papyri (15 min, MV)
+1.  * Treebanking intro (15 min, MV)
+1.  * Tagsets and Arethusa demo (30 min, PY)
+1.  * Tagging Latin tablets/papyri (15 min, MV)
 
 ####Required readings
 
