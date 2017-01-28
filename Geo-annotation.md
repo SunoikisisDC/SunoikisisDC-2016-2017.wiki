@@ -55,5 +55,5 @@ Have a look at the map and at the data it displays. What is the relation between
 
 ####Instructions on how to login on Recogito 
 * Go to http://recogito.pelagios.org/ 
-* Click on the Log in button on the upper right and type the following credentials: Username: sunoikisis.leipzig@gmail.com ; Password: sunoikisisdc
+* Click on the Log in button on the upper right and type the following credentials: Username: sunoikisis.leipzig@gmail.com ; Password: sunoikisis
 * You are now in the common account of SunoikisisDC. If you wish to create your own account, click on "Register" on the homepage and follow the instructions. 
