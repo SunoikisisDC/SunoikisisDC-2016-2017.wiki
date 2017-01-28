@@ -15,8 +15,8 @@ This lecture gives an introduction to morphosyntactic annotation of Ancient Gree
 ####Outline
 
 1.  Treebanking intro (15 min, MV)
-1.  Tagsets and Arethusa demo (30 min, PY)
-1.  Tagging Latin tablets/papyri (15 min, MV)
+1.  Treebanking in action: tagsets and Arethusa demo, Greek (30 min, PY)
+1.  Annotating papyri and ostraca, Latin  (15 min, MV)
 
 ####Required readings
 
@@ -25,7 +25,7 @@ This lecture gives an introduction to morphosyntactic annotation of Ancient Gree
 
 ####Further readings
 
- * ...
+ * Mambrini, F. and Passarotti, M. "Subject-Verb Agreement with Coordinated Subjects in Ancient Greek. A Treebank-Based Study." *Journal of Greek Linguistics* 16 (2016:1), 87–116. Available at: <http://booksandjournals.brillonline.com/content/journals/10.1163/15699846-01601003>
 
 ####Essential Guidelines
 
@@ -34,17 +34,24 @@ This lecture gives an introduction to morphosyntactic annotation of Ancient Gree
 Read chapters 1–3 at Greek_guidelines.md.
  * Bamman David & al. 2008. "Guidelines for the Syntactic Annotation of Latin Treebanks (v. 1.3)." <http://nlp.perseus.tufts.edu/syntax/treebank/1.3/docs/guidelines.pdf>
 
+####Arethusa annotation tool tutorials
+* Morphology: <https://www.youtube.com/watch?v=FbRRoVnVuDs&index=4&list=UUQoVVobIY_92sI01Oahn-Ow>
+* Syntax: <https://www.youtube.com/watch?v=hp-bhasd96g>
+
+####Essay
+* Discuss what benefits treebanking of ancient texts can have from the points of view of the annotator (student and/or researcher) and the research community. Consider pedagocical value, attention to detail and understanding dependency grammar in relation to constituence grammar and the different ways grammar is taught in the classrooms.
+
+
+####Practical exercise
+Create an account in Perseids <http://sosol.perseids.org/sosol/>, log-in and create a new treebank annotation.
+Select either the Greek, Latin or English text (or try them all).
+
 ####Sentences to treebank
 
 #####Greek
-1. ...
-2. ...
+
 
 #####Latin
-1. ...
-2. ...
 
 
-####Essay title
-
-####Practical exercise
+#####English
