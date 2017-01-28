@@ -39,7 +39,7 @@ Read chapters 1–3 at Greek_guidelines.md.
 * Syntax: <https://www.youtube.com/watch?v=hp-bhasd96g>
 
 ####Essay
-* Discuss what benefits treebanking of ancient texts can have from the points of view of the annotator (student and/or researcher) and the research community. Consider pedagocical value, attention to detail and understanding dependency grammar in relation to constituence grammar and the different ways grammar is taught in the classrooms.
+* Discuss what benefits treebanking of ancient texts can have from the points of view of the annotator (student and/or researcher) and the research community. Consider pedagocical value, attention to detail and understanding dependency grammar in relation to constituency grammar and the different ways grammar is taught in the classrooms.
 
 
 ####Practical exercise
