@@ -19,7 +19,7 @@
 5. February 23. [Querying treebanks / XML / XPath](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Querying-treebanks-XML-XPath) (Giuseppe G.A. Celano)
 6. March 2. [Translation alignment: Herodotus in Greek, English and Arabic](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Translation-alignment:-Herodotus-in-Greek,-English-and-Arabic) (Usama A. Gad)
 7. March 9. [Prosopography](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Prosopography) (Rada Varga and Gabriel Bodard)
-8. March 16. [Computational linguistics](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Computational-Linguistics) (Dag Haug and Barbara McGillivray)
+8. March 16. [Computational morphology]https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Computational-Morphology) (Dag Haug and Barbara McGillivray)
 9. March 23. [Named entity extraction I](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Named-Entity-Extraction-I) (Matteo Romanello and Francesco Mambrini)
 10. March 30. [Developing linguistic metrics for the analysis of Ancient Greek](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Developing-linguistic-metrics-for-the-analysis-of-Ancient-Greek) (Eleni Bozia)
 11. April 6. [Reading Herodotus in Tbilisi](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Reading-Herodotus-in-Tbilisi) (Levan Gordeziani)
