@@ -14,6 +14,13 @@ This class will introduce students to some methods, standards and best practices
 
 ####Outline
 
+ * Introduction to text encoding
+ * EpiDoc: Leiden to TEI mapping
+ * XML editing tools overview
+ * Technical intro to XML
+ * Oxygen exercise demo
+ * Papyrological Editor demo
+
 ###Required Reading:
 
 * H. Cayless, C.M. Roueché, et al. (2009), "Epigraphy in 2017." Digital Humanities Quarterly 3.1. Available: http://digitalhumanities.org/dhq/vol/3/1/000030/000030.html
@@ -25,6 +32,12 @@ This class will introduce students to some methods, standards and best practices
 * Julia Flanders and Charlotte Roueché (2003), 'Introduction for Epigraphers', online at http://www.stoa.org/epidoc/gl/latest/intro-eps.html
 * Laura Löser (2014), “Meeting the Needs of Today’s Audiences of Epigraphy with Digital Editions.” In Orlandi, Santucci et al., Information Technologies for Epigraphy and Cultural Heritage. Proceedings of the First EAGLE International Conference. Rome. Available: http://www.eagle-network.eu/wp-content/uploads/2015/01/Paris-Conference-Proceedings.pdf#5f
 * Joshua D. Sosin, 'Digital Papyrology', Congress of the International Association of Papyrologists, 19 August 2010, Geneva. Available: http://www.stoa.org/archives/1263
+
+###Guidelines:
+
+ * [EpiDoc Guidelines](http://www.stoa.org/epidoc/gl/latest/)
+ * [TEI Guidelines](http://www.tei-c.org/release/doc/tei-p5-doc/en/html/index.html)
+ * [Papyri.info help](http://papyri.info/docs/leiden_plus)
 
 ###Essay title:
 
