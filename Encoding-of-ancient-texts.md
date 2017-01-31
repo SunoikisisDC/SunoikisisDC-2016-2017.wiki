@@ -16,9 +16,9 @@ This class will introduce students to some methods, standards and best practices
 
  * Introduction to markup (10)
  * Leiden, TEI and XML tools (15)
- * Technical intro to XML (15)
+ * Technical intro to XML (10)
  * Oxygen exercise demo (15)
- * Papyrological Editor demo (5)
+ * Papyrological Editor demo (10)
 
 ###Required Reading:
 
