@@ -14,8 +14,7 @@ This class will introduce students to some methods, standards and best practices
 
 ####Outline
 
- * Introduction to text encoding
- * EpiDoc: Leiden to TEI mapping
+ * Introduction to markup, Leiden and TEI
  * XML editing tools overview
  * Technical intro to XML
  * Oxygen exercise demo
@@ -36,6 +35,7 @@ This class will introduce students to some methods, standards and best practices
 ###Guidelines:
 
  * [EpiDoc Guidelines](http://www.stoa.org/epidoc/gl/latest/)
+ * [EpiDoc Leiden Cheatsheet](https://sourceforge.net/p/epidoc/code/HEAD/tree/trunk/guidelines/msword/cheatsheet.pdf?format=raw)
  * [TEI Guidelines](http://www.tei-c.org/release/doc/tei-p5-doc/en/html/index.html)
  * [Papyri.info help](http://papyri.info/docs/leiden_plus)
 
