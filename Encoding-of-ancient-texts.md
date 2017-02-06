@@ -23,7 +23,7 @@ This class will introduce students to some methods, standards and best practices
 ###Required Reading:
 
 * H. Cayless, C.M. Roueché, et al. (2009), "Epigraphy in 2017." Digital Humanities Quarterly 3.1. Available: http://digitalhumanities.org/dhq/vol/3/1/000030/000030.html
-* Bodard, G and Stoyanova, S. (2016), “Epigraphers and Encoders: Strategies for Teaching and Learning Digital Epigraphy.” In: Bodard, G & Romanello, M (eds.) _Digital Classics Outside the Echo-Chamber: Teaching, Knowledge Exchange & Public Engagement_, Pp. 51–68. London: Ubiquity Press. Available: http://dx.doi.org/10.5334/bat
+* Bodard, G and Stoyanova, S. (2016), “Epigraphers and Encoders: Strategies for Teaching and Learning Digital Epigraphy.” In: Bodard, G & Romanello, M (eds.) _Digital Classics Outside the Echo-Chamber: Teaching, Knowledge Exchange & Public Engagement_, Pp. 51–68. London: Ubiquity Press. Available: http://dx.doi.org/10.5334/bat.d
 
 ###Further Reading:
 
