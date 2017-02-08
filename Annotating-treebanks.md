@@ -46,6 +46,13 @@ Read chapters 1–3 at Greek_guidelines.md.
 Create an account in Perseids <http://sosol.perseids.org/sosol/>, log-in and create a new treebank annotation.
 Select either the Greek, Latin or English text (or try them all).
 
+####Annotation Guidelines
+* Ancient Greek: <https://github.com/PerseusDL/treebank_data/blob/master/AGDT2/guidelines/Greek_guidelines.md>
+
+older version: <http://nlp.perseus.tufts.edu/syntax/treebank/greekguidelines.pdf>
+
+* Latin: <http://nlp.perseus.tufts.edu/syntax/treebank/1.3/docs/guidelines.pdf>
+
 ####Sentences to treebank
 
 #####Greek
@@ -70,4 +77,5 @@ More texts at: <http://cts.perseids.org/>
 
 #####Comparison tools:
 <http://l-processor.org:8984/i-agldt>
+
 services2.perseids.org/llt/treebank/diff/html?backend=perseids&reviewable[]=XXXXX&gold=XXXXX
