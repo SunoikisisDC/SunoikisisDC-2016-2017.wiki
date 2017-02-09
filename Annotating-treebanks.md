@@ -49,7 +49,7 @@ Select either the Greek, Latin or English text below.
 ####Annotation Guidelines
 * Ancient Greek: <https://github.com/PerseusDL/treebank_data/blob/master/AGDT2/guidelines/Greek_guidelines.md>
 
-older version: <http://nlp.perseus.tufts.edu/syntax/treebank/greekguidelines.pdf>
+ * older version: <http://nlp.perseus.tufts.edu/syntax/treebank/greekguidelines.pdf>
 
 * Latin: <http://nlp.perseus.tufts.edu/syntax/treebank/1.3/docs/guidelines.pdf>
 
