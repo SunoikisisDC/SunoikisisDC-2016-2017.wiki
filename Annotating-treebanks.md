@@ -80,6 +80,10 @@ _________________________________________
 (Phaedrus, Fable 1.1. *Lupus et agnus* for home exercise)
 
 #####English
+* Antistius Flaccus to his Calinius, greetings. From Raima, brother, I salute you and I tell you that, gods willing, the well has filled with plenty of water, from which a great security will follow to you, I hope. Be well, dearest brother. Third day before the Ides of June.
+
+(O.Claud.1.2; translation (MV) of the example in the session)
+_________________________________________
 * By thirst incited, to the brook The Wolf and Lamb themselves betook. The Wolf high up the current drank, The Lamb far lower down the bank. Then, bent his ravenous maw to cram, The Wolf took umbrage at the Lamb. "How dare you trouble all the flood, And mingle my good drink with mud?" "Sir," says the Lambkin, sore afraid, "How should I act, as you upbraid? The thing you mention cannot be, The stream descends from you to me." Abash'd by facts, says he, " I know 'Tis now exact six months ago You strove my honest fame to blot"- "Six months ago, sir, I was not." "Then 'twas th' old ram thy sire," he cried, And so he tore him, till he died. To those this fable I address Who are determined to oppress, And trump up any false pretence, But they will injure innocence.
 
 (Translation of Phaedrus 1.1. by Christopher Smart, A. M., 1913; *The Wolf and the Lamb* for home exercise. You may want to modernise the English first and/or annotate syntax only)
