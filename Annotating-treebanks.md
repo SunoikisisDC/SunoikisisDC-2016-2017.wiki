@@ -27,13 +27,6 @@ This lecture gives an introduction to morphosyntactic annotation of Ancient Gree
 
  * Mambrini, F. and Passarotti, M. "Subject-Verb Agreement with Coordinated Subjects in Ancient Greek. A Treebank-Based Study." *Journal of Greek Linguistics* 16 (2016:1), 87–116. Available at: <http://booksandjournals.brillonline.com/content/journals/10.1163/15699846-01601003>
 
-####Essential Guidelines
-
- * Celano, Giuseppe G. A. 2014. "Guidelines for the annotation of the Ancient Greek Dependency Treebank 2.0." 
-<https://github.com/PerseusDL/treebank_data/tree/master/AGDT2/guidelines>
-Read chapters 1–3 at Greek_guidelines.md.
- * Bamman David & al. 2008. "Guidelines for the Syntactic Annotation of Latin Treebanks (v. 1.3)." <http://nlp.perseus.tufts.edu/syntax/treebank/1.3/docs/guidelines.pdf>
-
 ####Arethusa annotation tool tutorials
 * Morphology: <https://www.youtube.com/watch?v=FbRRoVnVuDs&index=4&list=UUQoVVobIY_92sI01Oahn-Ow>
 * Syntax: <https://www.youtube.com/watch?v=hp-bhasd96g>
