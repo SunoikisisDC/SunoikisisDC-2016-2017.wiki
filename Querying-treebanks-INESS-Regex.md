@@ -4,7 +4,7 @@
 
 **YouTube link**: [https://www.youtube.com/watch?v=kzltV8DtTIE](https://www.youtube.com/watch?v=kzltV8DtTIE)
 
-**Slides**:
+**Slides**: [http://folk.uio.no/daghaug/slides.pdf](http://folk.uio.no/daghaug/slides.pdf)
 
 ***
 
@@ -23,3 +23,5 @@ Dan Jurafsky and James H. Martin. Speech and Language Processing, chapter 2, p. 
 ####Essay title
 
 ####Practical exercise
+
+Exercices on slides 12 (regexes) and 41 (INESS query)
