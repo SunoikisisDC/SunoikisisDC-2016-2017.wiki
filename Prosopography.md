@@ -34,6 +34,7 @@ In this session we will consider the digital capture of person-data from the anc
  * PIR online - http://pir.bbaw.de/ 
  * Trismegistos People - http://www.trismegistos.org/nam/list_all.php 
  * SnapDrgn Cookbook (G. Bodard, H. Cayless, M. Depauw, L. Isaksen, F. Lawrence, S. Rahtz 2014). Available: http://snapdrgn.net/cookbook
+ * TEI Personography module: http://www.tei-c.org/release/doc/tei-p5-doc/en/html/ND.html#NDPERSE
 
 ####Practical exercises 
  * Exercise 1: Trace (a) a person between R1by1 and PIR, and (b) between R1by1 and other inscriptions or other sources in which they appear.
