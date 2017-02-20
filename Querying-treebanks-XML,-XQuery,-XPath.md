@@ -21,23 +21,22 @@ to (easily and efficiently) navigate XML documents and extract information there
 
 ####Required activities/readings
 
-1. Download the file "BaseX 8.6.jar" from http://basex.org/products/download/all-downloads/ . Click then on the file and you should be able to have the Graphical User Interface running (Java is required but you very likely to already have on your machine). More information on http://docs.basex.org/wiki/Startup
+1. [Download](http://basex.org/products/download/all-downloads/) the file "BaseX 8.6.jar". Click then on the file and you should be able to have the Graphical User Interface running (Java is required but you very likely to already have on your machine). More information on the [BaseX Startup page](http://docs.basex.org/wiki/Startup)
 
-2. Read the following sections on 
-https://en.wikibooks.org/wiki/XML_-_Managing_Data_Exchange/XPath :
- - XPath
- * XML as a tree structure
- * Understanding node relationship
- * Abbreviated vs. Unabbreviated XPath syntax
- * XPath axes
- * XPath predicates and functions
+2. Download [the Ancient Greek and Latin Dependency treebank](https://github.com/PerseusDL/treebank_data) on your local machine. Focus on the data in the v2.1 folder.
+
+3. Read the following sections on [XML - Managing Data Exchange/XPath](https://en.wikibooks.org/wiki/XML_-_Managing_Data_Exchange/XPath):
+ * [XPath](https://en.wikibooks.org/wiki/XML_-_Managing_Data_Exchange/XPath#XPath)
+ * [XML as a tree structure](https://en.wikibooks.org/wiki/XML_-_Managing_Data_Exchange/XPath#XML_as_a_tree_structure)
+ * [Understanding node relationship](https://en.wikibooks.org/wiki/XML_-_Managing_Data_Exchange/XPath#Understanding_node_relationships)
+ * [Abbreviated vs. Unabbreviated XPath syntax](https://en.wikibooks.org/wiki/XML_-_Managing_Data_Exchange/XPath#Abbreviated_vs._Unabbreviated_XPath_syntax)
+ * [XPath axes](https://en.wikibooks.org/wiki/XML_-_Managing_Data_Exchange/XPath#XPath_axes)
+ * [XPath predicates and functions](https://en.wikibooks.org/wiki/XML_-_Managing_Data_Exchange/XPath#XPath_predicates_and_functions)
  
+####Further (advanced) readings
 
-
-
-
-
-####Further readings
+1. (full documentation on BaseX and XQuery): http://docs.basex.org/wiki/Table_of_Contents
+2. Walmsley, Priscilla. 2016. XQuery. O'Reilly.
 
 ####Essay title
 
