@@ -23,7 +23,8 @@ to (easily and efficiently) navigate XML documents and extract information there
 
 1. Download the file "BaseX 8.6.jar" from http://basex.org/products/download/all-downloads/ . Click then on the file and you should be able to have the Graphical User Interface running (Java is required but you very likely to already have on your machine). More information on http://docs.basex.org/wiki/Startup
 
-2. Read the following sections on https://en.wikibooks.org/wiki/XML_-_Managing_Data_Exchange/XPath :
+2. Read the following sections on 
+https://en.wikibooks.org/wiki/XML_-_Managing_Data_Exchange/XPath :
  * XPath
  * XML as a tree structure
  * Understanding node relationship
