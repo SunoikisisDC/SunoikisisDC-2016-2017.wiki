@@ -26,7 +26,7 @@ to (easily and efficiently) navigate XML documents and extract information there
 
 2. Download [the Ancient Greek and Latin Dependency treebank](https://github.com/PerseusDL/treebank_data) on your local machine. Focus on the data in the v2.1 folder.
 
-3. Download the Caesar's[De Bello Civili](https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0448/phi002/phi0448.phi002.perseus-lat1.xml) 
+3. Download the Caesar's [De Bello Civili](https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0448/phi002/phi0448.phi002.perseus-lat1.xml) 
 
 3. Read the following sections on [XML - Managing Data Exchange/XPath](https://en.wikibooks.org/wiki/XML_-_Managing_Data_Exchange/XPath):
  * [XPath](https://en.wikibooks.org/wiki/XML_-_Managing_Data_Exchange/XPath#XPath)
