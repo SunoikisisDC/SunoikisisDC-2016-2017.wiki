@@ -33,11 +33,11 @@ The session introduces the students to the topic of translation alignment. The f
 
 ####Further readings
 
-https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Aristotle:-Translation-Alignment-%28Greek,-Latin,-Arabic%29-%28April-27%29#aristotle-translation-alignment-greek-latin-arabic-april-27 .
+   * Translation Alignment using some of Aristotle's texts https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Aristotle:-Translation-Alignment-%28Greek,-Latin,-Arabic%29-%28April-27%29#aristotle-translation-alignment-greek-latin-arabic-april-27 .
    * https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Aligned-Translations,-Treebanking-Part-I-(May-11) .
    * https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Aligned-Translations,-Treebanking-Part-II-(May-18) .
 
-  * Enoch Powell(https://en.wikipedia.org/wiki/Enoch_Powell)’s a Lexicon to Herodotus: http://www.graeco-arabic-studies.org/home.htmhttp://stephanus.tlg.uci.edu/powell/#eid=1&context=lsj l.
+   * Enoch Powell(https://en.wikipedia.org/wiki/Enoch_Powell)’s a Lexicon to Herodotus: http://www.graeco-arabic-studies.org/home.htmhttp://stephanus.tlg.uci.edu/powell/#eid=1&context=lsj l.
 
 
 ####Essay title
