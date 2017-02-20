@@ -25,7 +25,7 @@ to (easily and efficiently) navigate XML documents and extract information there
 
 2. Read the following sections on 
 https://en.wikibooks.org/wiki/XML_-_Managing_Data_Exchange/XPath :
- * XPath
+ - XPath
  * XML as a tree structure
  * Understanding node relationship
  * Abbreviated vs. Unabbreviated XPath syntax
