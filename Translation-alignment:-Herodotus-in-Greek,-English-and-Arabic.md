@@ -10,11 +10,35 @@
 
 ####Summary
 
+The session introduces the students to the topic of translation alignment. The first part of the presentation will be devoted to a general introduction about translation alignment. The second part will give them an overview of both direct (i.e. from Greek) and indirect (i.e. from English) Arabic translations of Herodotus’ Histories (mainly books 2 and 4). The third and last part of the session is going to be a live demonstration of how to do produce a translation alignment using the Alpheios Alignment Editor integrated in Perseids platform . Before the class, students are encouraged create an account in Perseids (http://sosol.perseids.org/sosol/signin), if they do not already have done it before. Students are required to have either a basic competence in EITHER Greek OR Arabic (not both !). Every student should also install the Alpheios reading tools (http://alpheios.net/content/installation ) in order to be able to look up the meaning(s) as well as morphosyntactical analysis of whatever word(s) she/he might be unfamiliar with.   
+
 ####Outline
+
+* General Introduction about translation alignment. 
+* Herodotus in Arabic: An overview of Arabic translations of Herodotus’ Histories. 
+* Practical examples.
+
 
 ####Required readings
 
+* How to produce a translation alignment: http://sites.tufts.edu/perseids/instructions/translation-alignment/ 
+     * Alpheios Alignment Editor: http://alpheios.net/alpheios-demos/alignment/ 
+     * Herodotus: https://en.wikipedia.org/wiki/Herodotus .
+     * Histories (especially books 2 and 4: https://en.wikipedia.org/wiki/Histories_(Herodotus) .
+     * George Rawlinson’s English translation of Herodotus: http://classics.mit.edu/Herodotus/history.2.ii.html .
+     * A. D. Godley’s English translation of Herodotus: http://www.perseus.tufts.edu/hopper/text?doc=urn:cts:greekLit:tlg0016.tlg001.perseus-eng1:1.2.1 .
+     * Book 2 of Herodotus’ Histories: listen to Common Session of the Spring 2017 Sunoikisis’s Herodotus course: https://www.youtube.com/watch?v=O7AYDf5LdCg 
+* Arabic translations of Herodotus: https://drive.google.com/file/d/0B_OYtJoqV3Ytd2gzWjRfWVFJMm8/view?usp=sharing
+
+
 ####Further readings
+
+https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Aristotle:-Translation-Alignment-%28Greek,-Latin,-Arabic%29-%28April-27%29#aristotle-translation-alignment-greek-latin-arabic-april-27 .
+   * https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Aligned-Translations,-Treebanking-Part-I-(May-11) .
+   * https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Aligned-Translations,-Treebanking-Part-II-(May-18) .
+
+  * Enoch Powell(https://en.wikipedia.org/wiki/Enoch_Powell)’s a Lexicon to Herodotus: http://www.graeco-arabic-studies.org/home.htmhttp://stephanus.tlg.uci.edu/powell/#eid=1&context=lsj l.
+
 
 ####Essay title
 
