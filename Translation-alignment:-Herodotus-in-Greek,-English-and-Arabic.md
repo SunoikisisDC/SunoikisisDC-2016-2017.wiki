@@ -45,7 +45,7 @@ The session introduces the students to the topic of translation alignment. The f
  * First:  align the following Greek texts (Hdt. 2.1.1) with A.D. Godley’s English Translation (below it)
 τελευτήσαντος δὲ Κύρου παρέλαβε τὴν βασιληίην Καμβύσης, Κύρου ἐὼν παῖς καὶ Κασσανδάνης τῆς Φαρνάσπεω θυγατρός, τῆς προαποθανούσης Κῦρος αὐτός τε μέγα πένθος ἐποιήσατο καὶ τοῖσι ἄλλοισι προεῖπε πᾶσι τῶν ἦρχε πένθος ποιέεσθαι.
 
-After the death of Cyrus, Cambyses inherited his throne. He was the son of Cyrus and of Cassandane, the daughter of Pharnaspes, for whom Cyrus mourned deeply when she died before him, and had all his subjects mourn also.
+     After the death of Cyrus, Cambyses inherited his throne. He was the son of Cyrus and of Cassandane, the daughter  of Pharnaspes, for whom Cyrus mourned deeply when she died before him, and had all his subjects mourn also.
 
  * Second: using this Greek-Arabic alignment of the same text (http://sosol.perseids.org/alpheios/app/align-editsentence-perseids.xhtml?s=1&numSentences=1&doc=42292 ), try to align the English translation to the Arabic one.
 
