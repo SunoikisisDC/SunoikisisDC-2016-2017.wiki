@@ -11,7 +11,7 @@
 ####Summary
 
 This lecture aims to impart the basics of XQuery and XPath as implemented in BaseX
-to (easily and efficiently) navigate XML documents and extract information therefrom
+to (easily and efficiently) navigate any XML documents and extract information therefrom
  
 ####Outline
 
