@@ -22,7 +22,7 @@ to (easily and efficiently) navigate XML documents and extract information there
 
 ####Required activities/readings
 
-1. [Download](http://basex.org/products/download/all-downloads/) the file "BaseX 8.6.jar". Click then on the file and you should be able to have the Graphical User Interface running (Java is required, but you very likely to already have on your machine). More information on the [BaseX Startup page](http://docs.basex.org/wiki/Startup)
+1. [Download](http://basex.org/products/download/all-downloads/) the file "BaseX 8.6.jar". Click then on the file and you should be able to have the Graphical User Interface running (Java is required, but you are very likely to already have on your machine). More information on the [BaseX Startup page](http://docs.basex.org/wiki/Startup)
 
 2. Download [the Ancient Greek and Latin Dependency treebank](https://github.com/PerseusDL/treebank_data) on your local machine. Focus on the data in the v2.1 folder.
 
