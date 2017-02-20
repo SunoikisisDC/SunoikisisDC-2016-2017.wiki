@@ -31,8 +31,8 @@ to (easily and efficiently) navigate XML documents and extract information there
 3. Read the following sections on [XML - Managing Data Exchange/XPath](https://en.wikibooks.org/wiki/XML_-_Managing_Data_Exchange/XPath):
  * [XPath](https://en.wikibooks.org/wiki/XML_-_Managing_Data_Exchange/XPath#XPath)
  * [XML as a tree structure](https://en.wikibooks.org/wiki/XML_-_Managing_Data_Exchange/XPath#XML_as_a_tree_structure)
- * [Understanding node relationship](https://en.wikibooks.org/wiki/XML_-_Managing_Data_Exchange/XPath#Understanding_node_relationships)
- * [Abbreviated vs. Unabbreviated XPath syntax](https://en.wikibooks.org/wiki/XML_-_Managing_Data_Exchange/XPath#Abbreviated_vs._Unabbreviated_XPath_syntax)
+ * [Understanding node relationships](https://en.wikibooks.org/wiki/XML_-_Managing_Data_Exchange/XPath#Understanding_node_relationships)
+ * [Abbreviated vs. unabbreviated XPath syntax](https://en.wikibooks.org/wiki/XML_-_Managing_Data_Exchange/XPath#Abbreviated_vs._Unabbreviated_XPath_syntax)
  * [XPath axes](https://en.wikibooks.org/wiki/XML_-_Managing_Data_Exchange/XPath#XPath_axes)
  * [XPath predicates and functions](https://en.wikibooks.org/wiki/XML_-_Managing_Data_Exchange/XPath#XPath_predicates_and_functions)
  
