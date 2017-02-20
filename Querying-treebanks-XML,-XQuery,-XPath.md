@@ -35,7 +35,7 @@ to (easily and efficiently) navigate XML documents and extract information there
  
 ####Further (advanced) readings
 
-1. (full documentation on BaseX and XQuery): http://docs.basex.org/wiki/Table_of_Contents
+1. Official documentation on [BaseX and XQuery](http://docs.basex.org/wiki/Table_of_Contents)
 2. Walmsley, Priscilla. 2016. XQuery. O'Reilly.
 
 ####Essay title
