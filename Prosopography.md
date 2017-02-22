@@ -19,8 +19,8 @@ In this session we will consider the digital capture of person-data from the anc
 1. Practical exercises
 
 ####Required readings
- * Mark Depauw and Bart Van Beek, “People in Greek Documentary Papyri. First Results of a Research Project”, Journal of Juristic Papyrology 39, 2009, pp. 31-47. Available: http://www.trismegistos.org/ref/depauw_vanbeek.pdf
-* Koenraad Verboven, Myriam Carlier and Jan Dumolyn, “A Short Manual to the Art of Prosopography”. in :  K.S.B. Keats-Rohan (ed.), Prosopography Approaches and Applications A Handbook, Oxford, 2007, pp. 35-69. Available: 
+ Mark Depauw and Bart Van Beek, “People in Greek Documentary Papyri. First Results of a Research Project”, Journal of Juristic Papyrology 39, 2009, pp. 31-47. Available: http://www.trismegistos.org/ref/depauw_vanbeek.pdf
+Koenraad Verboven, Myriam Carlier and Jan Dumolyn, “A Short Manual to the Art of Prosopography”. in :  K.S.B. Keats-Rohan (ed.), Prosopography Approaches and Applications A Handbook, Oxford, 2007, pp. 35-69. Available: 
 http://prosopography.modhist.ox.ac.uk/images/01%20Verboven%20pdf.pdf 
 
 ####Further readings
