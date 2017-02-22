@@ -40,6 +40,8 @@ The session introduces the students to the topic of translation alignment. The f
 
 ####Essay title
 
+Discuss the importance of translation alignment in understaning/visulization the reasoned decisions (both strategic decisions and decisions in detail) made by the English and Arabic translators of Herodotus.
+
 ####Practical exercise
 
  * First:  align the following Greek texts (Hdt. 2.1.1) with A.D. Godley’s English Translation (below it)
