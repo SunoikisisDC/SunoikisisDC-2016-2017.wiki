@@ -16,7 +16,7 @@
 2. February 2. [Encoding of ancient texts](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Encoding-of-ancient-texts) (Gabriel Bodard & Simona Stoyanova)
 3. February 9. [Annotating treebanks](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Annotating-treebanks) (Polina Yordanova and Marja Vierros)
 4. February 16. [Querying treebanks / INESS / Regex](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Querying-treebanks-INESS-Regex) (Dag Haug)
-5. February 23. [Querying treebanks / XML / XPath](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Querying-treebanks-XML-XPath) (Giuseppe G.A. Celano)
+5. February 23. [Querying treebanks / XML / XQuery / XPath](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Querying-treebanks-XML,-XQuery,-XPath) (Giuseppe G.A. Celano)
 6. March 2. [Translation alignment: Herodotus in Greek, English and Arabic](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Translation-alignment:-Herodotus-in-Greek,-English-and-Arabic) (Usama A. Gad)
 7. March 9. [Prosopography](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Prosopography) (Rada Varga and Gabriel Bodard)
 8. March 16. [Computational morphology](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Computational-Morphology) (Dag Haug and Barbara McGillivray)
