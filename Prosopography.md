@@ -26,12 +26,12 @@ http://prosopography.modhist.ox.ac.uk/images/01%20Verboven%20pdf.pdf
 ####Further readings
  * John Bradley, and Harold Short, “Texts into databases: the evolving field of new-style prosopography”, Literary and Linguistic Computing 20, Supplement (2005), 3-24.
  * Yanne Broux and Mark Depauw, “Developing Onomastic Gazetteers and Prosopographies for the Ancient World through Named Entity Recognition and Graph Visualization: Some Examples from Trismegistos People”, Social Informatics. SocInfo 2014 International Workshops, GMC and HISTOINFORMATICS, Barcelona, Spain, November 10, 2014, by L.M. Aiello and D. McFarland, vol. 8852. Lecture Notes in Computer Science, Heidelberg, 2015, pp. 304-313.
+ * Diane Harris Cline, "Six Degrees of Alexander: Social Network Analysis as a Tool for Ancient History." Ancient History Bulletin 26, 2012, pp. 59‐69. Available: 
+http://dianehcline.com/files/5214/0648/4349/0006b.HarrisCline_1_2.pdf
  * Saskia Hin, Dalia Amor Conde and Aadam Lenart, “New light on Roman census papyri through semi-automated record linkage”, Historical Methods: A Journal of Quantitative and Interdisciplinary History, 49:1, 2016, pp. 50-65.
  * Kees Mandemakers and Lisa Dillon, “Best Practices with Large Databases on Historical Populations”, Historical Methods: A Journal of Quantitative and Interdisciplinary History, 37:1, 2004, 34-38. [For the theory of a population database, not strictly for antiquity.]
  * Giovanni R. Ruffini, Social networks in Byzantine Egypt, Cambridge, 2008.
  * Rada Varga, The peregrini of Roman Dacia, Cluj-Napoca, 2014.
- * Diane Harris Cline, "Six Degrees of Alexander: Social Network Analysis as a Tool for Ancient History." Ancient History Bulletin 26, 2012, pp. 59‐69. Available: 
-http://dianehcline.com/files/5214/0648/4349/0006b.HarrisCline_1_2.pdf
 
 ####Links
  * PIR online - http://pir.bbaw.de/ 
@@ -39,6 +39,7 @@ http://dianehcline.com/files/5214/0648/4349/0006b.HarrisCline_1_2.pdf
  * SnapDrgn Cookbook (G. Bodard, H. Cayless, M. Depauw, L. Isaksen, F. Lawrence, S. Rahtz 2014). Available: http://snapdrgn.net/cookbook
  * TEI Personography module: http://www.tei-c.org/release/doc/tei-p5-doc/en/html/ND.html#NDPERSE
  * Romans1by1: http://romans1by1.com/users/sign_in 
+ * [About Factoid Prosopography](http://factoid-dighum.kcl.ac.uk/)
 
 ####Practical exercises 
  * Exercise 1: Trace (a) a person between R1by1 and PIR, and (b) between R1by1 and other inscriptions or other sources in which they appear.
