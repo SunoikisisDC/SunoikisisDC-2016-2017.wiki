@@ -46,7 +46,7 @@ http://dianehcline.com/files/5214/0648/4349/0006b.HarrisCline_1_2.pdf
 
 (a) You know that Marcus Statius Priscus was, at some point, governour of Dacia. Find his attestations and identify his bios in PIR.
 
-(b) You come across this inscription: http://edh-www.adw.uni-heidelberg.de/edh/inschrift/HD047408&lang=en 
+(b) You come across this inscription: http://edh-www.adw.uni-heidelberg.de/edh/inschrift/HD047408&lang=en. 
 Try to construct a prosopographic file for the dedicator, identifying all the information available in sources.
 
  * Exercise 2: create a TEI personography record in XML and a SNAP aggregation record (in plain text) from either one of the persons you have looked into above, or someone else of your choice, e.g. from an inscription or papyrus.
