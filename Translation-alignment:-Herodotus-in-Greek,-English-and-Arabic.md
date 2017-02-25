@@ -34,10 +34,10 @@ The session introduces the students to the topic of translation alignment. The f
 
 ####Further readings
 
-    * Introduction to Translation Alignment (Part 1): https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Aligned-Translations,-Treebanking-Part-I-(May-11).
-   * Introduction to Translation Alignment (Part 2): https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Aligned-Translations,-Treebanking-Part-II-(May-18) .
+   * Introduction to Translation Alignment (Part 1):https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Aligned-Translations,-Treebanking-Part-I-(May-11).
+   * Introduction to Translation Alignment (Part 2):https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Aligned-Translations,-Treebanking-Part-II-(May-18) .
    * Translation Alignment using some of Aristotle's texts https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Aristotle:-Translation-Alignment-%28Greek,-Latin,-Arabic%29-%28April-27%29#aristotle-translation-alignment-greek-latin-arabic-april-27 .
-   * NLP - 10. Introduction to Machine Translation:[https://www.youtube.com/watch?v=z8A9YnNul1M&list=PLO9y7hOkmmSH8_IPjBUf7msTyLIBsV56b]
+   * NLP - 10. Introduction to Machine Translation: [https://www.youtube.com/watch?v=z8A9YnNul1M&list=PLO9y7hOkmmSH8_IPjBUf7msTyLIBsV56b]
 
    
 ####Essay title
