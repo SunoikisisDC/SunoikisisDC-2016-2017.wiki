@@ -34,6 +34,7 @@ The session introduces the students to the topic of translation alignment. The f
 
 ####Further readings
 
+   * Véronis,J. ed. (2000) Parallel Text Processing: Alignment and Use of Translation Corpora (Text, Speech and Language Technology vol. 13), Dordrecht, pp. 1-24.
    * Introduction to Translation Alignment (Part 1):https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Aligned-Translations,-Treebanking-Part-I-(May-11).
    * Introduction to Translation Alignment (Part 2):https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Aligned-Translations,-Treebanking-Part-II-(May-18) .
    * Translation Alignment using some of Aristotle's texts https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Aristotle:-Translation-Alignment-%28Greek,-Latin,-Arabic%29-%28April-27%29#aristotle-translation-alignment-greek-latin-arabic-april-27 .
