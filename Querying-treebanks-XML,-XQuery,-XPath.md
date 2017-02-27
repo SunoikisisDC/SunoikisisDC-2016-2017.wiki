@@ -4,7 +4,7 @@
 
 **YouTube link**: [https://www.youtube.com/watch?v=XG3JvBI0CAs](https://www.youtube.com/watch?v=XG3JvBI0CAs)
 
-**Slides**:
+**Slides**: https://drive.google.com/drive/folders/0B4j3-YM-jGgDOGhpWVdIOXRoUm8
 
 ***
 
