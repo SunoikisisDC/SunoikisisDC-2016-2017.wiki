@@ -39,7 +39,8 @@ http://dianehcline.com/files/5214/0648/4349/0006b.HarrisCline_1_2.pdf
  * SnapDrgn Cookbook (G. Bodard, H. Cayless, M. Depauw, L. Isaksen, F. Lawrence, S. Rahtz 2014). Available: http://snapdrgn.net/cookbook
  * TEI Personography module: http://www.tei-c.org/release/doc/tei-p5-doc/en/html/ND.html#NDPERSE
  * Romans1by1: http://romans1by1.com/users/sign_in 
- * [About Factoid Prosopography](http://factoid-dighum.kcl.ac.uk/)
+ * [About Factoid Prosopography](http://factoid-dighum.kcl.ac.uk/) (King's College London, Department of Digital Humanities)
+ * [Prosopography definition](http://prosopography.modhist.ox.ac.uk/prosopdefinition.htm) (Oxford University, Modern History Research Unit)
 
 ####Practical exercises 
  * Exercise 1: Trace (a) a person between R1by1 and PIR, and (b) between R1by1 and other inscriptions or other sources in which they appear.
