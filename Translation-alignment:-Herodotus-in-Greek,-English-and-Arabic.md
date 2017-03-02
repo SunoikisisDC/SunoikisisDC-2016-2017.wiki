@@ -23,10 +23,10 @@ The session introduces the students to the topic of translation alignment. The f
 
 * How to produce a translation alignment: http://sites.tufts.edu/perseids/instructions/translation-alignment/ 
      * Alpheios Alignment Editor: http://alpheios.net/alpheios-demos/alignment/ 
-* Herodotus: https://en.wikipedia.org/wiki/Herodotus .
-     * Histories (especially books 2 and 4: https://en.wikipedia.org/wiki/Histories_(Herodotus) .
-     * George Rawlinson’s English translation of Herodotus: http://classics.mit.edu/Herodotus/history.2.ii.html .
-     * A. D. Godley’s English translation of Herodotus: http://www.perseus.tufts.edu/hopper/text?doc=urn:cts:greekLit:tlg0016.tlg001.perseus-eng1:1.2.1 .
+* Herodotus: https://en.wikipedia.org/wiki/Herodotus.
+     * Histories (especially books 2 and 4: https://en.wikipedia.org/wiki/Histories_(Herodotus).
+     * George Rawlinson’s English translation of Herodotus: http://classics.mit.edu/Herodotus/history.2.ii.html.
+     * A. D. Godley’s English translation of Herodotus: http://www.perseus.tufts.edu/hopper/text?doc=urn:cts:greekLit:tlg0016.tlg001.perseus-eng1:1.2.1.
      * Book 2 of Herodotus’ Histories: listen to Common Session of the Spring 2017 Sunoikisis’s Herodotus course: https://www.youtube.com/watch?v=O7AYDf5LdCg 
       * Enoch Powell’s a Lexicon to Herodotus: http://www.graeco-arabic-studies.org/home.htmhttp://stephanus.tlg.uci.edu/powell/#eid=1&context=lsj l.
      * Arabic translations of Herodotus: https://drive.google.com/file/d/0B_OYtJoqV3Ytd2gzWjRfWVFJMm8/view?usp=sharing
@@ -36,8 +36,8 @@ The session introduces the students to the topic of translation alignment. The f
 
    * Véronis,J. ed. (2000) Parallel Text Processing: Alignment and Use of Translation Corpora (Text, Speech and Language Technology vol. 13), Dordrecht, pp. 1-24.
    * Introduction to Translation Alignment (Part 1):https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Aligned-Translations,-Treebanking-Part-I-(May-11).
-   * Introduction to Translation Alignment (Part 2):https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Aligned-Translations,-Treebanking-Part-II-(May-18) .
-   * Translation Alignment using some of Aristotle's texts https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Aristotle:-Translation-Alignment-%28Greek,-Latin,-Arabic%29-%28April-27%29#aristotle-translation-alignment-greek-latin-arabic-april-27 .
+   * Introduction to Translation Alignment (Part 2):https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Aligned-Translations,-Treebanking-Part-II-(May-18).
+   * Translation Alignment using some of Aristotle's texts https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Aristotle:-Translation-Alignment-%28Greek,-Latin,-Arabic%29-%28April-27%29#aristotle-translation-alignment-greek-latin-arabic-april-27.
    * NLP - 10. Introduction to Machine Translation: [https://www.youtube.com/watch?v=z8A9YnNul1M&list=PLO9y7hOkmmSH8_IPjBUf7msTyLIBsV56b]
 
    
