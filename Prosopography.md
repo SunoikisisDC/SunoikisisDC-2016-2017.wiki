@@ -4,7 +4,7 @@
 
 **YouTube link**: [https://www.youtube.com/watch?v=u3wfoPz_45w](https://www.youtube.com/watch?v=u3wfoPz_45w)
 
-**Slides**:
+**Slides**: https://goo.gl/2t2Bbe
 
 ***
 
@@ -52,7 +52,10 @@ Try to construct a prosopographic file for the dedicator, identifying all the in
 
  * Exercise 2: create a TEI personography record in XML and a SNAP aggregation record (in plain text) from either one of the persons you have looked into above, or someone else of your choice, e.g. from an inscription or papyrus.
 
-Tutorial for Ex. 1
+**Tutorial for Ex. 1**
+
 For R1by1, you will have to use a guest account, with the login credentials: User: superguest@gmail.com; Password: 12345678. 
+
 For searching people, go to the Personal Data table and click Search Filters. Fill in and/or check the data you know on a given person.
+
 For searching inscriptions, go to the Inscriptions table and click Search Filters. If you already have the inscription ID, fill in Inscription code. If not, again, fill in and/or check the data you know.
