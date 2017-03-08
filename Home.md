@@ -9,3 +9,6 @@
 
 * [Fall 2016: Digital Ancient History and Archaeology](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Fall-2016:-Digital-History-Archaeology)
 * [Spring 2017: Sunoikisis Digital Classics](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Spring-2017:-SunoikisisDC)
+
+***
+### SunoikisisDC 2016-2017 Reading List
