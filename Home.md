@@ -12,3 +12,4 @@
 
 ***
 ### SunoikisisDC 2016-2017 Reading List
+* [Reading List}(https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/SunoikisisDC-Reading-List)
