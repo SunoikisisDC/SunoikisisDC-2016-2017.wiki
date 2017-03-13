@@ -28,7 +28,7 @@
 14. April 27. [Digital tools for Mycenaean](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Digital-tools-for-Mycenaean) (Federico Aurora)
 15. May 4. [Digital epigraphy](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Digital-Epigraphy) (Michèle Brunet)
 16. May 11. [Digital papyrology: documentary papyri](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Digital-Papyrology:-Documentary-Papyri) (Nadine Quenouille and Gabriel Bodard)
-17. May 18. [Digital papyrology: literary and paraliterary texts](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Digital-Papyrology:-literary-and-paraliterary-texts) (Marja Vierros and Nicola Reggiani)
+17. May 18. [Digital papyrology: literary and paraliterary texts](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Digital-Papyrology:-literary-and-paraliterary-texts) (Marja Vierros, Nicola Reggiani and Lucia Vannini)
 18. May 25. [Greek-Farsi](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Greek-Farsi) (Maryam Foradi)
 19. June 1. [Digital egyptology](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Digital-Egyptology) (Franziska Naether)
 20. June 8. (Neven Jovanović and Petra Šoštarić)
