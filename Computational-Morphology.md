@@ -31,7 +31,7 @@ Available: [http://www.cs.colorado.edu/%7Emartin/SLP/Updates/1.pdf](http://www.c
 
 #### Essay title
 
-Please contact your teacher if you would like to write an essay on this topic.
+Discuss the importance and challenges of automatic morphological annotation for the comprehension of historical documents. You may consider the advantages of automatic annotation over manual processes, and related issues, such as scalability.
 
 #### Practical exercise
 
