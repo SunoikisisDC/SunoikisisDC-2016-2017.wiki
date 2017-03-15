@@ -35,4 +35,4 @@ Discuss the importance and challenges of automatic morphological annotation for 
 
 #### Practical exercise
 
-Download some texts with morphological annotation; train a TreeTagger model on them. Download a text of your choice and tag it using the trained model.
+Create a text file with a Latin text you are interested in. (Just the text, no formatting.) Tag it with the two different Latin models available at [http://www.cis.uni-muenchen.de/~schmid/tools/TreeTagger/] (the TreeTagger site). Look at the results and analyze the errors that the models make. How reliable are the results?
