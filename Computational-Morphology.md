@@ -8,29 +8,31 @@
 
 ***
 
-####Summary
+#### Summary
+
 This lecture gives an introduction to Computational Morphology for Latin. We introduce part-of-speech tagging and tagging of other morphological features using existing tools. Further, we present how to perform morphological tagging on Latin texts.
 
-####Outline
+#### Outline
+
 * Definition of computational morphology and its relevance to digital classicists
 * Part-of-speech tagging and morphological tagging
 * TreeTagger 
 * Running TreeTagger on Latin texts
 
-####Required readings
+#### Required readings
 
 * Barbara McGillivray (2013). _Methods in Latin Computational Linguistics_. Leiden: Brill (Chapters 1 and 2), available for the students of this course [here](https://drive.google.com/file/d/0BzocAohSpt3-RHJ4d3BJSzAtMlE/view?usp=sharing)
 * Helmut Schmid (1994). Probabilistic Part-of-Speech Tagging Using Decision Trees. _Proceedings of International Conference on New Methods in Language Processing, Manchester, UK_. Available: [http://www.cis.uni-muenchen.de/~schmid/tools/TreeTagger/data/tree-tagger1.pdf](http://www.cis.uni-muenchen.de/~schmid/tools/TreeTagger/data/tree-tagger1.pdf)
 
-####Further readings
+#### Further readings
 
 * Daniel Jurafsky and James H. Martin (2009), Speech and Language Processing. _An Introduction to Natural Language Processing, Computational Linguistics, and Speech Recognition_. 2nd Edition. Pearson Prentice Hall
 Available: [http://www.cs.colorado.edu/%7Emartin/SLP/Updates/1.pdf](http://www.cs.colorado.edu/%7Emartin/SLP/Updates/1.pdf)
 
-####Essay title
+#### Essay title
 
 Please contact your teacher if you would like to write an essay on this topic.
 
-####Practical exercise
+#### Practical exercise
 
 Download some texts with morphological annotation; train a TreeTagger model on them. Download a text of your choice and tag it using the trained model.
