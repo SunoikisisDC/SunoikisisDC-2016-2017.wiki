@@ -21,9 +21,7 @@ In the following session we will cover some more advanced concepts including NER
 - Introduction: Information Extraction and Named Entity Recognition (NER)
 - NER: definitions and tasks (extraction, classification, disambiguation)
 - basic programming concepts in Python (loops, if statements, exception catching, variables, functions, basic data structures, input/output)
-- Doing NER with existing libraries:
-    - NER from Latin texts with [CLTK](https://github.com/cltk/cltk)
-    - NER from journal articles with [NLTK](https://github.com/nltk/nltk)
+- Doing NER from Latin texts with [CLTK](https://github.com/cltk/cltk) and [NLTK](https://github.com/nltk/nltk)
 
 #### Required readings
 
