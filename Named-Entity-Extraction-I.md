@@ -8,7 +8,7 @@
 
 ***
 
-####Summary
+#### Summary
 
 This session aims to 1) give participants a good understanding of basic programming concepts and constructs in Python and 2) show how to use them in order to extract named entities (e.g. names of people, names of places) from text, a task also known as [Named Entity Recognition (NER)](https://en.wikipedia.org/wiki/Named-entity_recognition).
 
@@ -16,7 +16,7 @@ Our approach will be as task-oriented and hands-on as possible. In order to step
 
 In the following session we will cover some more advanced concepts including NER by means of regular expressions, the evaluation of NER systems and how to do some basic statistics of extracted named entitities. 
 
-####Outline
+#### Outline
 
 - Introduction: Information Extraction and Named Entity Recognition (NER)
 - NER: definitions and tasks (extraction, classification, disambiguation)
@@ -25,7 +25,7 @@ In the following session we will cover some more advanced concepts including NER
     - NER from Latin texts with [CLTK](https://github.com/cltk/cltk)
     - NER from journal articles with [NLTK](https://github.com/nltk/nltk)
 
-####Required readings
+#### Required readings
 
 - S. Bird, E. Klein and E. Loper, *Natural Language Processing with Python*, O’Reilly, 2009. Available at: http://www.nltk.org/book/:
     - Ch. 1 “Language Processing and Python”: sections 1 & 2 ([link](http://www.nltk.org/book/ch01.html))
@@ -33,12 +33,12 @@ In the following session we will cover some more advanced concepts including NER
 
 - Dan Jurafsky and James H. Martin. *Speech and Language Processing*, Chapter 21, p. 1-7 (Information Extraction). 3rd edition draft available at <https://web.stanford.edu/~jurafsky/slp3/21.pdf>.
 
-####Further readings
+#### Further readings
 
 - C. Neudecker, [*Named entity recognition for digitised historical newspapers*](http://blog.kbresearch.nl/2014/03/03/ner-newspapers/).
 - M. Romanello (2016), “Exploring Citation Networks to Study Intertextuality in Classics” in Digital Humanities Quarterly, 2(1). Available at <http://www.digitalhumanities.org/dhq/vol/10/2/000255/000255.html>
 - Giovanni Moretti, Sara Tonelli, Stefano Menini and Rachele Sprugnoli (2014). "ALCIDE: An online platform for the Analysis of Language and Content In a Digital Environment" . In *Proceedings of the First Italian Conference on Computational Linguistics (CLIC-2014)*, Pisa, Italy. Available at <http://www.fileli.unipi.it/projects/clic/proceedings/vol1/CLICIT2014152.pdf>
 
-####Essay title
+#### Essay title
 
-####Practical exercise
+#### Practical exercise
