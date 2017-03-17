@@ -12,7 +12,7 @@
 
 This session aims to 1) give participants a good understanding of basic programming concepts and constructs in Python and 2) show how to use them in order to extract named entities (e.g. names of people, names of places) from text, a task also known as [Named Entity Recognition (NER)](https://en.wikipedia.org/wiki/Named-entity_recognition).
 
-Our approach will be as task-oriented and hands-on as possible. In order to step directly into writing and executing some Python code, participants we will provided with an account to access an iPython notebook server (see instructuctions below). An iPython notebook is essentially a collection of code snippets and other resources (e.g. text, images, etc.) that are useful to understand what the code does ([here](http://nbviewer.jupyter.org/github/fbkarsdorp/python-course/blob/master/Chapter%202%20-%20First%20steps.ipynb) an example). A notebook server is a web-based, interactive programming environment where such notebooks can be created and executed live. 
+Our approach will be as task-oriented and hands-on as possible. In order to step directly into writing and executing some Python code, participants we will provided with an account to access an iPython notebook server (see instructions below). An iPython notebook is essentially a collection of code snippets and other resources (e.g. text, images, etc.) that are useful to understand what the code does ([here](http://nbviewer.jupyter.org/github/fbkarsdorp/python-course/blob/master/Chapter%202%20-%20First%20steps.ipynb) an example). A notebook server is a web-based, interactive programming environment where such notebooks can be created and executed live. 
 
 In the following session we will cover some more advanced concepts including NER by means of regular expressions, the evaluation of NER systems and how to do some basic statistics of extracted named entitities. 
 
@@ -36,6 +36,16 @@ In the following session we will cover some more advanced concepts including NER
 - C. Neudecker, [*Named entity recognition for digitised historical newspapers*](http://blog.kbresearch.nl/2014/03/03/ner-newspapers/).
 - M. Romanello (2016), “Exploring Citation Networks to Study Intertextuality in Classics” in Digital Humanities Quarterly, 2(1). Available at <http://www.digitalhumanities.org/dhq/vol/10/2/000255/000255.html>
 - Giovanni Moretti, Sara Tonelli, Stefano Menini and Rachele Sprugnoli (2014). "ALCIDE: An online platform for the Analysis of Language and Content In a Digital Environment" . In *Proceedings of the First Italian Conference on Computational Linguistics (CLIC-2014)*, Pisa, Italy. Available at <http://www.fileli.unipi.it/projects/clic/proceedings/vol1/CLICIT2014152.pdf>
+
+#### Using the iPython notebook server
+
+- go to <http://nlp.dainst.org:8888>
+- enter the password you should have received by email
+- select a notebook by ticking the box beside the filename (extension `.ipynb`)
+- press the `duplicate` button that will appear
+- select the notebook copy you just created (selection works as above)
+- rename it by adding your initials at the end of the file name (e.g. `*_MR.ipynb`)
+- you're done! -- during the common session you will be running and working on your copy of the notebooks
 
 #### Essay title
 
