@@ -1,7 +1,10 @@
-##Reading List
+# Reading List
 
-###Translation Alignment
+### Translation Alignment
 
-* Bamman, D., Babeu, A. & Crane, G. (2010). "Transferring Structural Markup Across Translations Using Multilingual Alignment and Projection." Available: http://www.perseus.tufts.edu/publications/jcdl27-bamman.pdf
-* Bizzoni, Y., Boschetti, F. et al. (2014). "The making of Ancient GreekWordNet." Available: http://www.lrec-conf.org/proceedings/lrec2014/pdf/1071_Paper.pdf
-* ...
+* Araújo, J. G. d., & Caseli, H. d. M. (2011). "Alinhamento de árvores sintáticas português-inglês". Universidade Federal de São Carlos. Estudos Lingüísticos XXXV, pp. 502-511. [transl: Alignment of Portuguese-English treebanks] Available: [http://www.bdtd.ufscar.br/htdocs/tedeSimplificado//tde_busca/arquivo.php?codArquivo=4593](http://www.bdtd.ufscar.br/htdocs/tedeSimplificado//tde_busca/arquivo.php?codArquivo=4593)
+* Aziz, W. F., Pardo, T. A. S., & Paraboni, I. (2014). "Construção de um Córpus Paralelo Alinhado para a Tradução Automática Estatística". [transl. Building a parallel and aligned corpus to Statistical Automatic Translation] Available: [https://www.icmc.usp.br/~taspardo/WICT2007-AzizEtAl.pdf](https://www.icmc.usp.br/~taspardo/WICT2007-AzizEtAl.pdf)
+* Bamman, D., Babeu, A. & Crane, G. (2010). "Transferring Structural Markup Across Translations Using Multilingual Alignment and Projection." Available: [http://www.perseus.tufts.edu/publications/jcdl27-bamman.pdf](http://www.perseus.tufts.edu/publications/jcdl27-bamman.pdf)
+* Bizzoni, Y., Boschetti, F. et al. (2014). "The making of Ancient GreekWordNet." Available: [http://www.lrec-conf.org/proceedings/lrec2014/pdf/1071_Paper.pdf](http://www.lrec-conf.org/proceedings/lrec2014/pdf/1071_Paper.pdf)
+* Yuseop K., Byoung-Tak Z. and Yung Taek K. (2001), "Collocation Dictionary Optimization Using WordNet and k-Nearest Neighbor Learning“, in *Machine Translation* 16.2: 89-108
+* Zavaglia, C. & Ferraresi, M. L. (2006). "Construção de um corpus paralelo e alinhado italiano-português para o domínio literário". [transl.Building a parallel and aligned Italian-Portuguese corpus to literary domain]  [http://www.gel.org.br/estudoslinguisticos/edicoesanteriores/4publica-estudos-2006/sistema06/217.pdf](http://www.gel.org.br/estudoslinguisticos/edicoesanteriores/4publica-estudos-2006/sistema06/217.pdf)
