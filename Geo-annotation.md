@@ -8,15 +8,13 @@
 
 ***
 
-####Summary
+#### Summary
 
 This session aims to provide a framework about techniques of geo-annotation on written and graphic sources. We will especially focus on manual and semi-automatic annotation of place-names, disambiguation and geo-referencing techniques. 
 The teachers will give an overview on the concept of geography and spatial information in Classical Antiquity and the Middle Ages, and will explain in detail the concepts of annotation and geo-annotation. 
 In the practical session, we will present an online tool for geo-annotation, Recogito 2.0, and go through the steps to annotate documents and maps in detail. We will also give an overview on the various export data formats and on some advanced applications. In the following session on visualization of geographical data, we will offer a deeper insight into this topic. 
 
-
-
-####Outline
+#### Outline
 
 * Introduction: Working on geographies of the past: presenting sources from Classical Antiquity and the Middle Ages 
 * The concept of annotation 
@@ -41,10 +39,10 @@ In the practical session, we will present an online tool for geo-annotation, Rec
 * Tutorial on Recogito 2: http://recogito.pelagios.org/help/tutorial 
 
 
-###Essay
+### Essay
 Discuss the importance of geo-annotation for the comprehension of documents or graphical representations of the world in the past. 
 
-###Practical exercise
+### Practical exercise
 
 Access to the Recogito 2 account of Sunoikisis DC. By yourself or with your project team, annotate and georesolve one of the sources in the repository, or upload your own sources. Annotate at least 100 place names on the texts if you are working with the original language, or at least 200 place-names (including the names resulting from automatic Named Entity Recognition) if you are working on an English translation.   
 	Text proposals: Pausanias, Description of Greece (English or Greek): Book 1 (Attica), Book 3 (Laconia); Herodotus, Histories (English or Greek), Book 5; Strabo, Geography, Book 1 (English or Greek)
@@ -53,7 +51,7 @@ Project (optional)
 Choose and annotate one text on Recogito 2. Choose a data format and export your annotation: use them to visualize the map or the spatial footprint of the document on a visualization tool (QGIS, Carto.com, Google Maps, Leaflet (http://leafletjs.com/), etc.), or simply visualize your annotation on the map provided by Recogito. 
 Have a look at the map and at the data it displays. What is the relation between text and map? How does the map contribute (but also limit) a better understanding of your source? What types of data does the visualization add to your considerations about the source, that you couldn’t understand with simple reading? 
 
-####Instructions on how to login on Recogito 
+#### Instructions on how to login on Recogito 
 * Go to http://recogito.pelagios.org/ 
 * Click on the Log in button on the upper right and type the following credentials: Username: sunoikisis.leipzig@gmail.com ; Password: sunoikisis
 * You are now in the common account of SunoikisisDC. If you wish to create your own account, click on "Register" on the homepage and follow the instructions. 
