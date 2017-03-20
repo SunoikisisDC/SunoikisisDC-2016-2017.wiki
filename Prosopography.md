@@ -8,22 +8,22 @@
 
 ***
 
-####Summary
+#### Summary
 In this session we will consider the digital capture of person-data from the ancient world, both at the level of the individual, and at the scale of populations. How is personal and biographical data (prosopography) encoded in digital form? What advanced methods can help us ask research questions of person databases? How do these data formats and methods compare and interact with each other?
 
-####Outline
+#### Outline
 1. Introduction: classical prosopography
 1. Structuring person-records
 1. Querying person records (case study)
 1. Prosopography at scale
 1. Practical exercises
 
-####Required readings
+#### Required readings
  * Mark Depauw and Bart Van Beek, “People in Greek Documentary Papyri. First Results of a Research Project”, Journal of Juristic Papyrology 39, 2009, pp. 31-47. Available: http://www.trismegistos.org/ref/depauw_vanbeek.pdf
  * Koenraad Verboven, Myriam Carlier and Jan Dumolyn, “A Short Manual to the Art of Prosopography”. in :  K.S.B. Keats-Rohan (ed.), _Prosopography Approaches and Applications: A Handbook_, Oxford, 2007, pp. 35-69. Available: 
 http://prosopography.modhist.ox.ac.uk/images/01%20Verboven%20pdf.pdf 
 
-####Further readings
+#### Further readings
  * John Bradley, and Harold Short, “Texts into databases: the evolving field of new-style prosopography”, Literary and Linguistic Computing 20, Supplement (2005), 3-24.
  * Yanne Broux and Mark Depauw, “Developing Onomastic Gazetteers and Prosopographies for the Ancient World through Named Entity Recognition and Graph Visualization: Some Examples from Trismegistos People”, Social Informatics. SocInfo 2014 International Workshops, GMC and HISTOINFORMATICS, Barcelona, Spain, November 10, 2014, by L.M. Aiello and D. McFarland, vol. 8852. Lecture Notes in Computer Science, Heidelberg, 2015, pp. 304-313.
  * Diane Harris Cline, "Six Degrees of Alexander: Social Network Analysis as a Tool for Ancient History." Ancient History Bulletin 26, 2012, pp. 59‐69. Available: 
@@ -33,7 +33,7 @@ http://dianehcline.com/files/5214/0648/4349/0006b.HarrisCline_1_2.pdf
  * Giovanni R. Ruffini, Social networks in Byzantine Egypt, Cambridge, 2008.
  * Rada Varga, The peregrini of Roman Dacia, Cluj-Napoca, 2014.
 
-####Links
+#### Links
  * PIR online - http://pir.bbaw.de/ 
  * Trismegistos People - http://www.trismegistos.org/nam/list_all.php 
  * SnapDrgn Cookbook (G. Bodard, H. Cayless, M. Depauw, L. Isaksen, F. Lawrence, S. Rahtz 2014). Available: http://snapdrgn.net/cookbook
@@ -42,7 +42,7 @@ http://dianehcline.com/files/5214/0648/4349/0006b.HarrisCline_1_2.pdf
  * [About Factoid Prosopography](http://factoid-dighum.kcl.ac.uk/) (King's College London, Department of Digital Humanities)
  * [Prosopography definition](http://prosopography.modhist.ox.ac.uk/prosopdefinition.htm) (Oxford University, Modern History Research Unit)
 
-####Practical exercises 
+#### Practical exercises 
  * Exercise 1: Trace (a) a person between R1by1 and PIR, and (b) between R1by1 and other inscriptions or other sources in which they appear.
 
 (a) You know that Marcus Statius Priscus was, at some point, governour of Dacia. Find his attestations and identify his bios in PIR.
