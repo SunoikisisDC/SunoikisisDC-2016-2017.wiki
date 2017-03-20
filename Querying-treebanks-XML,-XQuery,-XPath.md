@@ -8,19 +8,19 @@
 
 ***
 
-####Summary
+#### Summary
 
 This lecture aims to impart the basics of XQuery and XPath as implemented in BaseX
 to (easily and efficiently) navigate any XML documents and extract information therefrom
  
-####Outline
+#### Outline
 
 1. Introducing XML, XQuery, XPath, and BaseX 
 2. XPath expression
 3. FLOWR expression
 4. String Functions
 
-####Required activities/readings
+#### Required activities/readings
 
 1. [Download](http://basex.org/products/download/all-downloads/) the file "BaseX 8.6.jar". Click then on the file and you should be able to have the Graphical User Interface running (Java is required, but you are very likely to already have it on your machine). More information on the [BaseX Startup page](http://docs.basex.org/wiki/Startup)
 
@@ -36,13 +36,13 @@ to (easily and efficiently) navigate any XML documents and extract information t
  * [XPath axes](https://en.wikibooks.org/wiki/XML_-_Managing_Data_Exchange/XPath#XPath_axes)
  * [XPath predicates and functions](https://en.wikibooks.org/wiki/XML_-_Managing_Data_Exchange/XPath#XPath_predicates_and_functions)
  
-####Further (advanced) readings
+#### Further (advanced) readings
 
 1. Official documentation on [BaseX and XQuery](http://docs.basex.org/wiki/Table_of_Contents)
 2. Walmsley, Priscilla. 2016. XQuery. O'Reilly.
 
-####Essay title
+#### Essay title
 
-####Practical exercise
+#### Practical exercise
  - Find all relative clauses in the Latin treebank. 
  - Try to list all passages in Caesar's De Bello Civili which talk about Scipio.
