@@ -4,7 +4,11 @@
 
 **YouTube link**: [https://www.youtube.com/watch?v=yxolXPWxmQ0](https://www.youtube.com/watch?v=yxolXPWxmQ0)
 
-**Slides**:
+**Slides**: [Sunoikisis DC, session 9](https://docs.google.com/presentation/d/1pqTPeKKvIJfk0lMlPj6McDEFBMHSdhMPTVbnkw78VsU/edit?usp=sharing)
+
+**Jupyter notebooks**:
+- [Sunoikisis - Named Entity Extraction 1a.ipynb](https://github.com/mromanello/SunoikisisDC_NER/blob/master/Sunoikisis%20-%20Named%20Entity%20Extraction%201a.ipynb)
+- [Sunoikisis - Named Entity Extraction 1b.ipynb](https://github.com/mromanello/SunoikisisDC_NER/blob/master/Sunoikisis%20-%20Named%20Entity%20Extraction%201b.ipynb)
 
 ***
 
