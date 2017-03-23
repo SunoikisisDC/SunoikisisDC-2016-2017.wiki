@@ -51,6 +51,8 @@ In the following session we will cover some more advanced concepts including NER
 - rename it by adding your initials at the end of the file name (e.g. `*_MR.ipynb`)
 - you're done! -- during the common session you will be running and working on your copy of the notebooks
 
-#### Essay title
-
 #### Practical exercise
+
+The exercise is described in last section of [this notebook](https://github.com/mromanello/SunoikisisDC_NER/blob/master/Sunoikisis%20-%20Named%20Entity%20Extraction%201b.ipynb).
+
+The student is asked to modify the code examples contained in the notebook to extract the named entities from the English translation of Caesar's De *Bello Gallico*, book 1, available from Perseus.
