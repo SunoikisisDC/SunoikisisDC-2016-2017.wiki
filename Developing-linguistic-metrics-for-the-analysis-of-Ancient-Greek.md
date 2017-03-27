@@ -11,11 +11,23 @@
 #### Summary
 This lecture will give an introduction into the possible usages of annotated data. It will furnish the development of a metric system that is tailored to the analysis of the syntactical construction of Attic oratory, classical and Imperial. 
 
+Another part of the session will show some examples of how we’ve been  searching and querying Perseus Ancient Greek Dependency Treebank (AGDT) with Tündra @ Weblicht, in the context of undergraduate classes, at UNESP, in Araraquara, Brazil. We use treebank annotated corpus to answer questions and solve problems in learning Greek syntax and treebank annotation. Manual treebank annotation is a way to register  our readings syntactically, a process that is not always clear to the annotator and readers, when ancient Greek is the language, even if guidelines are available. Being able to search, query and compare similar language cases of annotation in a database provides comparisons and opportunities for language discussions and decision making in annotation process
+
 #### Outline
 1.	Theoretical background (10 minutes)
 2.	Metric System (10 minutes)
 3.	Case Studies (5 minutes)
 4.	Online tool (10 minutes)
+
+5.Getting access to Tündra@ Weblicht (5 min.)
+
+6.Perseus Ancient Greek Dependency Treebank on Github (corpus) (5 min.)
+
+7.Understanding Celano's guide for Tündra (8 min.)
+
+8.Looking for: combination of particles,  word repetitions,   ἄν,  participles and MWE (12 min)
+
+
 
 #### Required readings
 
@@ -55,6 +67,8 @@ Passarotti M. (2015) “What you can do with linguistically annotated data. From
 #### Essay title
 Discuss the possibilities of data querying against the backdrop of the development of metrics particular to certain authors, eras, or literary genres.
 
-#### Practical exercise
-Annotate at least two passages that from a philological viewpoint differ with regards to their syntactical construction and use the set metrics to quantify their style.
-You may also develop extra metrics that are more descriptive to your selections.
+#### Practical exercises
+
+*   Annotate at least two passages that from a philological viewpoint differ with regards to their syntactical construction and use the set metrics to quantify their style. You may also develop extra metrics that are more descriptive to your selections.
+*  Search AGDT on Tündra for nominalized participles used in same and different cases, compare annotations and discuss them.
+
