@@ -1,6 +1,6 @@
 **Date**: Thursday, March 30, 2017, 17h00-18h15 (CEST time)
 
-**Session coordinator**: Eleni Bozia (University of Florida)
+**Session coordinators**: Eleni Bozia (University of Florida) and Anise D'Orange Ferreira (UNESP)
 
 **YouTube link**: [https://www.youtube.com/watch?v=RbereoguSd4](https://www.youtube.com/watch?v=RbereoguSd4)
 
