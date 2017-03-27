@@ -18,14 +18,10 @@ Another part of the session will show some examples of how we’ve been  searchi
 2.	Metric System (10 minutes)
 3.	Case Studies (5 minutes)
 4.	Online tool (10 minutes)
-
-5.Getting access to Tündra@ Weblicht (5 min.)
-
-6.Perseus Ancient Greek Dependency Treebank on Github (corpus) (5 min.)
-
-7.Understanding Celano's guide for Tündra (8 min.)
-
-8.Looking for: combination of particles,  word repetitions,   ἄν,  participles and MWE (12 min)
+5. Getting access to Tündra@ Weblicht (5 minutes)
+6. Perseus Ancient Greek Dependency Treebank on Github (corpus) (5 minutes)
+7. Understanding Celano's guide for Tündra (10 minutes)
+8. Looking for: combination of particles,  word repetitions,   ἄν,  participles and MWE (15 minutes)
 
 
 
