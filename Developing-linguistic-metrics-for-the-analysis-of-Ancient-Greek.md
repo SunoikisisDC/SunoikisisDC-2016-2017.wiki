@@ -16,14 +16,14 @@ This lecture will give an introduction into the possible usages of annotated dat
 #### B. Discussing treebank annotations with Perseus Ancient Greek Dependency Treebank (AGDT) and Tündra 
 ##### Anise Ferreira
 
-The second part of the session will show some examples of how we’ve been  searching and querying Perseus Ancient Greek Dependency Treebank (AGDT) with Tündra @ Weblicht, in the context of undergraduate classes, at UNESP, in Araraquara, Brazil. We use treebank annotated corpus to answer questions and solve problems in learning Greek syntax and treebank annotation. Manual treebank annotation is a way to register  our readings syntactically, a process that is not always clear to the annotator and readers, when ancient Greek is the language, even if guidelines are available. Being able to search, query and compare similar language cases of annotation in a database provides comparisons and opportunities for language discussions and decision making in annotation process
+The second part of the session will show some examples of how we’ve been  searching and querying Perseus Ancient Greek Dependency Treebank (AGDT) with Tündra, in the context of undergraduate classes, at UNESP, in Araraquara, Brazil. We use treebank annotated corpus to answer questions and solve problems in learning Greek syntax and treebank annotation. Manual treebank annotation is a way to register  our readings syntactically, a process that is not always clear to the annotator and readers, when ancient Greek is the language, even if guidelines are available. Being able to search, query and compare similar language cases of annotation in a database provides comparisons and opportunities for language discussions and decision making in annotation process.
 
 #### Outline
 1.	Theoretical background (10 minutes)
 2.	Metric System (10 minutes)
 3.	Case Studies (5 minutes)
 4.	Online tool (10 minutes)
-5. Getting access to Tündra@ Weblicht (5 minutes)
+5. Getting access to Tündra (5 minutes)
 6. Perseus Ancient Greek Dependency Treebank on Github (corpus) (5 minutes)
 7. Understanding Celano's guide for Tündra (10 minutes)
 8. Looking for: combination of particles,  word repetitions,   ἄν,  participles and MWE (15 minutes)
