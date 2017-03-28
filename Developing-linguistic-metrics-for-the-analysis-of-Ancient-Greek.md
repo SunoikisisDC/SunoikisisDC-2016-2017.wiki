@@ -4,7 +4,7 @@
 
 **YouTube link**: [https://www.youtube.com/watch?v=RbereoguSd4](https://www.youtube.com/watch?v=RbereoguSd4)
 
-**Slides**:
+[**Slides**](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/blob/master/SunoikisisDC_Spring2017_slides/10_10thCommonSession.pdf)
 
 ***
 ##  Developing linguistic metrics and making linguistic decisions in annotated data
