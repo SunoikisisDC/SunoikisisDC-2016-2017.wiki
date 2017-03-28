@@ -52,7 +52,7 @@ Students will be introduced to a range of technical approaches concerning Digita
 * Institute of Classical Studies, London
 * Tbilisi State University (History Department)
 * Tufts University (Department of Classics and Perseus Project)
-* Universidade Estadual Paulista (UNESP) – Câmpus de Araraquara
+* Universidade Estadual Paulista (UNESP) – Câmpus de Araraquara (official semester course *Editando textos na era digital SunoikisisDC 2017*)
 * University of Florida (Department of Classics)
 * University of Freiburg (Seminar für Griechische und Lateinische Philologie)
 * University of Helsinki (Department of World Cultures)
