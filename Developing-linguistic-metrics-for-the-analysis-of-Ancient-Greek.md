@@ -4,9 +4,9 @@
 
 **YouTube link**: [https://www.youtube.com/watch?v=RbereoguSd4](https://www.youtube.com/watch?v=RbereoguSd4)
 
-[**Slides1**](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/blob/master/SunoikisisDC_Spring2017_slides/10_10thCommonSession.pdf)
+[**Slides**](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/blob/master/SunoikisisDC_Spring2017_slides/10_10thCommonSession.pdf)
 
-[**Slides2**](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/blob/master/SunoikisisDC_Spring2017_slides/10_10thSession_Perseus_Treebank_tundra.pdf)
+[**Slides2**](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/blob/master/SunoikisisDC_Spring2017_slides/10_10thSession_Perseus_treebank_tundra.pdf)
 
 ***
 ##  Developing linguistic metrics and making linguistic decisions in annotated data
