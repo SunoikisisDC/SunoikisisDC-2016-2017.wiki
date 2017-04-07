@@ -17,6 +17,8 @@ Arash Keramati; Tehran, Spring 2017.
 
 #### Summary
 
+To reach a reliable translation of The History of Herodotus in New Persian (Farsi), it is necessary to find ways through which the syntactical structures of the Greek text can be translated directly into New Persian. One way is to compare either Classical or Koinē Greek structures with their corresponding Middle Iranian languages used in the inscriptions and documents of Parthian and Sassanid Eras, noticing that the New Persian is a following phase of the Middle Iranian languages. Nevertheless, since the found bilingual or trilingual documents and inscriptions of Parthian and Sassanid Eras are in a small number, it is still, and may be forever, necessary to rely on some European languages, not directly, but as a medium to translate The History from Classical Greek into New Persian. And in the composition of such translation, the differences between the structures of two languages should be noticed. Such differences include, for example, the want of articles, case endings, and gender in New Persian. In addition, it seems that in New Persian the syntactical structures such as the structures composed by the participles and those composed by ‘Verb + Infinitives’ are very seldom used than Classical Greek. Instead, the particle «که» (ke) in New Persian, which plays roles sometimes as the relative particle and sometimes as the consecutive conjunction, as well as some other roles, might be very often used to translate the Greek Structures with either participles or ‘Verb + Infinitives’. 
+
 #### Outline
 
 Besides brief descriptions, the session will be conducted as group discussion based on the questions and answers proposed by the participants, who have to read the attached files formerly. 
