@@ -30,7 +30,7 @@ Besides brief descriptions, the session will be conducted as group discussion ba
 3.	‘Some Example of Comparison between Western Middle Iranian Languages and Koinē Greek’
 4.	‘A Study done by A. Mir-abol-fathi on Shapoor’s Inscription’
 
-#### More Resources [https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/tree/master/Reading%20Herodotus%20in%20Tehran]
+#### [https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/tree/master/Reading%20Herodotus%20in%20Tehran](More Resources)
 
 #### Essay title
 
