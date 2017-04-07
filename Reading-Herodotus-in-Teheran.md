@@ -30,6 +30,8 @@ Besides brief descriptions, the session will be conducted as group discussion ba
 3.	‘Some Example of Comparison between Western Middle Iranian Languages and Koinē Greek’
 4.	‘A Study done by A. Mir-abol-fathi on Shapoor’s Inscription’
 
+#### More Resources [https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/tree/master/Reading%20Herodotus%20in%20Tehran]
+
 #### Essay title
 
 To compare the Greek syntactical structures as well as the use of articles and declensions that forms the text of Paragraph 1 of Book VII of The History of Herodotus with either English or German translations of the paragraph, and to explain the ways the latter languages choose to interpret the context of the Greek text. 
