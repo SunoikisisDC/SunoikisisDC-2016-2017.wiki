@@ -23,7 +23,10 @@ Besides brief descriptions, the session will be conducted as group discussion ba
 
 #### Required readings
 
-#### Further readings
+1.	The session lecture entitled as: ‘Reading Herodotus in Tehran 13 April 2017’
+2.	A New Persian sample translation of the Paragraph 1 of Book VII of The History of Herodotus with the comments in: http://sosol.perseids.org/alpheios/app/align-editsentence-perseids.xhtml?s=1&numSentences=1&doc=46702 
+3.	‘Some Example of Comparison between Western Middle Iranian Languages and Koinē Greek’
+4.	‘A Study done by A. Mir-abol-fathi on Shapoor’s Inscription’
 
 #### Essay title
 
