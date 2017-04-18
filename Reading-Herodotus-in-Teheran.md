@@ -4,7 +4,7 @@
 
 **YouTube link**: [https://www.youtube.com/watch?v=avpxGTrKtl0](https://www.youtube.com/watch?v=avpxGTrKtl0)
 
-**Slides**:
+[**Slides**](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/blob/master/SunoikisisDC_Spring2017_slides/12_12thCommonSession.pdf) and [other resources](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/tree/master/Reading%20Herodotus%20in%20Tehran)
 
 ***
 #### Introduction
