@@ -4,7 +4,7 @@
 
 **YouTube link**: [https://www.youtube.com/watch?v=mD5icsPJIG4](https://www.youtube.com/watch?v=mD5icsPJIG4)
 
-**Slides**:
+**Slides**: [SunoikisisDC, session 13](https://docs.google.com/presentation/d/1ELtouylaMoOcJJPZDmIld4O8PKrYmDBdXiPCJyArHEY/edit?usp=sharing)
 
 **Jupyter Notebooks**:
 
