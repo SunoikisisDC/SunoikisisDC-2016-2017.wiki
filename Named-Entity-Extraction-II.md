@@ -8,6 +8,9 @@
 
 **Jupyter Notebooks**:
 
+- [Sunoikisis - Named Entity Extraction 2a-FM.ipynb](https://github.com/mromanello/SunoikisisDC_NER/blob/master/Sunoikisis%20-%20Named%20Entity%20Extraction%202a-FM.ipynb)
+- [Sunoikisis - Named Entity Extraction 2b.ipynb](https://github.com/mromanello/SunoikisisDC_NER/blob/master/Sunoikisis%20-%20Named%20Entity%20Extraction%202b.ipynb)
+
 ***
 
 #### Summary
