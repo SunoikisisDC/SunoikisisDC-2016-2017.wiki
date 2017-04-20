@@ -36,3 +36,7 @@ After reviewing the main technical concepts introduced in the [previous session]
 #### Essay title
 
 #### Practical exercise
+
+The exercise is described in last section of [this notebook](http://nlp.dainst.org:8888/notebooks/Sunoikisis%20-%20Named%20Entity%20Extraction%202a-FM.ipynb#Exercise).
+
+The students are asked to apply some of the notions discussed in the common classes and reuse some of the code presented in order to extract and annotate in IOB. Students will also evaluate the performances of the NER tagger using the methodology and metrics (precision, recall, F-score) explained in the lecture.
