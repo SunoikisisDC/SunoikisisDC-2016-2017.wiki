@@ -31,7 +31,7 @@ After reviewing the main technical concepts introduced in the [previous session]
 
 #### Further readings
 
-- Erdmann, Alex, Christopher Brown, Brian D. Joseph, Mark Janse, and Petra Ajaka. 2016. “Challenges and Solutions for Latin Named Entity Recognition.” In Coling. Association for Computational Linguistics. Available at <https://www.clarin-d.de/images/lt4dh/pdf/LT4DH12.pdf>.
+- Erdmann, Alex, Christopher Brown, Brian D. Joseph, Mark Janse, and Petra Ajaka. 2016. “Challenges and Solutions for Latin Named Entity Recognition.” In *Coling. Association for Computational Linguistics*. Available at <https://www.clarin-d.de/images/lt4dh/pdf/LT4DH12.pdf>.
 
 #### Essay title
 
