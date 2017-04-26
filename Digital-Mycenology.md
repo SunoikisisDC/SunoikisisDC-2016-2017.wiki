@@ -31,7 +31,8 @@ The lesson will give an overview of digital and online resources available for t
 * Snyder, B., R. Barzilay, K. Knight, 2015. ‘A Statistical Model for Lost Language Decipherment’ In: ACL 2010, Proceedings of the 48th Annual Meeting of the Association for Computational Linguistics, July 11-16, 2010, p. 1048-1057.
 Available: http://delivery.acm.org/10.1145/1860000/1858788/p1048-snyder.pdf
 
-####Essay title
+### Essay title
+Discuss the relevance of Mycenaean and Cypriot studies for other fields of Classics, especially focusing on new opportunities provided by digital resources and their possible future developments.
 
 ### Practical exercise
 1. Download RTI-viewer (http://culturalheritageimaging.org/What_We_Offer/Downloads/View/) and use it to view one of the RTI picture of Mycenaean tablets available at the website of the Ashmolean Museum (http://sirarthurevans.ashmus.ox.ac.uk/collection/linearb/images.php).
