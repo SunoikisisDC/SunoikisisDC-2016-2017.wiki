@@ -13,6 +13,7 @@ The lesson will give an overview of digital and online resources available for t
 
 ### Outline
 * Overview of Aegean scripts and languages
+* Mycenaean Greek
 * Digital resources for Mycenaean
 * Resources for the other scripts and languages
 
