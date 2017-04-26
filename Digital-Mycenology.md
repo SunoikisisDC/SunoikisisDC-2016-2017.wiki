@@ -9,7 +9,7 @@
 ***
 
 ### Summary
-The lesson will give an overview of digital and online resources available for the study of the documents in Mycenaean Greek, Cypro-syllabic Greek and the related, still un-deciphered Aegean scripts.
+The lesson will give an overview of the digital and online resources available for the study of the documents in Mycenaean Greek, Cypro-syllabic Greek and the related, still un-deciphered Aegean scripts.
 
 ### Outline
 * Overview of the Aegean scripts and languages
