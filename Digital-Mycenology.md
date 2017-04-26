@@ -18,7 +18,7 @@ The lesson will give an overview of digital and online resources available for t
 * Resources for the other scripts and languages
 
 ### Required readings
-*Aurora, F. forth. Aegean scripts in a Digital Age (a pre-print copy can be obtained by writing to federico.aurora@ub.uio.no).
+* Aurora, F. forth. Aegean scripts in a Digital Age (a pre-print copy can be obtained by writing to federico.aurora@ub.uio.no).
 * Aurora, F. 2015. ‘DAMOS (Database of Mycenaean at Oslo). Annotating a Fragmentarily Attested Language’ In: Procedia - Social and Behavioral Sciences, Vol. 19, p. 21-31. Available: http://dx.doi.org/10.1016/j.sbspro.2015.07.415.
 * Del Freo M. and F. De Filippo 2014. ‘LiBER: un progetto di digitalizzazione dei testi in scrittura lineare B’. In: Archeologia e Calcolatori, Vol. 25. Available: http://www.archcalc.cnr.it/indice/PDF25/02_Del_Freo_Di_Filippo.pdf (for those who read italian)
 
