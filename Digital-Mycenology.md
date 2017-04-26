@@ -33,4 +33,6 @@ Available: http://delivery.acm.org/10.1145/1860000/1858788/p1048-snyder.pdf
 
 ####Essay title
 
-####Practical exercise
+### Practical exercise
+1. Download RTI-viewer (http://culturalheritageimaging.org/What_We_Offer/Downloads/View/) and use it to view one of the RTI picture of Mycenaean tablets available at the website of the Ashmolean Museum (http://sirarthurevans.ashmus.ox.ac.uk/collection/linearb/images.php).
+2. Read the inscription and, using the word search in DAMOS, identify the tablet (Tablet number, series and subseries).
