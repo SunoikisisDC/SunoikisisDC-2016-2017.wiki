@@ -14,7 +14,7 @@ The lesson will give an overview of the digital and online resources available f
 ### Outline
 * Overview of the Aegean scripts and languages
 * Digital resources for Mycenaean Greek
-* Resources for the other scripts and languages
+* Resources for the other Aegean scripts and languages
 
 ### Required readings
 * Aurora, F. forth. Aegean scripts in a Digital Age (a pre-print copy can be obtained by writing to federico.aurora@ub.uio.no).
