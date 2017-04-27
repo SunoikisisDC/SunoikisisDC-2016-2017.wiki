@@ -4,7 +4,7 @@
 
 **YouTube link**: [https://www.youtube.com/watch?v=Mx_RxnY_jiI](https://www.youtube.com/watch?v=Mx_RxnY_jiI)
 
-**Slides**:
+**Slides**: Digital Mycenology (https://docs.google.com/presentation/d/1nOTDsMsMvls1cERNcWb1Q8-f-HR0hWcM6R9YaiCBjU4/edit#slide=id.p4)
 
 ***
 
