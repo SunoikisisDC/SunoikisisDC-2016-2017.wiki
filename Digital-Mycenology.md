@@ -28,7 +28,7 @@ The lesson will give an overview of the digital and online resources available f
 * Nakassis, D. Forth., ‘Vorsprung durch Technik:  Imaging the Linear B Tablets from Pylos’, In: M. L. Nosch, H. Landenius Enegren, Proceedings of the 14th Mycenoogical Colloquium, Copenhagen, 2-5 September 2015.
 * Petrolito et al. 2014. 'Minoan linguistic resources: The Linear A Digital Corpus' In: Proceedings of the 9th SIGHUM Workshop on Language Technology for Cultural Heritage, Social Sciences, and Humanities (LaTech), pp. 95-104. Available: https://www.aclweb.org/anthology/W/W15/W15-37.pdf
 * Snyder, B., R. Barzilay, K. Knight, 2015. ‘A Statistical Model for Lost Language Decipherment’ In: ACL 2010, Proceedings of the 48th Annual Meeting of the Association for Computational Linguistics, July 11-16, 2010, p. 1048-1057.
-Available: http://delivery.acm.org/10.1145/1860000/1858788/p1048-snyder.pdf
+Available: https://people.csail.mit.edu/regina/my_papers/bsnyder_acl2010.pdf Or: http://delivery.acm.org/10.1145/1860000/1858788/p1048-snyder.pdf
 
 ### Essay title
 Discuss the relevance of Mycenaean and Cypriot studies for other fields of Classics, especially focusing on new opportunities provided by digital resources and their possible future developments.
