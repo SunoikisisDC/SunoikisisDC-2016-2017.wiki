@@ -18,8 +18,8 @@ The course includes following themes:
 * Possibility of excersises
 
 #### Required readings
-* N. Quenouille, Abgestaubt und eingescannt: Papyrologie goes Internet, in: _DCO_ 2,2 (2016), pp. 5-29.
-* Delattre A., Heilporn P. Electronic resources for Graeco-Roman and Christian Egypt : A review of the state of the net (March 2014). _Bibliotheca Orientalis_ 71 3/4, 307-331.
+* [N. Quenouille, Abgestaubt und eingescannt: Papyrologie goes Internet, in: _DCO_ 2,2 (2016), pp. 5-29](http://journals.ub.uni-heidelberg.de/index.php/dco/article/viewFile/32386/26133)
+* [Delattre A., Heilporn P. Electronic resources for Graeco-Roman and Christian Egypt : A review of the state of the net (March 2014). _Bibliotheca Orientalis_ 71 3/4, 307-331](http://media.leidenuniv.nl/legacy/bior71-34-307-331.pdf)
 
 #### Further readings
 * Roger S. Bagnall "Integrating digital papyrology", Paper presented at Online Humanities Scholarship: The Shape of Things to Come, Mellon Foundation Conference at the University of Virginia March 26-28, 2010: Available: [http://hdl.handle.net/2451/29592](http://hdl.handle.net/2451/29592)
