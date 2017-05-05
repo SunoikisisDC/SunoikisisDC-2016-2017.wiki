@@ -11,12 +11,12 @@
 #### Summary
 This Common Session is a joint session with the Digital Classicist Seminar held in London at the ICS: [http://www.digitalclassicist.org/wip/wip2017-04di.html](http://www.digitalclassicist.org/wip/wip2017-04di.html)
 
-####Outline
+#### Outline
 
-####Required readings
+#### Required readings
 
-####Further readings
+#### Further readings
 
-####Essay title
+#### Essay title
 
-####Practical exercise
+#### Practical exercise
