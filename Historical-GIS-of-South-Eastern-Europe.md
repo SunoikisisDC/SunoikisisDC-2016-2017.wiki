@@ -1,6 +1,6 @@
 **Date**: Thursday, June 22, 2017, 17h30-18h30 (CEST time)
 
-**Session coordinator**: Dimitar Illiev (University of Sofia)
+**Session coordinators**: Dimitar Iliev, Maria Baramova and Grigor Boykov (University of Sofia)
 
 **YouTube link**: [https://www.youtube.com/watch?v=GCK6kIDfvMo](https://www.youtube.com/watch?v=GCK6kIDfvMo)
 
