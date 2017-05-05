@@ -1,4 +1,4 @@
-**Date**: Thursday, June 22, 2017, 17h00-18h15 (CEST time)
+**Date**: Thursday, June 22, 2017, 17h30-18h30 (CEST time)
 
 **Session coordinator**: Dimitar Illiev (University of Sofia)
 
@@ -8,7 +8,8 @@
 
 ***
 
-####Summary
+#### Summary
+This Common Session is a joint session with the Digital Classicist Seminar held in London at the ICS: [http://www.digitalclassicist.org/wip/wip2017-04di.html](http://www.digitalclassicist.org/wip/wip2017-04di.html)
 
 ####Outline
 
