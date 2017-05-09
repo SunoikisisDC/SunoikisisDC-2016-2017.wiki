@@ -23,4 +23,3 @@ The course includes following themes:
 
 #### Further readings
 * Roger S. Bagnall "Integrating digital papyrology", Paper presented at Online Humanities Scholarship: The Shape of Things to Come, Mellon Foundation Conference at the University of Virginia March 26-28, 2010: Available: [http://hdl.handle.net/2451/29592](http://hdl.handle.net/2451/29592)
-* Vierros, M. and E. Henriksson, ”Preprocessing Greek Papyri for Linguistic Annotation” in Computer-Aided Processing of Intertextuality in Ancient Languages. Journal of Data Mining and Digital Humanities. Preprint in open archive HAL: [https://hal.archives-ouvertes.fr/hal-01279493](https://hal.archives-ouvertes.fr/hal-01279493)
