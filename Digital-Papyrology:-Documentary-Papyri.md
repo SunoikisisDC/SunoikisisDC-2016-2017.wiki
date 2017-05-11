@@ -1,6 +1,6 @@
 **Date**: Thursday, May 11, 2017, 17h00-18h15 (CEST time)
 
-**Session coordinators**: Nadine Quenouille (University of Leipzig) and Gabriel Bodard (Institute of Classical Studies, London)
+**Session coordinators**: Nadine Quenouille (University of Leipzig), Gabriel Bodard and Lucia Vannini (Institute of Classical Studies, London)
 
 **YouTube link**: [https://www.youtube.com/watch?v=bxcbHxhGWD0](https://www.youtube.com/watch?v=bxcbHxhGWD0)
 
