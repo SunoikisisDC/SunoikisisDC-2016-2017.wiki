@@ -31,3 +31,7 @@ Antike. 2), St. Katharinen, S. 226 – 231.
 13, S. 227 – 236 (Online: http://www.ulb.ac.be/philo/cpeg/projet-bp.html).
 * A. Martin, „75 ans Bibliographie Papyrologique (1932–2007), in: Proceedings of the
 Twenty-Fifth International Congress of Papyrology, Ann Arbor 2007 (ASP), S. 509 – 520 (Online: http://www.aere-egke.be/historique.pdf)
+
+#### Exercise
+
+* See https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/blob/master/SunoikisisDC_Spring2017_slides/15_exercises.pdf
