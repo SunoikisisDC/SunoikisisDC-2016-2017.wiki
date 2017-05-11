@@ -23,3 +23,11 @@ The course includes following themes:
 
 #### Further readings
 * Roger S. Bagnall "Integrating digital papyrology", Paper presented at Online Humanities Scholarship: The Shape of Things to Come, Mellon Foundation Conference at the University of Virginia March 26-28, 2010: Available: [http://hdl.handle.net/2451/29592](http://hdl.handle.net/2451/29592)
+* S. Freitag / M. Gerhardt / J. Kupferschmidt / R. Scholl, Das Papyrusportal, Archiv für Papyrusforschung 55 (2009), S. 121 – 134.
+* D. Hagedorn, Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens, in:
+M. Fell / C. Schäfer / L. Wierschowski (Hgg.), Datenbanken in der Alten Geschichte (Computer und
+Antike. 2), St. Katharinen, S. 226 – 231.
+* M. Hombert, Projets de bibliographie papyrologique (1932), Chronique d‘Égypte 7 No.
+13, S. 227 – 236 (Online: http://www.ulb.ac.be/philo/cpeg/projet-bp.html).
+* A. Martin, „75 ans Bibliographie Papyrologique (1932–2007), in: Proceedings of the
+Twenty-Fifth International Congress of Papyrology, Ann Arbor 2007 (ASP), S. 509 – 520 (Online: http://www.aere-egke.be/historique.pdf)
