@@ -1,6 +1,6 @@
 **Date**: Thursday, June 15, 2017, 17h00-18h15 (CEST time)
 
-**Session coordinators**: Stylianos Chronopoulos (University of Freiburg) and Karen Blaschka (University of Potsdam)
+**Session coordinators**: Stylianos Chronopoulos (University of Freiburg)
 
 **YouTube link**: [https://www.youtube.com/watch?v=ABcwCDXMz3c](https://www.youtube.com/watch?v=ABcwCDXMz3c)
 
