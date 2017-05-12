@@ -1,6 +1,6 @@
 **Date**: Thursday, May 18, 2017, 17h00-18h15 (CEST time)
 
-**Session coordinators**: Nicola Reggiani (University of Parma/University of Trier) and Marja Vierros (University of Helsinki)
+**Session coordinators**: Nicola Reggiani (University of Parma/University of Trier), Lucia Vannini (Institute of Classical Studies, London) and Marja Vierros (University of Helsinki)
 
 **YouTube link**: [https://www.youtube.com/watch?v=sCBcYGb_nAA](https://www.youtube.com/watch?v=sCBcYGb_nAA)
 
