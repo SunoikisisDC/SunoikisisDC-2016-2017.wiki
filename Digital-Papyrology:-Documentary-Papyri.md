@@ -6,6 +6,8 @@
 
 **Slides**: https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/raw/master/SunoikisisDC_Spring2017_slides/15_15thCommonSession.pdf
 
+**[References](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/blob/master/SunoikisisDC_Spring2017_slides/15_Quellennachweise.pdf) for the images used in the slides
+
 ***
 
 #### Summary
