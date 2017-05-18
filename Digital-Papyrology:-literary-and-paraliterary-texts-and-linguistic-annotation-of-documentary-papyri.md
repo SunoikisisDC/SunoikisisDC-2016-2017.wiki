@@ -37,6 +37,32 @@ _Images and artefacts of the ancient world._ Edited by M. Brady and A. K. Bowman
 
 Imaging Documents. Edited by A. K. Bowman and M. Deegan. ( = Literary and Linguistic Computing 12.3, 1997).
 
-#### Essay title
+#### Essay options
+1) What are the main advances in digital imaging of texts and manuscripts, and what uses have been made of them in papyrology?
+
+2) Discuss on a general level what possible benefits (or dangers) there are in preprocessing the papyri into acts of writing and into two layers for linguistic annotation. How does this help linguistic study based on the papyrological data? What more should be done?
+
 
 #### Practical exercise
+1) LITERARY PAPYRI: SEARCH FOR METADATA
+Perform a search for the following subjects using the different available online tools (Bibliographie Papyrologique as described in the previous class about Documentary Papyri; CEDOPAL experimental database “Metens-Pack 3”; Leuven Database of Ancient Books; Digital Corpus of Literary Papyrology; Trismegistos) and consider and discuss the different methods and types of information that you can get:
+	- Homeric papyri (papyrological fragments bearing Homeric verses)
+	- Quotations of / references to Homer in the papyri
+	- Specific Homeric verses (select a verse or a passage of your choice from either Iliad or Odyssey)
+
+2) SEMATIA ENTRY AND ANNOTATION
+Choose a Greek or Latin papyrus (any of your liking or from the list provided below) which is available in the Papyrological Navigator and for which you have the possibility to check also the original edition (translations also help). Then add the papyrus to Sematia portal as instructed in class, add writer metadata if possible, and then annotate both layers in the Arethusa annotation environment according to the Guidelines. Then submit the annotations to the Sematia board. If you are new to Treebanking, you might want to start with a relatively short and not-so-fragmentary papyrus.
+
+Suggestions of Greek papyri to be annotated (NB. several people cannot work with the same text in Sematia)
+
+bgu.1.100  = Trismegistos 8875
+bgu.3.701  = Trismegistos 28077
+p.cair.zen.2.59224  = Trismegistos 869
+p.col.3.10  = Trismegistos 1731
+p.col.3.16 = Trismegistos 1736
+p.mich.1.6 = Trismegistos 1912
+p.mich.1.97 = Trismegistos 1996
+p.mich.mchl.23  = Trismegistos 40933
+p.oslo.2.50 = Trismegistos 25904
+p.zen.pestm.67  = Trismegistos 1898
+
