@@ -31,6 +31,8 @@ Lucia Vannini, Virtual reunification of papyrus fragments. _Altertumswissenschaf
 
 A. K. Bowman, C. V. Crowther, R. Kirkham and J. Pybus, A Virtual Research Environment for the Study of Documents and Manuscripts. _Digital Research in the Study of Classical Antiquity._ Edited by G. Bodard and Simon Mahony. Farnham 2010. Pp. 87-103. In part available from [Google Books](https://books.google.co.uk/books?id=wD8HDAAAQBAJ&pg=PA87&lpg=PA87&dq=On+a+spring+afternoon+in+March+1996,+a+group+of+papyrologists+gathered+around&source=bl&ots=urli9B3yeL&sig=aSAiGXzm8eo6qFzK_EcVN6z1SfY&hl=it&sa=X&redir_esc=y#v=onepage&q&f=false).
 
+M. Terras, _Image to interpretation. An Intelligent System to Aid Historians in Reading the Vindolanda Texts._ Oxford 2006.
+
 _Images and artefacts of the ancient world._ Edited by M. Brady and A. K. Bowman. Oxford 2005.
 
 Imaging Documents. Edited by A. K. Bowman and M. Deegan. ( = Literary and Linguistic Computing 12.3, 1997).
