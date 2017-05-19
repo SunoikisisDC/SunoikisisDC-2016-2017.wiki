@@ -43,7 +43,7 @@ Imaging Documents. Edited by A. K. Bowman and M. Deegan. ( = Literary and Lingui
 2) Discuss on a general level what possible benefits (or dangers) there are in preprocessing the papyri into acts of writing and into two layers for linguistic annotation. How does this help linguistic study based on the papyrological data? What more should be done?
 
 
-#### Practical exercise
+#### Practical exercises
 1) LITERARY PAPYRI: SEARCH FOR METADATA
 Perform a search for the following subjects using the different available online tools (Bibliographie Papyrologique as described in the previous class about Documentary Papyri; CEDOPAL experimental database “Metens-Pack 3”; Leuven Database of Ancient Books; Digital Corpus of Literary Papyrology; Trismegistos) and consider and discuss the different methods and types of information that you can get:
 	- Homeric papyri (papyrological fragments bearing Homeric verses)
@@ -66,3 +66,9 @@ Suggestions of Greek papyri to be annotated (NB. several people cannot work with
 - p.oslo.2.50 = Trismegistos 25904  
 - p.zen.pestm.67  = Trismegistos 1898  
 
+##### Annotation Guidelines
+* Ancient Greek: <https://github.com/PerseusDL/treebank_data/blob/master/AGDT2/guidelines/Greek_guidelines.md>
+
+ * older version: <http://nlp.perseus.tufts.edu/syntax/treebank/greekguidelines.pdf>
+
+* Latin: <http://nlp.perseus.tufts.edu/syntax/treebank/1.3/docs/guidelines.pdf>
