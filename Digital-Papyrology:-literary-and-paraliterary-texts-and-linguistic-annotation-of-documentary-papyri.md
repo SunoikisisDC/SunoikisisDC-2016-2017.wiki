@@ -14,11 +14,9 @@
 This class aims to give participants an introduction into the digital tools available for literary papyrological studies and researches. It will provide concrete examples of well established catalogues and in-progress databases, starting from the general and conventional distinction between documentary and literary (and paraliterary) papyri. We will also discuss the new possibilities opened up for papyrologists by the development of highly complex digital techniques for the display and enhancement of images. Lastly, linguistic annotation for papyrological material is introduced and the Sematia platform is presented. Sematia is used for preprocessing the papyri for treebanking in Arethusa and for building and querying the treebanked corpus.
 
 #### Outline
-A brief introduction to literary papyri, Digital tools for literary papyrology, e.g. Leuven Database of Ancient Books (LDAB), Mertens-Pack 3 catalogue, Catalogue of Paraliterary Papyri, Digital Corpus of Literary Papyrology (DCLP). (Nicola Reggiani)
-
-Benefits of digital imaging for papyrological research; Projects using advanced imaging technologies. (Lucia Vannini)
-
-Linguistic annotation of Greek and Latin Papyri, Ostraca and Tablets via Sematia platform and Treebanking. (Marja Vierros)
+1. A brief introduction to literary papyri, Digital tools for literary papyrology, e.g. Leuven Database of Ancient Books (LDAB), Mertens-Pack 3 catalogue, Catalogue of Paraliterary Papyri, Digital Corpus of Literary Papyrology (DCLP). (Nicola Reggiani)
+1. Benefits of digital imaging for papyrological research; Projects using advanced imaging technologies. (Lucia Vannini)
+1. Linguistic annotation of Greek and Latin Papyri, Ostraca and Tablets via Sematia platform and Treebanking. (Marja Vierros)
 
 
 #### Required readings
