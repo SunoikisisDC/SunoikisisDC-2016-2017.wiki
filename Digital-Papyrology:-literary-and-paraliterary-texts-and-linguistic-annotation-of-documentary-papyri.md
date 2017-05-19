@@ -5,7 +5,7 @@
 **YouTube link**: [https://www.youtube.com/watch?v=sCBcYGb_nAA](https://www.youtube.com/watch?v=sCBcYGb_nAA)
 
 **Slides**:  
-[Slides, part 2](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/blob/master/SunoikisisDC_Spring2017_slides/16_16thCommonSession_part2.pdf)  
+[Slides, part 2](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/blob/master/SunoikisisDC_Spring2017_slides/16_16thCommonsession_part2.pdf )  
 [Slides, part 3](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/blob/master/SunoikisisDC_Spring2017_slides/16_16thCommonSession_part3.pdf)
 
 ***
