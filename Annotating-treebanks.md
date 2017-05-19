@@ -8,47 +8,47 @@
 
 ***
 
-####Summary
+#### Summary
 
 This lecture gives an introduction to morphosyntactic annotation of Ancient Greek and Latin according to the Dependency Grammar. We present how to annotate Greek and Latin texts with the Arethusa tool in the Perseids platform.
 
-####Outline
+#### Outline
 
 1.  Treebanking intro (15 min, MV)
 1.  Treebanking in action: tagsets and Arethusa demo, Greek (30 min, PY)
 1.  Annotating papyri and ostraca, Latin  (15 min, MV)
 
-####Required readings
+#### Required readings
 
  * Mambrini, F. 2016. "The Ancient Greek Dependency Treebank: Linguistic Annotation in a Teaching Environment." In: Bodard, G & Romanello, M (eds.) *Digital Classics Outside the Echo-Chamber: Teaching, Knowledge Exchange & Public Engagement*, Pp. 83–99. London: Ubiquity Press. Available: <http://dx.doi.org/10.5334/bat.f>
  * Bamman, D. and Crane, G. 2011. "The Ancient Greek and Latin Dependency Treebanks." *Language Technology for Cultural Heritage* Pp. 79–98. Available: <http://people.ischool.berkeley.edu/~dbamman/pubs/pdf/latech2011.pdf>
 
-####Further readings
+#### Further readings
 
  * Mambrini, F. and Passarotti, M. "Subject-Verb Agreement with Coordinated Subjects in Ancient Greek. A Treebank-Based Study." *Journal of Greek Linguistics* 16 (2016:1), 87–116. Available at: <http://booksandjournals.brillonline.com/content/journals/10.1163/15699846-01601003>
 
-####Arethusa annotation tool tutorials
+#### Arethusa annotation tool tutorials
 * Morphology: <https://www.youtube.com/watch?v=FbRRoVnVuDs&index=4&list=UUQoVVobIY_92sI01Oahn-Ow>
 * Syntax: <https://www.youtube.com/watch?v=hp-bhasd96g>
 
-####Essay
+#### Essay
 * Discuss what benefits treebanking of ancient texts can have from the points of view of the annotator (student and/or researcher) and the research community. Consider pedagocical value, attention to detail and understanding dependency grammar in relation to constituency grammar and the different ways grammar is taught in the classrooms.
 
 
-####Practical exercise
+#### Practical exercise
 * Create an account in Perseids <http://sosol.perseids.org/sosol/>, log-in and create a new treebank annotation following the Guidelines.
 Select either the Greek, Latin or English text below.
 
-####Annotation Guidelines
+#### Annotation Guidelines
 * Ancient Greek: <https://github.com/PerseusDL/treebank_data/blob/master/AGDT2/guidelines/Greek_guidelines.md>
 
  * older version: <http://nlp.perseus.tufts.edu/syntax/treebank/greekguidelines.pdf>
 
 * Latin: <http://nlp.perseus.tufts.edu/syntax/treebank/1.3/docs/guidelines.pdf>
 
-####Sentences to treebank
+#### Sentences to treebank
 
-#####Greek
+##### Greek
 1.  Ἐγένετο τῶν βαρβάρων φόβος πολύς, οἱ δὲ Ἕλληνες σὺν γέλωτι ἐπὶ τὰς σκηνὰς ἦλθον.
 1.  τί νεώτερον, ὦ Σώκρατες, γέγονεν, ὅτι σὺ τὰς ἐν Λυκείῳ καταλιπὼν διατριβὰς ἐνθάδε νῦν διατρίβεις περὶ τὴν τοῦ βασιλέως στοάν;
 1.  Ἀλώπηξ δὲ αὐτῷ φθονήσασα, ὡς ἐθεάσατο ἔν τινι πάγῃ κρέας κείμενον, ἀγαγοῦσα αὐτὸν ἐνταῦθα ἔλεγεν ὡς εὑροῦσα θησαυρὸν αὐτὴ μὲν οὐκ ἐχρήσατο, γέρας δὲ αὐτῷ τῆς βασιλείας τετήρηκε, καὶ παρῄνει αὐτῷ λαμβάνειν.
@@ -63,7 +63,7 @@ _________________________________________
 Οὕτως οἱ τοῖς πράγμασιν ἀπερισκέπτως ἐπιχειροῦντες ἐπὶ τῷ δυστυχεῖν καὶ γέλωτα ὀφλισκάνουσιν.
 
 
-#####Latin
+##### Latin
 * Antistius Flaccus Calinio suo salutem. a Raima te, frater, saluto et indico tibi diis volentibus aquam copiosissimam crevisse ydreuma unde non minimam securitatem te consecuturum spero. bene vale, frater carissime. iii idus Iunias.
 
 (O.Claud.1.2; example in the session)
@@ -72,7 +72,7 @@ _________________________________________
 
 (Phaedrus, Fable 1.1. *Lupus et agnus* for home exercise)
 
-#####English
+##### English
 * Antistius Flaccus to his Calinius, greetings. From Raima, brother, I salute you and I tell you that, gods willing, the well has filled with plenty of water, from which a great security will follow to you, I hope. Be well, dearest brother. Third day before the Ides of June.
 
 (O.Claud.1.2; translation (MV) of the example in the session)
@@ -84,7 +84,7 @@ _________________________________________
 _________________________________________
 More texts at: <http://cts.perseids.org/>
 
-####Comparison tools:
+#### Comparison tools:
 <http://l-processor.org:8984/i-agldt>
 
 services2.perseids.org/llt/treebank/diff/html?backend=perseids&reviewable[]=XXXXX&gold=XXXXX
