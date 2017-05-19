@@ -55,14 +55,14 @@ Choose a Greek or Latin papyrus (any of your liking or from the list provided be
 
 Suggestions of Greek papyri to be annotated (NB. several people cannot work with the same text in Sematia)
 
-bgu.1.100  = Trismegistos 8875
-bgu.3.701  = Trismegistos 28077
-p.cair.zen.2.59224  = Trismegistos 869
-p.col.3.10  = Trismegistos 1731
-p.col.3.16 = Trismegistos 1736
-p.mich.1.6 = Trismegistos 1912
-p.mich.1.97 = Trismegistos 1996
-p.mich.mchl.23  = Trismegistos 40933
-p.oslo.2.50 = Trismegistos 25904
-p.zen.pestm.67  = Trismegistos 1898
+- bgu.1.100  = Trismegistos 8875  
+- bgu.3.701  = Trismegistos 28077  
+- p.cair.zen.2.59224  = Trismegistos 869  
+- p.col.3.10  = Trismegistos 1731  
+- p.col.3.16 = Trismegistos 1736  
+- p.mich.1.6 = Trismegistos 1912  
+- p.mich.1.97 = Trismegistos 1996  
+- p.mich.mchl.23  = Trismegistos 40933  
+- p.oslo.2.50 = Trismegistos 25904  
+- p.zen.pestm.67  = Trismegistos 1898  
 
