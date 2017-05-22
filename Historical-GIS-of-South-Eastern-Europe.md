@@ -1,4 +1,4 @@
-**Date**: Thursday, June 22, 2017, 17h30-18h30 (CEST time)
+**Date**: Friday, June 23, 2017, 17h30-18h30 (CEST time) (**NB change of day and time**)
 
 **Session coordinators**: Dimitar Iliev, Maria Baramova and Grigor Boykov (University of Sofia)
 
