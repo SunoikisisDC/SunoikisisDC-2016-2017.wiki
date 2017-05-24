@@ -8,14 +8,14 @@
 
 ***
 
-####Summary
+# Summary
 
 In this session the focus will be on the possibilities of reading Classical languages despite the lack on knowledge on those languages with the help of existing translation alignments.
 
 The investigation consists of how accurately subjects with no knowledge of the original language can align the words of a translation with those of the original text when they have been provided with a completed alignment in a third language: e.g., how well can German speakers provided with the currently matched Persian text with its English translation align that Persian text to a German translation. The performance of native German speakers with no knowledge of Persian will be compared with that of native Persian speakers with a masters level of proficiency in German and with that of the best currently available automatic machine aligners. One major question to be addressed is whether the subjects with no knowledge of Persian can produce alignments of sufficient accuracy to serve as training data for machine aligners- the positive result shows, how this method can help justifying Citizen Science projects with this kind of support. 
 
 
-####Outline
+# Outline
 
 * Introducing [Ugarit](http://ugarit.ialigner.com/) as the new platform for translation alignments, Features and Possibilities
 
@@ -25,14 +25,27 @@ The investigation consists of how accurately subjects with no knowledge of the o
 
 * Presenting the translation alignment of Parthian (Middle Persian) with Greek translation, Challenges and Difficulities
 
-####Required readings
+# Required readings
 
 * [Persian Language](http://www.iranicaonline.org/articles/persian-language-1-early-new-persian)
 
+* [Shapur's Inscription](http://parthiansources.com/texts/skz/skz-introduction/)
 
+# Further readings
 
-####Further readings
+[Bibliography of Parthian Sources](http://parthiansources.com/bibliography/)
 
-####Essay title
+[The Inscription of Shapur I](http://www.sasanika.org/wp-content/uploads/NAQSH.pdf)
 
-####Practical exercise
+# Essay title
+
+Please pick one of the poems in [Dynamic Lexicon](http://diwan-hafez.com/) and write a report about the morphological, syntactical and semantical features you can find by comparing the source text and the aligned translation.
+
+# Practical exercise
+
+Please use these alignments:
+* http://ugarit.ialigner.com/text.php?id=2313
+* http://ugarit.ialigner.com/text.php?id=2312
+and translate the Greek/Parthian/Persian text into English or your native language and align your translation with Greek and Persian or Parthian.
+
+Please write down the information you can extract by this activity.
