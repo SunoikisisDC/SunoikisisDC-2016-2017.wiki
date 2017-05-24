@@ -46,6 +46,7 @@ Please pick one of the poems in [Dynamic Lexicon](http://diwan-hafez.com/) and w
 Please use these alignments:
 * http://ugarit.ialigner.com/text.php?id=2313
 * http://ugarit.ialigner.com/text.php?id=2312
+
 and translate the Greek/Parthian/Persian text into English or your native language and align your translation with Greek and Persian or Parthian.
 
 Please write down the information you can extract by this activity.
