@@ -30,7 +30,7 @@
 16. May 18. [Digital Papyrology: literary and paraliterary texts and linguistic annotation of documentary papyri](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Digital-Papyrology:-literary-and-paraliterary-texts-and-linguistic-annotation-of-documentary-papyri) (Marja Vierros, Nicola Reggiani and Lucia Vannini)
 17. May 25. [Greek-Farsi](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Greek-Farsi) (Maryam Foradi)
 18. June 1. [Digital Egyptology](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Digital-Egyptology) (Franziska Naether)
-19. June 8. [Annotating people and places in Aristophanes and Ovid using Recogito](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Annotating-Aristophanes-Ovid)(Neven Jovanović)
+19. June 8. [Annotating people and places in Aristophanes and Ovid using Recogito](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Annotating-Aristophanes-Ovid) (Neven Jovanović)
 20. June 15. [Annotating and representing ancient lexicographical texts and similes](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Annotating-and-representing-ancient-lexicographical-texts-and-similes) (Stylianos Chronopoulos)
 21. June 23. [Historical GIS of South-Estern Europe](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Historical-GIS-of-South-Eastern-Europe) - Joint session with the Digital Classicist Seminar London (Dimitar Iliev, Maria Baramova and Grigor Boykov) **NB: Friday at 17:30 CEST**
 22. June 29. [Reading and visualizing geo-annotated data](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Reading-and-visualizing-geo-annotated-data) (Chiara Palladino, Valeria Vitale, and Marcel Mernitz)
