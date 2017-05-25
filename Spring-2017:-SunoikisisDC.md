@@ -64,4 +64,4 @@ Students will be introduced to a range of technical approaches concerning Digita
 * University of Sofia (Department of Classics)
 * University of Teheran
 * University of Trier (Papyrologie)
-* University of Zagreb (Department of Classics)
+* University of Zagreb (Department of Classical Philology, Faculty of Humanities and Social Sciences)
