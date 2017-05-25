@@ -28,7 +28,7 @@
 14. April 27. [Digital Mycenology](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Digital-Mycenology) (Federico Aurora)
 15. May 11. [Digital Papyrology: documentary papyri](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Digital-Papyrology:-Documentary-Papyri) (Nadine Quenouille, Gabriel Bodard and Lucia Vannini)
 16. May 18. [Digital Papyrology: literary and paraliterary texts and linguistic annotation of documentary papyri](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Digital-Papyrology:-literary-and-paraliterary-texts-and-linguistic-annotation-of-documentary-papyri) (Marja Vierros, Nicola Reggiani and Lucia Vannini)
-17. May 25. [Greek-Farsi](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Greek-Farsi) (Maryam Foradi)
+17. May 25. [Translation Alignment: Possibilities of Language Learning and Vocabulary Training](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Translation-Alignment%3A-Possibilities-of-Language-Learning-and-Vocabulary-Training) (Maryam Foradi and Farnoosh Shamsian)
 18. June 1. [Digital Egyptology](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Digital-Egyptology) (Franziska Naether)
 19. June 8. [Annotating people and places in Aristophanes and Ovid using Recogito](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Annotating-Aristophanes-Ovid) (Neven Jovanović)
 20. June 15. [Annotating and representing ancient lexicographical texts and similes](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Annotating-and-representing-ancient-lexicographical-texts-and-similes) (Stylianos Chronopoulos)
