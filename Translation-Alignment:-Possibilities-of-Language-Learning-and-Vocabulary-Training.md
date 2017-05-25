@@ -50,3 +50,19 @@ Please use these alignments:
 and translate the Greek/Parthian/Persian text into English or your native language and align your translation with Greek and Persian or Parthian.
 
 Please write down the information you can extract by this activity.
+
+You can use the following translations if you don't want to translate yourself:
+
+ 1. Philip Huyse&#39;s translation of the Greek version:
+
+Ich, (der) Mazdā-verehrende ‘Gott’ Šābuhr, (der) König (der) Könige (der) Arier und Nicht-Arier, aus (dem) Geschlecht (der) Götter, Sohn (des) Mazdā-verehrende ‘Gottes’ Ardašīr, (des) Königs (der) Könige (der) Arier, aus (dem) Geschlecht (der) Götter, Enkel (des) ‘Gottes’ Pābag, (des) Königs, bin Herr des Reiches (des) Arier.
+
+ 2. Philip Huyse&#39;s translation of the Parthian version:
+
+Ich, der Mazdā-verehrende ‘Gott’ Šābuhr, der König der Könige von Ērān und Nicht-Ērān, dessen Geschlecht von den Göttern (ist), Sohn des Mazdā-verehrende ‘Gottes’ Ardašīr, des Königs der Könige von Ērān, dessen Geschlecht von den Götter, Enkel des ‘Gottes’ Pābag, des Königs, (Ich) bin Herr von Ērānšahr.
+
+ 3. English translation by R. N. Frye :
+
+http://www.colorado.edu/classics/clas4091/Text/Shapur.htm
+
+I, the Mazda worshipping lord Shapur, king of kings of Iran and non-Iran, whose lineage is from the Gods, son of the Mazda worshipping divinity Ardashir, king of kings of Iran, whose lineage is from the Gods, grandson of king Papak, am ruler of Iranshahr.
