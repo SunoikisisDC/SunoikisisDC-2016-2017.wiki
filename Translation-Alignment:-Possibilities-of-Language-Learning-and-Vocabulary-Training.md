@@ -5,7 +5,7 @@
 **YouTube link**: [https://www.youtube.com/watch?v=gBcvbj8ciz8](https://www.youtube.com/watch?v=gBcvbj8ciz8)
 
 **Slides**: 
-* [Shapur Inscriptions Slides](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/blob/master/SunoikisisDC_Spring2017_slides/Alignment%20of%20Shapur%20I's%20inscriptions%20at%20Naqsh-e%20Rajab%20and%20the%20Ka'ba-ye%20Zartosht.pptx)
+* [Shapur Inscriptions Slides](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/blob/master/SunoikisisDC_Spring2017_slides/17-17th%20Common%20Session-Shapur%20Inscription.pdf)
 * [Vocabulary Learning through Translation Alignment](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/blob/master/SunoikisisDC_Spring2017_slides/17-17th%20Common%20Session.pdf)
 ***
 
