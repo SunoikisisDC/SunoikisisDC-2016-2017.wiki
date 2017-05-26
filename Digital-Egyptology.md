@@ -41,12 +41,12 @@ Find all the Ptolemaic saterdotal decrees which bear the prase ḥ(n)‘ sḫn n
 
 #### Links
 * [Archaeological Data Service (English, UK/USA)](https://archaeologydataservice.ac.uk/)
-* [IANUS Data Service (German, Germany)](https://www.ianus-fdz.de/; IT-Empfehlungen: https://www.ianus-fdz.d/itempfehlungen/)
+* [IANUS Data Service (German, Germany)](https://www.ianus-fdz.de/); [IT-Empfehlungen](https://www.ianus-fdz.d/itempfehlungen/)
 * [Course on Digital Egyptology (course material, in German)](https://www.ianus-fdz.de/datenportal/collections/view/2016-00005_DIP)
-* [Old Demotic dictionary: ERICHSEN, W., _Demotisches Glossar_, Kopenhagen 1954, PDF](https://histbest.ub.uni-leipzig.de/receive/UBLHistBestCBU_cbu_00000104)
-* [New Demotic dictionary: JOHNSON, J.H. (ed.), _Chicago Demotic Dictionary_ (CDD)](https://oi.uchicago.edu/research/publications/demotic-dictionary-oriental-institute-university-chicago)
-* [Demotic Grammar: JOHNSON, J.H., _The Demotic Verbal System_, SAOC 38, Chicago 1976; Second Printing with Corrections 2004](https://oi.uchicago.edu/research/publications/saoc/saoc-38-demotic-verbal-system)
-* Demotic Textbook: JOHNSON, J.H., _Thus wrote cOnchsheshonqy. An Introductory Grammar of Demotic_, SAOC 45, Chicago 1991(2), 3rd revised edition, Chicago 2000](https://oi.uchicago.edu/research/publications/saoc/saoc-45-thus-wrote-onchsheshonqy-introductory-grammar-demotic)
+* Old Demotic dictionary: [ERICHSEN, W., _Demotisches Glossar_, Kopenhagen 1954](https://histbest.ub.uni-leipzig.de/receive/UBLHistBestCBU_cbu_00000104) PDF
+* New Demotic dictionary: [JOHNSON, J.H. (ed.), _Chicago Demotic Dictionary_ (CDD)](https://oi.uchicago.edu/research/publications/demotic-dictionary-oriental-institute-university-chicago)
+* Demotic Grammar: [JOHNSON, J.H., _The Demotic Verbal System_, SAOC 38, Chicago 1976; Second Printing with Corrections 2004](https://oi.uchicago.edu/research/publications/saoc/saoc-38-demotic-verbal-system)
+* Demotic Textbook: [JOHNSON, J.H., _Thus wrote cOnchsheshonqy. An Introductory Grammar of Demotic_, SAOC 45, Chicago 1991(2), 3rd revised edition, Chicago 2000](https://oi.uchicago.edu/research/publications/saoc/saoc-45-thus-wrote-onchsheshonqy-introductory-grammar-demotic)
 * International Conference of Demotic Studies (ICDS, in September in Leipzig)](http://www.gko.uni-leipzig.de/aegyptisches-museum/veranstaltungen/2017/13th-international-congress-for-demotic-studies-2017.html)
 * Greek Loanwords in Egyptian [DDGLC Project](http://research.uni-leipzig.de/ddglc/index.html)
 * [Font IFAO Grec Unicode](http://www.ifao.egnet.net/publications/publier/outils-ed/polices/)
