@@ -41,7 +41,7 @@ Find all the Ptolemaic saterdotal decrees which bear the prase ḥ(n)‘ sḫn n
 
 #### Links
 * [Archaeological Data Service (English, UK/USA)](https://archaeologydataservice.ac.uk/)
-* [IANUS Data Service (German, Germany)](https://www.ianus-fdz.de/; IT-Empfehlungen: https://www.ianus-fdz.de/it-empfehlungen/)
+* [IANUS Data Service (German, Germany)](https://www.ianus-fdz.de/; IT-Empfehlungen: https://www.ianus-fdz.d/itempfehlungen/)
 * [Course on Digital Egyptology (course material, in German)](https://www.ianus-fdz.de/datenportal/collections/view/2016-00005_DIP)
 * [Old Demotic dictionary: ERICHSEN, W., _Demotisches Glossar_, Kopenhagen 1954, PDF](https://histbest.ub.uni-leipzig.de/receive/UBLHistBestCBU_cbu_00000104)
 * [New Demotic dictionary: JOHNSON, J.H. (ed.), _Chicago Demotic Dictionary_ (CDD)](https://oi.uchicago.edu/research/publications/demotic-dictionary-oriental-institute-university-chicago)
