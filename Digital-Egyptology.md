@@ -47,7 +47,7 @@ Find all the Ptolemaic saterdotal decrees which bear the prase ḥ(n)‘ sḫn n
 * New Demotic dictionary: [JOHNSON, J.H. (ed.), _Chicago Demotic Dictionary_ (CDD)](https://oi.uchicago.edu/research/publications/demotic-dictionary-oriental-institute-university-chicago)
 * Demotic Grammar: [JOHNSON, J.H., _The Demotic Verbal System_, SAOC 38, Chicago 1976; Second Printing with Corrections 2004](https://oi.uchicago.edu/research/publications/saoc/saoc-38-demotic-verbal-system)
 * Demotic Textbook: [JOHNSON, J.H., _Thus wrote cOnchsheshonqy. An Introductory Grammar of Demotic_, SAOC 45, Chicago 1991(2), 3rd revised edition, Chicago 2000](https://oi.uchicago.edu/research/publications/saoc/saoc-45-thus-wrote-onchsheshonqy-introductory-grammar-demotic)
-* International Conference of Demotic Studies: ICDS, in September in Leipzig](http://www.gko.uni-leipzig.de/aegyptisches-museum/veranstaltungen/2017/13th-international-congress-for-demotic-studies-2017.html)
+* [International Conference of Demotic Studies: ICDS, in September in Leipzig](http://www.gko.uni-leipzig.de/aegyptisches-museum/veranstaltungen/2017/13th-international-congress-for-demotic-studies-2017.html)
 * Greek Loanwords in Egyptian [DDGLC Project](http://research.uni-leipzig.de/ddglc/index.html)
 * [Font IFAO Grec Unicode](http://www.ifao.egnet.net/publications/publier/outils-ed/polices/)
 * [Unicode research group for Hieroglyphs](http://hieroglyphseverywhere.blogspot.de/); [ongoing development](http://hieroglyphseverywhere.blogspot.de/2016/08/informatique-et-egyptologie-cambridge.html)
