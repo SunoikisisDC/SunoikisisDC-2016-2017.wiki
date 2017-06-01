@@ -2,7 +2,7 @@
 
 **Session coordinator**: Neven Jovanović (University of Zagreb)
 
-**YouTube link**: 
+**YouTube link**: [https://www.youtube.com/watch?v=3vKV_uVDzZI](https://www.youtube.com/watch?v=3vKV_uVDzZI)
 
 **Slides**: 
 
