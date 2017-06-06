@@ -4,7 +4,7 @@
 
 **YouTube link**: [https://www.youtube.com/watch?v=3vKV_uVDzZI](https://www.youtube.com/watch?v=3vKV_uVDzZI)
 
-**Slides**: 
+**Slides**: [Annotating Aristophanes and Ovid](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/blob/master/SunoikisisDC_Spring2017_slides/19_19thCommonSession.pdf)
 
 ***
 
