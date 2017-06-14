@@ -4,7 +4,7 @@
 
 **YouTube link**: [https://www.youtube.com/watch?v=rnT6So6jfr0](https://www.youtube.com/watch?v=rnT6So6jfr0)
 
-**Slides**:
+[**Slides**](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/blob/master/SunoikisisDC_Spring2017_slides/18_18thCommonSession.pdf)
 
 ***
 
