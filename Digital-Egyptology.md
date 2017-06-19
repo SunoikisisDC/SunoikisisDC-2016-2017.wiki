@@ -21,15 +21,15 @@ This session will give an introduction to a selection of useful digital tools in
 * The Thesaurus Linguae Aegyptiae
  
 #### Required readings
-* Tom Gheldof: "Trismegistos. Identifying and aggregating metadata of Ancient World texts", [http://nbn-resolving.de/urn:nbn:de:bsz:15-qucosa-201617](http://nbn-resolving.de/urn:nbn:de:bsz:15-qucosa-201617)
-* Monica Berti, Julia Jushaninowa, Franziska Naether, Giuseppe G. A. Celano, Polina Yordanova: "The Digital Rosetta Stone: textual alignment and linguistic annotation", [http://nbn-resolving.de/urn:nbn:de:bsz:15-qucosa-201522](http://nbn-resolving.de/urn:nbn:de:bsz:15-qucosa-201522)
+* Tom Gheldof: "Trismegistos. Identifying and aggregating metadata of Ancient World texts", [`http://nbn-resolving.de/urn:nbn:de:bsz:15-qucosa-201617`](http://nbn-resolving.de/urn:nbn:de:bsz:15-qucosa-201617)
+* Monica Berti, Julia Jushaninowa, Franziska Naether, Giuseppe G. A. Celano, Polina Yordanova: "The Digital Rosetta Stone: textual alignment and linguistic annotation", [`http://nbn-resolving.de/urn:nbn:de:bsz:15-qucosa-201522`](http://nbn-resolving.de/urn:nbn:de:bsz:15-qucosa-201522)
  
 (all contributions are published in Monica Berti, Franziska Naether (eds.): _Altertumswissenschaften in a Digital Age. Egyptology, Papyrology and beyond. Proceedings of a conference and workshop in Leipzig_, November 4-6, 2015, Leipzig 2016.)
  
 #### Further readings
-* Simon Schweitzer: "The text encoding software of the Thesaurus Linguae Aegyptiae", [http://nbn-resolving.de/urn:nbn:de:bsz:15-qucosa-201500](http://nbn-resolving.de/urn:nbn:de:bsz:15-qucosa-201500)
-* Simone Gerhards, Simon Schweitzer: "Auf dem Weg zu einem TEI-Austauschformat für ägyptisch-koptische Texte", [http://nbn-resolving.de/urn:nbn:de:bsz:15-qucosa-201602](http://nbn-resolving.de/urn:nbn:de:bsz:15-qucosa-201602)
-* So Miyagawa: "An intuitive unicode input method for ancient Egyptian hieroglyphic writing applying the input technology of the Japanese writing system", [http://nbn-resolving.de/urn:nbn:de:bsz:15-qucosa-201695](http://nbn-resolving.de/urn:nbn:de:bsz:15-qucosa-201695)
+* Simon Schweitzer: "The text encoding software of the Thesaurus Linguae Aegyptiae", [`http://nbn-resolving.de/urn:nbn:de:bsz:15-qucosa-201500`](http://nbn-resolving.de/urn:nbn:de:bsz:15-qucosa-201500)
+* Simone Gerhards, Simon Schweitzer: "Auf dem Weg zu einem TEI-Austauschformat für ägyptisch-koptische Texte", [`http://nbn-resolving.de/urn:nbn:de:bsz:15-qucosa-201602`](http://nbn-resolving.de/urn:nbn:de:bsz:15-qucosa-201602)
+* So Miyagawa: "An intuitive unicode input method for ancient Egyptian hieroglyphic writing applying the input technology of the Japanese writing system", [`http://nbn-resolving.de/urn:nbn:de:bsz:15-qucosa-201695`](http://nbn-resolving.de/urn:nbn:de:bsz:15-qucosa-201695)
 * BOWMAN, A., _Egypt after the Pharaohs_, London 1986
 * DEPAUW, M., _A Companion to Demotic Studies_, Papyrologica Bruxellensia 28, Bruxelles 1997
  
