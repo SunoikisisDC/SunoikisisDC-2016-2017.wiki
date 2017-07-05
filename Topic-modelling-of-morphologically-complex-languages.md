@@ -22,7 +22,7 @@ The session aims to give a humanities-friendly overview about the distant-readin
 
 #### Required readings
 
-- David Blei: [Topic Modeling and Digital Humanities]((http://journalofdigitalhumanities.org/2-1/topic-modeling-and-digital-humanities-by-david-m-blei/)[http://journalofdigitalhumanities.org/2-1/topic-modeling-and-digital-humanities-by-david-m-blei/])
+- David Blei: [Topic Modeling and Digital Humanities](http://journalofdigitalhumanities.org/2-1/topic-modeling-and-digital-humanities-by-david-m-blei/)[http://journalofdigitalhumanities.org/2-1/topic-modeling-and-digital-humanities-by-david-m-blei/]
 - David Blei:[Probabilistic Topic Models]((http://www.cs.columbia.edu/~blei/papers/Blei2012.pdf)[http://www.cs.columbia.edu/~blei/papers/Blei2012.pdf])
 - Megan R. Brett: [Topic Modeling: A Basic Introduction]((http://journalofdigitalhumanities.org/2-1/topic-modeling-a-basic-introduction-by-megan-r-brett/)[http://journalofdigitalhumanities.org/2-1/topic-modeling-a-basic-introduction-by-megan-r-brett/])
 
