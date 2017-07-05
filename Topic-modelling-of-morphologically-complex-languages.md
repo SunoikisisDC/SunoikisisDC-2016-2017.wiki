@@ -33,7 +33,7 @@ The session aims to give a humanities-friendly overview about the distant-readin
 
 #### Practical exercise: Using ToPan
  
-1. Download and install [ToPan](https://github.com/ThomasK81/ToPan)[https://github.com/ThomasK81/ToPan) and its dependencies (more on the link).
+1. Download and install [ToPan](https://github.com/ThomasK81/ToPan) and its dependencies (more on the link).
 2. Start it up.
 3. Ingest data (e.g. [https://github.com/ThomasK81/ToPan/blob/master/caesar.csv](https://github.com/ThomasK81/ToPan/blob/master/caesar.csv) or [https://github.com/ThomasK81/ToPan/blob/master/Petronius.csv](https://github.com/ThomasK81/ToPan/blob/master/Petronius.csv))
 4. If the data is in Latin or Greek, use morphological normalisation.
