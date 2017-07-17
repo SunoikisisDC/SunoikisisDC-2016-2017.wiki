@@ -1,10 +1,10 @@
 **Date**: Friday, June 23, 2017, 17h30-18h30 (CEST time) (**NB change of day and time**)
 
-**Session coordinators**: Dimitar Iliev, Maria Baramova and Grigor Boykov (University of Sofia)
+**Session coordinators**: Maria Baramova, Grigor Boykov, and Dimitar Iliev (University of Sofia)
 
 **YouTube link**: [https://www.youtube.com/watch?v=GCK6kIDfvMo](https://www.youtube.com/watch?v=GCK6kIDfvMo)
 
-**[Slides](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/blob/master/SunoikisisDC_Spring2017_slides/21_21stCommonSession.pdf)**
+**Slides**: [Baramova](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/blob/master/SunoikisisDC_Spring2017_slides/21_21stCommonsSession_Baramova.pdf), [Boykov](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/blob/master/SunoikisisDC_Spring2017_slides/21_21stCommonSession_Boykov.pdf), and [Iliev](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/blob/master/SunoikisisDC_Spring2017_slides/21_21stCommonSession_Illiev.pdf)
 
 ***
 
