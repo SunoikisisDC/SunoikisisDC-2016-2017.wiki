@@ -4,7 +4,7 @@
 
 **YouTube link**: https://youtu.be/D-Yh1yX6v0c
 
-###Outline
+### Outline
 
 This session outlines some of the uses of network theory of various kinds in ancient history and archaeology. We will introduce Social Network Theory and discuss a few examples of how it has been and is being used to look at Roman society. There will also be an introduction to social network analysis and visualization software, and an exercise to put this sill into practice.
 
@@ -13,12 +13,12 @@ This session outlines some of the uses of network theory of various kinds in anc
  * A case study (GW)
  * Gephi software demo and exercise (SV)
 
-###Required reading
+### Required reading
 
  * Harris Cline, Diane (2012). "Six Degrees of Alexander: Social Network Analysis as a Tool for Ancient History." _Ancient History Bulletin_ 26, 59‐69. Available: <http://dianehcline.com/files/5214/0648/4349/0006b.HarrisCline_1_2.pdf>
  * Isaksen, Leif (2008). "The application of network analysis to ancient transport geography: A case study of Roman Baetica." _Digital Medievalist_ 4. Available: <http://www.digitalmedievalist.org/journal/4/isaksen/>
 
-###Further readings
+### Further readings
 
  * Broekaert, W., 2013. "Financial experts in a spider web. A social network analysis of the archives of Caecilius Iucundus and the Sulpicii." _Klio_ 95, 471–510.
  * Brughmans, T., 2012. "Facebooking the Past: a Critical Social Network Analysis Approach for Archaeology." In Chrysanthi, A., Murrieta Flores, P., Papadopoulos, C., _Thinking beyond the Tool.Archaeological Computing and the Interpretative Process._ Archeopress, Oxford, pp. 191–203.
@@ -27,11 +27,11 @@ This session outlines some of the uses of network theory of various kinds in anc
  * Ruffini, G., 2008. _Social networks in Byzantine Egypt._ Cambridge University Press, Cambridge, UK.
  * Waerzeggers, C., 2014. "Social Network Analysis of Cuneiform Archives: A New Approach." In _Documentary Sources in Ancient Near Eastern and Greco-Roman Economic History: Methodology and Practice._ Oxford, pp. 207–233.
 
-###Essay title
+### Essay title
 
 tba
 
-###Practical exercise
+### Practical exercise
 
 1. Using either one of the sample datasets below, or another relational dataset of your own, load the data in [Gephi](https://gephi.org/), and examine your data in the data laboratory. Consider the data (nodes and edges) that is present and think about what data would be useful to add to a (similar) relational dataset.
 2. Try to find the best layout for your data and produce two or three different visualizations, while making sure that you have a good overview of the data. This will be a lot harder for those who have chosen a larger dataset.
