@@ -29,7 +29,7 @@ In this session we will look at the most commonly-used spatial technology: Geogr
 
 The [Powerpoint slides](https://dl.dropboxusercontent.com/u/18447022/Sunoikisis/Sunoikisis_GIS.pdf) contain some additional information on where to find useful sources of data
 
-###Practical exercise
+### Practical exercise
 
 Documentation to assist with some of the steps in this exercise can be found in the [QGIS User Guide](http://docs.qgis.org/2.14/en/docs/user_manual/). The exercise can also be adapted to ESRI's [ArcGIS](https://www.arcgis.com/features/index.html).
 
